@@ -1,0 +1,3023 @@
+{
+  "fecha_utc": "2026-12-05T18:37:23.057816+00:00",
+  "recurso": "players/profiles",
+  "parametros": {
+    "search": "alda",
+    "page": 1
+  },
+  "datos": {
+    "get": "players/profiles",
+    "parameters": {
+      "search": "alda",
+      "page": 1
+    },
+    "errors": [],
+    "results": 150,
+    "paging": {
+      "current": 1,
+      "total": 1
+    },
+    "response": [
+      {
+        "player": {
+          "id": 16344,
+          "name": "Renso Aldahir Tufiño Quintero",
+          "firstname": "Renso Aldahir",
+          "lastname": "Tufiño Quintero",
+          "age": 27,
+          "birth": {
+            "date": "1999-11-03",
+            "place": "Latacunga",
+            "country": "Ecuador"
+          },
+          "nationality": "Ecuador",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/16344.png"
+        }
+      },
+      {
+        "player": {
+          "id": 16350,
+          "name": "Ronaldo Aldair Villa Lara",
+          "firstname": "Ronaldo Aldair",
+          "lastname": "Villa Lara",
+          "age": 28,
+          "birth": {
+            "date": "1998-01-14",
+            "place": "Ibarra",
+            "country": "Ecuador"
+          },
+          "nationality": "Ecuador",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/16350.png"
+        }
+      },
+      {
+        "player": {
+          "id": 16667,
+          "name": "Ángel Aldair Vásquez Vera",
+          "firstname": "Ángel Aldair",
+          "lastname": "Vásquez Vera",
+          "age": 28,
+          "birth": {
+            "date": "1998-03-12",
+            "place": "El Carmen",
+            "country": "Ecuador"
+          },
+          "nationality": "Ecuador",
+          "height": "179",
+          "weight": null,
+          "number": 14,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/16667.png"
+        }
+      },
+      {
+        "player": {
+          "id": 29674,
+          "name": "Diego Aldair Werbabkay",
+          "firstname": "Diego Aldair",
+          "lastname": "Werbabkay",
+          "age": 30,
+          "birth": {
+            "date": "1996-08-05",
+            "place": null,
+            "country": "Indonesia"
+          },
+          "nationality": "Indonesia",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/29674.png"
+        }
+      },
+      {
+        "player": {
+          "id": 39591,
+          "name": "Aldair Aaron Bravo Sánchez",
+          "firstname": "Aldair Aaron",
+          "lastname": "Bravo Sánchez",
+          "age": 28,
+          "birth": {
+            "date": "1998-11-09",
+            "place": "Lima",
+            "country": "Peru"
+          },
+          "nationality": "Peru",
+          "height": "181 cm",
+          "weight": "75 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/39591.png"
+        }
+      },
+      {
+        "player": {
+          "id": 39881,
+          "name": "Cristhofer Aldair Grados Flores",
+          "firstname": "Cristhofer Aldair",
+          "lastname": "Grados Flores",
+          "age": 28,
+          "birth": {
+            "date": "1998-04-12",
+            "place": "Lima",
+            "country": "Peru"
+          },
+          "nationality": "Peru",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/39881.png"
+        }
+      },
+      {
+        "player": {
+          "id": 40015,
+          "name": "Carlos Aldair Gómez Urrutia",
+          "firstname": "Carlos Aldair",
+          "lastname": "Gómez Urrutia",
+          "age": 29,
+          "birth": {
+            "date": "1997-09-18",
+            "place": null,
+            "country": "Peru"
+          },
+          "nationality": "Peru",
+          "height": "185 cm",
+          "weight": "72 kg",
+          "number": 12,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/40015.png"
+        }
+      },
+      {
+        "player": {
+          "id": 52348,
+          "name": "Breyner Aldair Robayo Hernández",
+          "firstname": "Breyner Aldair",
+          "lastname": "Robayo Hernández",
+          "age": 28,
+          "birth": {
+            "date": "1998-09-07",
+            "place": "San Antonio",
+            "country": "Venezuela"
+          },
+          "nationality": "Venezuela",
+          "height": "169 cm",
+          "weight": "68 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/52348.png"
+        }
+      },
+      {
+        "player": {
+          "id": 59721,
+          "name": "Jean Aldair Rentería Vivero",
+          "firstname": "Jean Aldair",
+          "lastname": "Rentería Vivero",
+          "age": 31,
+          "birth": {
+            "date": "1995-07-11",
+            "place": "Pizarro",
+            "country": "Colombia"
+          },
+          "nationality": "Colombia",
+          "height": "179 cm",
+          "weight": "75 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/59721.png"
+        }
+      },
+      {
+        "player": {
+          "id": 59775,
+          "name": "Aldair Steven Ramírez Porras",
+          "firstname": "Aldair Steven",
+          "lastname": "Ramírez Porras",
+          "age": 28,
+          "birth": {
+            "date": "1998-08-31",
+            "place": "Bucaramanga",
+            "country": "Colombia"
+          },
+          "nationality": "Colombia",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/59775.png"
+        }
+      },
+      {
+        "player": {
+          "id": 59891,
+          "name": "Aldair Ricardo Pitre Bermúdez",
+          "firstname": "Aldair Ricardo",
+          "lastname": "Pitre Bermúdez",
+          "age": 26,
+          "birth": {
+            "date": "2000-06-10",
+            "place": "Valledupar",
+            "country": "Colombia"
+          },
+          "nationality": "Colombia",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/59891.png"
+        }
+      },
+      {
+        "player": {
+          "id": 64837,
+          "name": "B. Aldana",
+          "firstname": "Benedicto de Jesús",
+          "lastname": "Aldana Martínez",
+          "age": 30,
+          "birth": {
+            "date": "1996-05-02",
+            "place": null,
+            "country": "Guatemala"
+          },
+          "nationality": "Guatemala",
+          "height": "166 cm",
+          "weight": "67 kg",
+          "number": 8,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/64837.png"
+        }
+      },
+      {
+        "player": {
+          "id": 66554,
+          "name": "Luis Aldair Arroyo Cabeza",
+          "firstname": "Luis Aldair",
+          "lastname": "Arroyo Cabeza",
+          "age": 30,
+          "birth": {
+            "date": "1996-04-08",
+            "place": "Quinindé",
+            "country": "Ecuador"
+          },
+          "nationality": "Ecuador",
+          "height": null,
+          "weight": null,
+          "number": 29,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/66554.png"
+        }
+      },
+      {
+        "player": {
+          "id": 67279,
+          "name": "Aldair",
+          "firstname": "Aldair",
+          "lastname": "da Silva Alves",
+          "age": 30,
+          "birth": {
+            "date": "1996-04-09",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "180",
+          "weight": "71",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/67279.png"
+        }
+      },
+      {
+        "player": {
+          "id": 67913,
+          "name": "Aldair Francesco Jiménez Palomino",
+          "firstname": "Aldair Francesco",
+          "lastname": "Jiménez Palomino",
+          "age": 31,
+          "birth": {
+            "date": "1995-09-15",
+            "place": "Lima",
+            "country": "Peru"
+          },
+          "nationality": "Peru",
+          "height": "180 cm",
+          "weight": "76 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/67913.png"
+        }
+      },
+      {
+        "player": {
+          "id": 70126,
+          "name": "Anthony Aldair Cañari Oré",
+          "firstname": "Anthony Aldair",
+          "lastname": "Cañari Oré",
+          "age": 28,
+          "birth": {
+            "date": "1998-05-03",
+            "place": "Lima",
+            "country": "Peru"
+          },
+          "nationality": "Peru",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/70126.png"
+        }
+      },
+      {
+        "player": {
+          "id": 70856,
+          "name": "R. Aldama",
+          "firstname": "Robert Gustavo",
+          "lastname": "Aldama Rodas",
+          "age": 39,
+          "birth": {
+            "date": "1987-06-03",
+            "place": null,
+            "country": "Paraguay"
+          },
+          "nationality": "Paraguay",
+          "height": "178 cm",
+          "weight": "79 kg",
+          "number": 3,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/70856.png"
+        }
+      },
+      {
+        "player": {
+          "id": 76808,
+          "name": "Aldair Jhonatan Berrios Arana",
+          "firstname": "Aldair Jhonatan",
+          "lastname": "Berrios Arana",
+          "age": 32,
+          "birth": {
+            "date": "1994-07-30",
+            "place": null,
+            "country": "Bolivia"
+          },
+          "nationality": "Bolivia",
+          "height": "160 cm",
+          "weight": "60 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/76808.png"
+        }
+      },
+      {
+        "player": {
+          "id": 77664,
+          "name": "Aldair",
+          "firstname": "Aldair",
+          "lastname": "da Silva",
+          "age": 35,
+          "birth": {
+            "date": "1991-11-07",
+            "place": "Campo Erê",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "174 cm",
+          "weight": "64 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/77664.png"
+        }
+      },
+      {
+        "player": {
+          "id": 79442,
+          "name": "Aldair Schneider Pedraza Martínez",
+          "firstname": "Aldair Schneider",
+          "lastname": "Pedraza Martínez",
+          "age": 29,
+          "birth": {
+            "date": "1997-05-08",
+            "place": null,
+            "country": "Colombia"
+          },
+          "nationality": "Colombia",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/79442.png"
+        }
+      },
+      {
+        "player": {
+          "id": 79575,
+          "name": "Gerson Aldair Prescott Padilla",
+          "firstname": "Gerson Aldair",
+          "lastname": "Prescott Padilla",
+          "age": 30,
+          "birth": {
+            "date": "1996-09-21",
+            "place": "Valledupar",
+            "country": "Colombia"
+          },
+          "nationality": "Colombia",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/79575.png"
+        }
+      },
+      {
+        "player": {
+          "id": 81699,
+          "name": "Anderson Aldair Herrera Azuero",
+          "firstname": "Anderson Aldair",
+          "lastname": "Herrera Azuero",
+          "age": 30,
+          "birth": {
+            "date": "1996-04-06",
+            "place": "Cincuentenario",
+            "country": "Colombia"
+          },
+          "nationality": "Colombia",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/81699.png"
+        }
+      },
+      {
+        "player": {
+          "id": 92489,
+          "name": "Martín Alexander Abundis Aldana",
+          "firstname": "Martín Alexander",
+          "lastname": "Abundis Aldana",
+          "age": 30,
+          "birth": {
+            "date": "1996-04-10",
+            "place": "Guadalajara",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "180 cm",
+          "weight": "75 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/92489.png"
+        }
+      },
+      {
+        "player": {
+          "id": 92876,
+          "name": "Aldair Do Santos García Calderón",
+          "firstname": "Aldair Do Santos",
+          "lastname": "García Calderón",
+          "age": 29,
+          "birth": {
+            "date": "1996-12-22",
+            "place": "Cuernavaca",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "172 cm",
+          "weight": "68 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/92876.png"
+        }
+      },
+      {
+        "player": {
+          "id": 94564,
+          "name": "Denilson Aldair Villa Gaytán",
+          "firstname": "Denilson Aldair",
+          "lastname": "Villa Gaytán",
+          "age": 28,
+          "birth": {
+            "date": "1998-06-18",
+            "place": "Zacatecas",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "170 cm",
+          "weight": "70 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/94564.png"
+        }
+      },
+      {
+        "player": {
+          "id": 95079,
+          "name": "Joel Aldaír Bernal Romero",
+          "firstname": "Joel Aldaír",
+          "lastname": "Bernal Romero",
+          "age": 28,
+          "birth": {
+            "date": "1998-05-25",
+            "place": "Ciudad de Panamá",
+            "country": "Panama"
+          },
+          "nationality": "Panama",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/95079.png"
+        }
+      },
+      {
+        "player": {
+          "id": 95816,
+          "name": "Aldair Jean Pierre Ramos Ballarta",
+          "firstname": "Aldair Jean Pierre",
+          "lastname": "Ramos Ballarta",
+          "age": 31,
+          "birth": {
+            "date": "1995-08-12",
+            "place": "Lima",
+            "country": "Peru"
+          },
+          "nationality": "Peru",
+          "height": "176 cm",
+          "weight": "74 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/95816.png"
+        }
+      },
+      {
+        "player": {
+          "id": 95845,
+          "name": "César Aldair Trías Lucho",
+          "firstname": "César Aldair",
+          "lastname": "Trías Lucho",
+          "age": 28,
+          "birth": {
+            "date": "1998-03-27",
+            "place": "Callao",
+            "country": "Peru"
+          },
+          "nationality": "Peru",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/95845.png"
+        }
+      },
+      {
+        "player": {
+          "id": 95942,
+          "name": "Bryan Maximiliano Aldave Benítez",
+          "firstname": "Bryan Maximiliano",
+          "lastname": "Aldave Benítez",
+          "age": 43,
+          "birth": {
+            "date": "1983-09-29",
+            "place": "Montevideo",
+            "country": "Uruguay"
+          },
+          "nationality": "Uruguay",
+          "height": "187 cm",
+          "weight": "89 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/95942.png"
+        }
+      },
+      {
+        "player": {
+          "id": 96005,
+          "name": "Francesco Do Santos Aldair Recalde Sánchez",
+          "firstname": "Francesco Do Santos Aldair",
+          "lastname": "Recalde Sánchez",
+          "age": 35,
+          "birth": {
+            "date": "1991-01-12",
+            "place": "Laredo",
+            "country": "Peru"
+          },
+          "nationality": "Peru",
+          "height": "167 cm",
+          "weight": "69 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/96005.png"
+        }
+      },
+      {
+        "player": {
+          "id": 96019,
+          "name": "Edison Aldair Navarro Malca",
+          "firstname": "Edison Aldair",
+          "lastname": "Navarro Malca",
+          "age": 27,
+          "birth": {
+            "date": "1999-08-27",
+            "place": null,
+            "country": "Peru"
+          },
+          "nationality": "Peru",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/96019.png"
+        }
+      },
+      {
+        "player": {
+          "id": 96040,
+          "name": "Valery Aldair Burga Govea",
+          "firstname": "Valery Aldair",
+          "lastname": "Burga Govea",
+          "age": 30,
+          "birth": {
+            "date": "1996-07-16",
+            "place": null,
+            "country": "Peru"
+          },
+          "nationality": "Peru",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/96040.png"
+        }
+      },
+      {
+        "player": {
+          "id": 96357,
+          "name": "Aldair",
+          "firstname": "Aldair Adulai",
+          "lastname": "Djaló Baldé",
+          "age": 34,
+          "birth": {
+            "date": "1992-01-31",
+            "place": "Vila Meã",
+            "country": "Guinea-Bissau"
+          },
+          "nationality": "Guinea-Bissau",
+          "height": "170 cm",
+          "weight": "63 kg",
+          "number": 17,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/96357.png"
+        }
+      },
+      {
+        "player": {
+          "id": 103803,
+          "name": "Charles Javier Valero Aldana",
+          "firstname": "Charles Javier",
+          "lastname": "Valero Aldana",
+          "age": 34,
+          "birth": {
+            "date": "1992-09-12",
+            "place": "Barinas",
+            "country": "Venezuela"
+          },
+          "nationality": "Venezuela",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/103803.png"
+        }
+      },
+      {
+        "player": {
+          "id": 104589,
+          "name": "Josimar Aldair Quintero Quintero",
+          "firstname": "Josimar Aldair",
+          "lastname": "Quintero Quintero",
+          "age": 29,
+          "birth": {
+            "date": "1997-02-03",
+            "place": "Guayaquil",
+            "country": "Ecuador"
+          },
+          "nationality": "Ecuador",
+          "height": "165 cm",
+          "weight": "63 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/104589.png"
+        }
+      },
+      {
+        "player": {
+          "id": 108442,
+          "name": "Alan Gabriel Aldalla",
+          "firstname": "Alan Gabriel",
+          "lastname": "Aldalla",
+          "age": 32,
+          "birth": {
+            "date": "1994-07-05",
+            "place": "Mendoza",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "188 cm",
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/108442.png"
+        }
+      },
+      {
+        "player": {
+          "id": 108838,
+          "name": "Aldair Adilson Rivera Sánchez",
+          "firstname": "Aldair Adilson",
+          "lastname": "Rivera Sánchez",
+          "age": 36,
+          "birth": {
+            "date": "1990-07-01",
+            "place": "Santa Tecla",
+            "country": "El Salvador"
+          },
+          "nationality": "El Salvador",
+          "height": "170 cm",
+          "weight": "63 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/108838.png"
+        }
+      },
+      {
+        "player": {
+          "id": 113298,
+          "name": "Aldair Niño",
+          "firstname": "Aldair",
+          "lastname": "Niño",
+          "age": 56,
+          "birth": {
+            "date": "1970-01-01",
+            "place": null,
+            "country": "Colombia"
+          },
+          "nationality": "Colombia",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/113298.png"
+        }
+      },
+      {
+        "player": {
+          "id": 119196,
+          "name": "César Aldair Landa Capistrán",
+          "firstname": "César Aldair",
+          "lastname": "Landa Capistrán",
+          "age": 28,
+          "birth": {
+            "date": "1998-11-10",
+            "place": "Xalapa",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "183 cm",
+          "weight": "79 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/119196.png"
+        }
+      },
+      {
+        "player": {
+          "id": 119430,
+          "name": "Aldaír",
+          "firstname": "Aldaír",
+          "lastname": "Caputa Ferreira",
+          "age": 28,
+          "birth": {
+            "date": "1998-03-26",
+            "place": "Luanda",
+            "country": "Angola"
+          },
+          "nationality": "Portugal",
+          "height": "175 cm",
+          "weight": "68 kg",
+          "number": 10,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/119430.png"
+        }
+      },
+      {
+        "player": {
+          "id": 120513,
+          "name": "Aldamir",
+          "firstname": "Aldamir",
+          "lastname": "Araujo da Silva Filho",
+          "age": 46,
+          "birth": {
+            "date": "1980-01-19",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "179 cm",
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/120513.png"
+        }
+      },
+      {
+        "player": {
+          "id": 122762,
+          "name": "Álvaro Aldave",
+          "firstname": "Álvaro",
+          "lastname": "Aldave Aguado",
+          "age": 30,
+          "birth": {
+            "date": "1996-02-12",
+            "place": null,
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/122762.png"
+        }
+      },
+      {
+        "player": {
+          "id": 146913,
+          "name": "Naser Yahya Mahboob Sultan Aldamookh Aldoseri",
+          "firstname": "Naser Yahya Mahboob Sultan",
+          "lastname": "Aldamookh Aldoseri",
+          "age": 33,
+          "birth": {
+            "date": "1992-12-28",
+            "place": null,
+            "country": "Bahrain"
+          },
+          "nationality": "Bahrain",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/146913.png"
+        }
+      },
+      {
+        "player": {
+          "id": 149823,
+          "name": "Artur Aldatov",
+          "firstname": "Artur",
+          "lastname": "Aldatov",
+          "age": 24,
+          "birth": {
+            "date": "2002-02-19",
+            "place": null,
+            "country": "Russia"
+          },
+          "nationality": "Russia",
+          "height": "185 cm",
+          "weight": "73 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/149823.png"
+        }
+      },
+      {
+        "player": {
+          "id": 167848,
+          "name": "Aldair D´Almeida",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/167848.png"
+        }
+      },
+      {
+        "player": {
+          "id": 178923,
+          "name": "Aitor Aldalur",
+          "firstname": "Aitor",
+          "lastname": "Aldalur Agirrezabala",
+          "age": 34,
+          "birth": {
+            "date": "1991-12-26",
+            "place": "Tolosa",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "178 cm",
+          "weight": "71 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/178923.png"
+        }
+      },
+      {
+        "player": {
+          "id": 179000,
+          "name": "Ander Alday Valverde",
+          "firstname": "Ander",
+          "lastname": "Alday Valverde",
+          "age": 32,
+          "birth": {
+            "date": "1994-08-27",
+            "place": "Gasteiz",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "169 cm",
+          "weight": "64 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/179000.png"
+        }
+      },
+      {
+        "player": {
+          "id": 182622,
+          "name": "Aritz Aldasoro",
+          "firstname": "Aritz",
+          "lastname": "Aldasoro Sarriegi",
+          "age": 27,
+          "birth": {
+            "date": "1999-06-05",
+            "place": "Beasain",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "176 cm",
+          "weight": "72 kg",
+          "number": 16,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/182622.png"
+        }
+      },
+      {
+        "player": {
+          "id": 187225,
+          "name": "Aldair Issac Ruiz Ruiz",
+          "firstname": "Aldair Issac",
+          "lastname": "Ruiz Ruiz",
+          "age": 29,
+          "birth": {
+            "date": "1997-11-13",
+            "place": null,
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "187 cm",
+          "weight": null,
+          "number": 73,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/187225.png"
+        }
+      },
+      {
+        "player": {
+          "id": 189274,
+          "name": "Mikel Aldave",
+          "firstname": "Mikel",
+          "lastname": "Aldave Latienda",
+          "age": 25,
+          "birth": {
+            "date": "2001-06-06",
+            "place": null,
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/189274.png"
+        }
+      },
+      {
+        "player": {
+          "id": 196649,
+          "name": "Roger Aldair Cáceres Valle",
+          "firstname": "Roger Aldair",
+          "lastname": "Cáceres Valle",
+          "age": 25,
+          "birth": {
+            "date": "2001-08-08",
+            "place": "Callao",
+            "country": "Peru"
+          },
+          "nationality": "Peru",
+          "height": "167 cm",
+          "weight": "66 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/196649.png"
+        }
+      },
+      {
+        "player": {
+          "id": 197538,
+          "name": "Aldair Alberto Paz García",
+          "firstname": "Aldair Alberto",
+          "lastname": "Paz García",
+          "age": 27,
+          "birth": {
+            "date": "1999-01-21",
+            "place": "Barranquilla",
+            "country": "Colombia"
+          },
+          "nationality": "Colombia",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/197538.png"
+        }
+      },
+      {
+        "player": {
+          "id": 201846,
+          "name": "Aldair Neto",
+          "firstname": "Aldair Sapalo",
+          "lastname": "Amaro Neto",
+          "age": 32,
+          "birth": {
+            "date": "1994-07-22",
+            "place": "Luanda",
+            "country": "Angola"
+          },
+          "nationality": "Portugal",
+          "height": "178 cm",
+          "weight": "67 kg",
+          "number": 21,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/201846.png"
+        }
+      },
+      {
+        "player": {
+          "id": 202062,
+          "name": "Jeremi Aldair Escate Gallegos",
+          "firstname": "Jeremi Aldair",
+          "lastname": "Escate Gallegos",
+          "age": 24,
+          "birth": {
+            "date": "2002-03-04",
+            "place": "Pisco",
+            "country": "Peru"
+          },
+          "nationality": "Peru",
+          "height": "181 cm",
+          "weight": "65 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/202062.png"
+        }
+      },
+      {
+        "player": {
+          "id": 204337,
+          "name": "Aldair Ordóñez Carabalí",
+          "firstname": "Aldair",
+          "lastname": "Ordóñez Carabalí",
+          "age": 27,
+          "birth": {
+            "date": "1999-01-24",
+            "place": "Puerto Tejada",
+            "country": "Colombia"
+          },
+          "nationality": "Colombia",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/204337.png"
+        }
+      },
+      {
+        "player": {
+          "id": 204358,
+          "name": "Dzhambul Aldangorov",
+          "firstname": "Dzhambul",
+          "lastname": "Aldangorov",
+          "age": 28,
+          "birth": {
+            "date": "1998-03-06",
+            "place": null,
+            "country": "Kazakhstan"
+          },
+          "nationality": "Kazakhstan",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/204358.png"
+        }
+      },
+      {
+        "player": {
+          "id": 204419,
+          "name": "Majed Aldaini",
+          "firstname": "Majed",
+          "lastname": "Aldaini",
+          "age": 31,
+          "birth": {
+            "date": "1995-01-31",
+            "place": null,
+            "country": "Saudi Arabia"
+          },
+          "nationality": "Saudi Arabia",
+          "height": "172 cm",
+          "weight": "72 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/204419.png"
+        }
+      },
+      {
+        "player": {
+          "id": 208786,
+          "name": "Aldahir Santiago Solano Sierra",
+          "firstname": "Aldahir Santiago",
+          "lastname": "Solano Sierra",
+          "age": 26,
+          "birth": {
+            "date": "2000-10-25",
+            "place": "Uribia",
+            "country": "Colombia"
+          },
+          "nationality": "Colombia",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/208786.png"
+        }
+      },
+      {
+        "player": {
+          "id": 211242,
+          "name": "Aldair Fishta",
+          "firstname": "Aldair",
+          "lastname": "Fishta",
+          "age": 36,
+          "birth": {
+            "date": "1990-09-03",
+            "place": "Shkodër",
+            "country": "Albania"
+          },
+          "nationality": "Albania",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/211242.png"
+        }
+      },
+      {
+        "player": {
+          "id": 212833,
+          "name": "Hosam Aldawsari",
+          "firstname": "Hosam",
+          "lastname": "Aldawsari",
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": "Saudi Arabia"
+          },
+          "nationality": "Saudi Arabia",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/212833.png"
+        }
+      },
+      {
+        "player": {
+          "id": 216562,
+          "name": "Aldair Ribeiro de Souza",
+          "firstname": "Aldair",
+          "lastname": "Ribeiro de Souza",
+          "age": 30,
+          "birth": {
+            "date": "1996-05-05",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/216562.png"
+        }
+      },
+      {
+        "player": {
+          "id": 230240,
+          "name": "Aldas Kliučinykas",
+          "firstname": "Aldas",
+          "lastname": "Kliučinykas",
+          "age": 34,
+          "birth": {
+            "date": "1992-01-03",
+            "place": "Marijampolė",
+            "country": "Lithuania"
+          },
+          "nationality": "Lithuania",
+          "height": "177 cm",
+          "weight": "67 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/230240.png"
+        }
+      },
+      {
+        "player": {
+          "id": 243206,
+          "name": "Mauro Esteban Aldave Benítez",
+          "firstname": "Mauro Esteban",
+          "lastname": "Aldave Benítez",
+          "age": 42,
+          "birth": {
+            "date": "1984-11-07",
+            "place": "Montevideo",
+            "country": "Uruguay"
+          },
+          "nationality": "Uruguay",
+          "height": "195 cm",
+          "weight": "86 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/243206.png"
+        }
+      },
+      {
+        "player": {
+          "id": 252807,
+          "name": "Alex Vladimir Perez Aldas",
+          "firstname": "Alex Vladimir",
+          "lastname": "Perez Aldas",
+          "age": 39,
+          "birth": {
+            "date": "1987-05-15",
+            "place": "Guayaquil",
+            "country": "Ecuador"
+          },
+          "nationality": "Ecuador",
+          "height": "186 cm",
+          "weight": "81 kg",
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/252807.png"
+        }
+      },
+      {
+        "player": {
+          "id": 253886,
+          "name": "Aldair Guzmán Chaverra",
+          "firstname": "Aldair",
+          "lastname": "Guzmán Chaverra",
+          "age": 28,
+          "birth": {
+            "date": "1998-10-15",
+            "place": "Cartagena",
+            "country": "Colombia"
+          },
+          "nationality": "Colombia",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/253886.png"
+        }
+      },
+      {
+        "player": {
+          "id": 253906,
+          "name": "Nicolás Enrique Cañizales Aldana",
+          "firstname": "Nicolás Enrique",
+          "lastname": "Cañizales Aldana",
+          "age": 28,
+          "birth": {
+            "date": "1998-09-03",
+            "place": "Ibagué",
+            "country": "Colombia"
+          },
+          "nationality": "Colombia",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/253906.png"
+        }
+      },
+      {
+        "player": {
+          "id": 257509,
+          "name": "José Alberto Aldana Archila",
+          "firstname": "José Alberto",
+          "lastname": "Aldana Archila",
+          "age": 56,
+          "birth": {
+            "date": "1970-01-01",
+            "place": null,
+            "country": "Guatemala"
+          },
+          "nationality": "Guatemala",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/257509.png"
+        }
+      },
+      {
+        "player": {
+          "id": 270953,
+          "name": "Aldahir De Jesús Flores Alejandré",
+          "firstname": "Aldahir De Jesús",
+          "lastname": "Flores Alejandré",
+          "age": 26,
+          "birth": {
+            "date": "2000-07-04",
+            "place": "Poza Rica de Hidalgo",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "171 cm",
+          "weight": "73 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/270953.png"
+        }
+      },
+      {
+        "player": {
+          "id": 278616,
+          "name": "Christopher Aldair Cavero Pflucker",
+          "firstname": "Christopher Aldair",
+          "lastname": "Cavero Pflucker",
+          "age": 25,
+          "birth": {
+            "date": "2001-04-29",
+            "place": "Lima",
+            "country": "Peru"
+          },
+          "nationality": "Peru",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/278616.png"
+        }
+      },
+      {
+        "player": {
+          "id": 283905,
+          "name": "Aldair",
+          "firstname": "Aldair",
+          "lastname": "Cruz dos Santos",
+          "age": 37,
+          "birth": {
+            "date": "1989-09-04",
+            "place": null,
+            "country": "São Tomé e Príncipe"
+          },
+          "nationality": "São Tomé e Príncipe",
+          "height": null,
+          "weight": null,
+          "number": 8,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/283905.png"
+        }
+      },
+      {
+        "player": {
+          "id": 285211,
+          "name": "Aldán Naval",
+          "firstname": "Aldán",
+          "lastname": "Naval Chaves",
+          "age": 25,
+          "birth": {
+            "date": "2001-04-11",
+            "place": null,
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/285211.png"
+        }
+      },
+      {
+        "player": {
+          "id": 285425,
+          "name": "Guillem Aldabó Tarifa",
+          "firstname": "Guillem",
+          "lastname": "Aldabó Tarifa",
+          "age": 28,
+          "birth": {
+            "date": "1998-04-30",
+            "place": null,
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": "175 cm",
+          "weight": "76 kg",
+          "number": 23,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/285425.png"
+        }
+      },
+      {
+        "player": {
+          "id": 285971,
+          "name": "Pablo Alday",
+          "firstname": "Pablo Nicolás",
+          "lastname": "Alday Sáenz",
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/285971.png"
+        }
+      },
+      {
+        "player": {
+          "id": 285978,
+          "name": "Josu Aldazabal",
+          "firstname": "Josu",
+          "lastname": "Aldazabal Kortazar",
+          "age": 30,
+          "birth": {
+            "date": "1996-07-08",
+            "place": null,
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/285978.png"
+        }
+      },
+      {
+        "player": {
+          "id": 286910,
+          "name": "Aldair",
+          "firstname": "Aldair",
+          "lastname": "Neves Paulo Faustino",
+          "age": 27,
+          "birth": {
+            "date": "1999-10-11",
+            "place": null,
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "175",
+          "weight": "60",
+          "number": 21,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/286910.png"
+        }
+      },
+      {
+        "player": {
+          "id": 288629,
+          "name": "Dbray Aldair Torres Púa",
+          "firstname": "Dbray Aldair",
+          "lastname": "Torres Púa",
+          "age": 30,
+          "birth": {
+            "date": "1996-08-17",
+            "place": "Guayaquil",
+            "country": "Ecuador"
+          },
+          "nationality": "Ecuador",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/288629.png"
+        }
+      },
+      {
+        "player": {
+          "id": 291394,
+          "name": "Gary Aldair Sanchez Mojica",
+          "firstname": "Gary Aldair",
+          "lastname": "Sanchez Mojica",
+          "age": 25,
+          "birth": {
+            "date": "2001-02-21",
+            "place": "San Jose de David",
+            "country": "Panama"
+          },
+          "nationality": "Panama",
+          "height": "177 cm",
+          "weight": "73 kg",
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/291394.png"
+        }
+      },
+      {
+        "player": {
+          "id": 294135,
+          "name": "D. Aldana",
+          "firstname": "David",
+          "lastname": "Aldana Melgar",
+          "age": 23,
+          "birth": {
+            "date": "2003-04-24",
+            "place": null,
+            "country": "Guatemala"
+          },
+          "nationality": "Guatemala",
+          "height": "184 cm",
+          "weight": null,
+          "number": 22,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/294135.png"
+        }
+      },
+      {
+        "player": {
+          "id": 296263,
+          "name": "Aldair Garcia Domingos",
+          "firstname": "Aldair Garcia",
+          "lastname": "Domingos",
+          "age": 23,
+          "birth": {
+            "date": "2003-11-12",
+            "place": null,
+            "country": "Angola"
+          },
+          "nationality": "Angola",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/296263.png"
+        }
+      },
+      {
+        "player": {
+          "id": 299171,
+          "name": "Aldair Moreira Lima",
+          "firstname": "Aldair",
+          "lastname": "Moreira Lima",
+          "age": 31,
+          "birth": {
+            "date": "1995-04-17",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/299171.png"
+        }
+      },
+      {
+        "player": {
+          "id": 299889,
+          "name": "Euken Irazabal Aldamizetxebarria",
+          "firstname": "Euken",
+          "lastname": "Irazabal Aldamizetxebarria",
+          "age": 28,
+          "birth": {
+            "date": "1998-05-21",
+            "place": null,
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/299889.png"
+        }
+      },
+      {
+        "player": {
+          "id": 301352,
+          "name": "Rivaldo Aldair González Ibarra",
+          "firstname": "Rivaldo Aldair",
+          "lastname": "González Ibarra",
+          "age": 27,
+          "birth": {
+            "date": "1999-09-07",
+            "place": "Riohacha",
+            "country": "Colombia"
+          },
+          "nationality": "Colombia",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/301352.png"
+        }
+      },
+      {
+        "player": {
+          "id": 304278,
+          "name": "Gabino Aldahir Bolaños Toloza",
+          "firstname": "Gabino Aldahir",
+          "lastname": "Bolaños Toloza",
+          "age": 27,
+          "birth": {
+            "date": "1999-12-02",
+            "place": null,
+            "country": "Ecuador"
+          },
+          "nationality": "Ecuador",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/304278.png"
+        }
+      },
+      {
+        "player": {
+          "id": 304550,
+          "name": "Aldair Teixeira dos Santos",
+          "firstname": "Aldair",
+          "lastname": "Teixeira dos Santos",
+          "age": 29,
+          "birth": {
+            "date": "1997-04-03",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "179",
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/304550.png"
+        }
+      },
+      {
+        "player": {
+          "id": 306417,
+          "name": "Josue Aldair Choque",
+          "firstname": "Josue Aldair",
+          "lastname": "Choque",
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/306417.png"
+        }
+      },
+      {
+        "player": {
+          "id": 312051,
+          "name": "Luis Alejandro Armada Aldana",
+          "firstname": "Luis Alejandro",
+          "lastname": "Armada Aldana",
+          "age": 25,
+          "birth": {
+            "date": "2001-09-16",
+            "place": "Maracay",
+            "country": "Venezuela"
+          },
+          "nationality": "Venezuela",
+          "height": null,
+          "weight": null,
+          "number": 18,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/312051.png"
+        }
+      },
+      {
+        "player": {
+          "id": 325219,
+          "name": "Aldair Mena Martinez",
+          "firstname": "Aldair",
+          "lastname": "Mena Martinez",
+          "age": 28,
+          "birth": {
+            "date": "1998-05-29",
+            "place": null,
+            "country": "Colombia"
+          },
+          "nationality": "Colombia",
+          "height": "178 cm",
+          "weight": "78 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/325219.png"
+        }
+      },
+      {
+        "player": {
+          "id": 327721,
+          "name": "Alejandro Alda",
+          "firstname": "Alejandro",
+          "lastname": "Alda López",
+          "age": 23,
+          "birth": {
+            "date": "2003-03-03",
+            "place": null,
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/327721.png"
+        }
+      },
+      {
+        "player": {
+          "id": 331383,
+          "name": "Javier Aldana Gómez",
+          "firstname": "Javier",
+          "lastname": "Aldana Gómez",
+          "age": 28,
+          "birth": {
+            "date": "1998-05-05",
+            "place": null,
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/331383.png"
+        }
+      },
+      {
+        "player": {
+          "id": 331582,
+          "name": "Aldair Fernando da Silva",
+          "firstname": "Aldair Fernando",
+          "lastname": "da Silva",
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/331582.png"
+        }
+      },
+      {
+        "player": {
+          "id": 333327,
+          "name": "Iker Alday",
+          "firstname": "Iker",
+          "lastname": "Alday Igartua",
+          "age": 23,
+          "birth": {
+            "date": "2003-06-23",
+            "place": null,
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "182 cm",
+          "weight": "78 kg",
+          "number": 15,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/333327.png"
+        }
+      },
+      {
+        "player": {
+          "id": 334379,
+          "name": "Iñigo Echegaray Aldave",
+          "firstname": "Iñigo",
+          "lastname": "Echegaray Aldave",
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/334379.png"
+        }
+      },
+      {
+        "player": {
+          "id": 337977,
+          "name": "William Denis Lima Aldana",
+          "firstname": "William Denis",
+          "lastname": "Lima Aldana",
+          "age": 23,
+          "birth": {
+            "date": "2003-04-28",
+            "place": null,
+            "country": "El Salvador"
+          },
+          "nationality": "El Salvador",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/337977.png"
+        }
+      },
+      {
+        "player": {
+          "id": 353380,
+          "name": "Joel Aldair Llaros Becerra",
+          "firstname": "Joel Aldair",
+          "lastname": "Llaros Becerra",
+          "age": 24,
+          "birth": {
+            "date": "2002-01-01",
+            "place": "Trujillo",
+            "country": "Peru"
+          },
+          "nationality": "Peru",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/353380.png"
+        }
+      },
+      {
+        "player": {
+          "id": 355805,
+          "name": "Pol Aldabó",
+          "firstname": "Pol",
+          "lastname": "Aldabó Benaque",
+          "age": 26,
+          "birth": {
+            "date": "2000-04-11",
+            "place": null,
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/355805.png"
+        }
+      },
+      {
+        "player": {
+          "id": 356085,
+          "name": "Emanoel Aldair Carvalho de Lima",
+          "firstname": "Emanoel Aldair",
+          "lastname": "Carvalho de Lima",
+          "age": 24,
+          "birth": {
+            "date": "2002-03-29",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/356085.png"
+        }
+      },
+      {
+        "player": {
+          "id": 356960,
+          "name": "Aldair",
+          "firstname": "Aldair",
+          "lastname": "Soares dos Santos",
+          "age": 31,
+          "birth": {
+            "date": "1995-03-30",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/356960.png"
+        }
+      },
+      {
+        "player": {
+          "id": 359804,
+          "name": "Julio Sebastián Aldama Fretes",
+          "firstname": "Julio Sebastián",
+          "lastname": "Aldama Fretes",
+          "age": 26,
+          "birth": {
+            "date": "2000-06-27",
+            "place": null,
+            "country": "Paraguay"
+          },
+          "nationality": "Paraguay",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/359804.png"
+        }
+      },
+      {
+        "player": {
+          "id": 361129,
+          "name": "D. Aldana",
+          "firstname": "Damián Ignacio",
+          "lastname": "Aldana Valerio",
+          "age": 24,
+          "birth": {
+            "date": "2002-08-28",
+            "place": null,
+            "country": "Chile"
+          },
+          "nationality": "Chile",
+          "height": null,
+          "weight": null,
+          "number": 3,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/361129.png"
+        }
+      },
+      {
+        "player": {
+          "id": 362205,
+          "name": "Emel Smith Díaz Aldaz",
+          "firstname": "Emel Smith",
+          "lastname": "Díaz Aldaz",
+          "age": 23,
+          "birth": {
+            "date": "2003-06-28",
+            "place": "Chiclayo",
+            "country": "Peru"
+          },
+          "nationality": "Peru",
+          "height": "175 cm",
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/362205.png"
+        }
+      },
+      {
+        "player": {
+          "id": 368224,
+          "name": "Aldair Davalos",
+          "firstname": "Aldair",
+          "lastname": "Davalos",
+          "age": 23,
+          "birth": {
+            "date": "2002-12-24",
+            "place": null,
+            "country": "Bolivia"
+          },
+          "nationality": "Bolivia",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/368224.png"
+        }
+      },
+      {
+        "player": {
+          "id": 371258,
+          "name": "Aldair McKenzie Harris",
+          "firstname": "Aldair",
+          "lastname": "McKenzie Harris",
+          "age": 29,
+          "birth": {
+            "date": "1997-09-12",
+            "place": "Ciudad de Panamá",
+            "country": "Panama"
+          },
+          "nationality": "Panama",
+          "height": "180 cm",
+          "weight": "76 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/371258.png"
+        }
+      },
+      {
+        "player": {
+          "id": 375381,
+          "name": "B. Aldama",
+          "firstname": "Brylian Negiehta Dwiki",
+          "lastname": "Aldama",
+          "age": 24,
+          "birth": {
+            "date": "2002-02-23",
+            "place": "Surabaya",
+            "country": "Indonesia"
+          },
+          "nationality": "Indonesia",
+          "height": null,
+          "weight": null,
+          "number": 18,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/375381.png"
+        }
+      },
+      {
+        "player": {
+          "id": 375816,
+          "name": "Ronaldo Aldair Mejía Sandoval",
+          "firstname": "Ronaldo Aldair",
+          "lastname": "Mejía Sandoval",
+          "age": 25,
+          "birth": {
+            "date": "2001-03-16",
+            "place": "Barranquilla",
+            "country": "Colombia"
+          },
+          "nationality": "Colombia",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/375816.png"
+        }
+      },
+      {
+        "player": {
+          "id": 376727,
+          "name": "Abdulla Jaafar Ahmed Aldajah Alsheebani",
+          "firstname": "Abdulla Jaafar Ahmed Aldajah",
+          "lastname": "Alsheebani",
+          "age": 22,
+          "birth": {
+            "date": "2004-01-11",
+            "place": null,
+            "country": "United Arab Emirates"
+          },
+          "nationality": "United Arab Emirates",
+          "height": null,
+          "weight": null,
+          "number": 29,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/376727.png"
+        }
+      },
+      {
+        "player": {
+          "id": 387881,
+          "name": "Jamal Abd Aldaem",
+          "firstname": "Jamal",
+          "lastname": "Abd Aldaem",
+          "age": 31,
+          "birth": {
+            "date": "1995-09-08",
+            "place": null,
+            "country": "Libya"
+          },
+          "nationality": "Libya",
+          "height": null,
+          "weight": null,
+          "number": 23,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/387881.png"
+        }
+      },
+      {
+        "player": {
+          "id": 389024,
+          "name": "Beñat Aldasoro",
+          "firstname": "Beñat",
+          "lastname": "Aldasoro Goikoetxea",
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/389024.png"
+        }
+      },
+      {
+        "player": {
+          "id": 405930,
+          "name": "Javier Alday",
+          "firstname": "Javier",
+          "lastname": "Alday Jiménez",
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/405930.png"
+        }
+      },
+      {
+        "player": {
+          "id": 408170,
+          "name": "M. Aldair",
+          "firstname": null,
+          "lastname": null,
+          "age": 16,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 21,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/408170.png"
+        }
+      },
+      {
+        "player": {
+          "id": 410237,
+          "name": "Rayyan Aldabousi",
+          "firstname": "Rayyan Osama",
+          "lastname": "Aldabousi",
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": "Qatar"
+          },
+          "nationality": "Qatar",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/410237.png"
+        }
+      },
+      {
+        "player": {
+          "id": 426878,
+          "name": "M. Aldama",
+          "firstname": "Matías Román",
+          "lastname": "Aldama Miranda",
+          "age": 23,
+          "birth": {
+            "date": "2003-07-13",
+            "place": null,
+            "country": "Paraguay"
+          },
+          "nationality": "Paraguay",
+          "height": null,
+          "weight": null,
+          "number": 1,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/426878.png"
+        }
+      },
+      {
+        "player": {
+          "id": 430837,
+          "name": "B. Aldana",
+          "firstname": "Blady",
+          "lastname": "Aldana Estrada",
+          "age": 27,
+          "birth": {
+            "date": "1999-10-14",
+            "place": null,
+            "country": "Guatemala"
+          },
+          "nationality": "Guatemala",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/430837.png"
+        }
+      },
+      {
+        "player": {
+          "id": 433075,
+          "name": "Fernando Aldayr Gómez Recinos",
+          "firstname": "Fernando Aldayr",
+          "lastname": "Gómez Recinos",
+          "age": 25,
+          "birth": {
+            "date": "2001-03-05",
+            "place": null,
+            "country": "Guatemala"
+          },
+          "nationality": "Guatemala",
+          "height": "183 cm",
+          "weight": null,
+          "number": 3,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/433075.png"
+        }
+      },
+      {
+        "player": {
+          "id": 436011,
+          "name": "S. Aldan",
+          "firstname": "Sergiu Andrei",
+          "lastname": "Aldan",
+          "age": 29,
+          "birth": {
+            "date": "1997-11-08",
+            "place": null,
+            "country": "Romania"
+          },
+          "nationality": "Romania",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/436011.png"
+        }
+      },
+      {
+        "player": {
+          "id": 439652,
+          "name": "Pablo Aldama",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/439652.png"
+        }
+      },
+      {
+        "player": {
+          "id": 444099,
+          "name": "Diego Aldariz",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/444099.png"
+        }
+      },
+      {
+        "player": {
+          "id": 446374,
+          "name": "C. Aldana",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/446374.png"
+        }
+      },
+      {
+        "player": {
+          "id": 449312,
+          "name": "Francisco Aldahir Valenzuela López",
+          "firstname": "Francisco Aldahir",
+          "lastname": "Valenzuela López",
+          "age": 19,
+          "birth": {
+            "date": "2007-04-13",
+            "place": null,
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": null,
+          "weight": null,
+          "number": 9,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/449312.png"
+        }
+      },
+      {
+        "player": {
+          "id": 450904,
+          "name": "N. Aldanazar",
+          "firstname": null,
+          "lastname": null,
+          "age": 18,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 16,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/450904.png"
+        }
+      },
+      {
+        "player": {
+          "id": 452810,
+          "name": "Alda Ãlafsdóttir",
+          "firstname": "Alda",
+          "lastname": "Ãlafsdóttir",
+          "age": 30,
+          "birth": {
+            "date": "1996-07-25",
+            "place": null,
+            "country": "Iceland"
+          },
+          "nationality": "Iceland",
+          "height": null,
+          "weight": null,
+          "number": 7,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/452810.png"
+        }
+      },
+      {
+        "player": {
+          "id": 477684,
+          "name": "Aner Aldave Tamayo",
+          "firstname": "Aner",
+          "lastname": "Aldave Tamayo",
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/477684.png"
+        }
+      },
+      {
+        "player": {
+          "id": 483964,
+          "name": "Ahmed Aldaghrir",
+          "firstname": "Ahmed Abdullah Ahmed",
+          "lastname": "Al Daghrir",
+          "age": 19,
+          "birth": {
+            "date": "2007-08-13",
+            "place": null,
+            "country": "Saudi Arabia"
+          },
+          "nationality": "Saudi Arabia",
+          "height": "178",
+          "weight": "71",
+          "number": 29,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/483964.png"
+        }
+      },
+      {
+        "player": {
+          "id": 489602,
+          "name": "Ander Aldareguia",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/489602.png"
+        }
+      },
+      {
+        "player": {
+          "id": 494741,
+          "name": "B. Aldashev",
+          "firstname": null,
+          "lastname": null,
+          "age": 17,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 98,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/494741.png"
+        }
+      },
+      {
+        "player": {
+          "id": 496023,
+          "name": "D. Aldana",
+          "firstname": null,
+          "lastname": null,
+          "age": 18,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 13,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/496023.png"
+        }
+      },
+      {
+        "player": {
+          "id": 505720,
+          "name": "Aldair",
+          "firstname": "Aldair Evangelista",
+          "lastname": "da Silva",
+          "age": 26,
+          "birth": {
+            "date": "2000-10-14",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/505720.png"
+        }
+      },
+      {
+        "player": {
+          "id": 513499,
+          "name": "Iker Aldabe",
+          "firstname": "Iker",
+          "lastname": "Aldabe Sola",
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/513499.png"
+        }
+      },
+      {
+        "player": {
+          "id": 518991,
+          "name": "I. Aldabe",
+          "firstname": "Ignacio Martín",
+          "lastname": "Aldabe",
+          "age": 26,
+          "birth": {
+            "date": "2000-02-28",
+            "place": null,
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/518991.png"
+        }
+      },
+      {
+        "player": {
+          "id": 542856,
+          "name": "M. Al Aldahod",
+          "firstname": null,
+          "lastname": null,
+          "age": 33,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 25,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/542856.png"
+        }
+      },
+      {
+        "player": {
+          "id": 554557,
+          "name": "M. Alday",
+          "firstname": null,
+          "lastname": null,
+          "age": 20,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 15,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/554557.png"
+        }
+      },
+      {
+        "player": {
+          "id": 563390,
+          "name": "G. Aldanov",
+          "firstname": null,
+          "lastname": null,
+          "age": 19,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 31,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/563390.png"
+        }
+      },
+      {
+        "player": {
+          "id": 566114,
+          "name": "L. C. Aldana Tamayo C. D.",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/566114.png"
+        }
+      },
+      {
+        "player": {
+          "id": 574845,
+          "name": "D. Aldana",
+          "firstname": null,
+          "lastname": null,
+          "age": 23,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 3,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/574845.png"
+        }
+      },
+      {
+        "player": {
+          "id": 575599,
+          "name": "B. Aldana",
+          "firstname": null,
+          "lastname": null,
+          "age": 26,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 22,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/575599.png"
+        }
+      },
+      {
+        "player": {
+          "id": 576624,
+          "name": "I. Aldabe",
+          "firstname": null,
+          "lastname": null,
+          "age": 25,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 15,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/576624.png"
+        }
+      },
+      {
+        "player": {
+          "id": 578094,
+          "name": "N. Aldanazar",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/578094.png"
+        }
+      },
+      {
+        "player": {
+          "id": 578614,
+          "name": "O. Aldabe Ocio",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/578614.png"
+        }
+      },
+      {
+        "player": {
+          "id": 589418,
+          "name": "Jamal Aldaem",
+          "firstname": null,
+          "lastname": null,
+          "age": 30,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 1,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/589418.png"
+        }
+      },
+      {
+        "player": {
+          "id": 603346,
+          "name": "B. Aldasoro",
+          "firstname": null,
+          "lastname": null,
+          "age": 24,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 3,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/603346.png"
+        }
+      },
+      {
+        "player": {
+          "id": 610376,
+          "name": "B. Aldasoro",
+          "firstname": null,
+          "lastname": null,
+          "age": 24,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 3,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/610376.png"
+        }
+      },
+      {
+        "player": {
+          "id": 611476,
+          "name": "A. Aldave",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/611476.png"
+        }
+      },
+      {
+        "player": {
+          "id": 635136,
+          "name": "Aldair",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/635136.png"
+        }
+      },
+      {
+        "player": {
+          "id": 635747,
+          "name": "P. Aldama",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/635747.png"
+        }
+      },
+      {
+        "player": {
+          "id": 645515,
+          "name": "Aldair",
+          "firstname": null,
+          "lastname": null,
+          "age": 30,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 10,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/645515.png"
+        }
+      },
+      {
+        "player": {
+          "id": 645746,
+          "name": "Aldair",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/645746.png"
+        }
+      },
+      {
+        "player": {
+          "id": 669817,
+          "name": "B. Aldana",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/669817.png"
+        }
+      },
+      {
+        "player": {
+          "id": 682366,
+          "name": "M. Aldawood",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/682366.png"
+        }
+      },
+      {
+        "player": {
+          "id": 682597,
+          "name": "A. Aldalur",
+          "firstname": null,
+          "lastname": null,
+          "age": 34,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 77,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/682597.png"
+        }
+      },
+      {
+        "player": {
+          "id": 683029,
+          "name": "M. Aldawood",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/683029.png"
+        }
+      },
+      {
+        "player": {
+          "id": 689438,
+          "name": "Aldahir Folleco",
+          "firstname": null,
+          "lastname": null,
+          "age": 18,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 57,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/689438.png"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,5023 @@
+{
+  "fecha_utc": "2026-12-05T18:37:29.563837+00:00",
+  "recurso": "players/profiles",
+  "parametros": {
+    "search": "berg",
+    "page": 1
+  },
+  "datos": {
+    "get": "players/profiles",
+    "parameters": {
+      "search": "berg",
+      "page": 1
+    },
+    "errors": [],
+    "results": 250,
+    "paging": {
+      "current": 1,
+      "total": 2
+    },
+    "response": [
+      {
+        "player": {
+          "id": 244,
+          "name": "S. Bergwijn",
+          "firstname": "Steven Charles",
+          "lastname": "Bergwijn",
+          "age": 29,
+          "birth": {
+            "date": "1997-10-08",
+            "place": "Amsterdam",
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": "171",
+          "weight": "74",
+          "number": 34,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/244.png"
+        }
+      },
+      {
+        "player": {
+          "id": 949,
+          "name": "S. von Bergen",
+          "firstname": "Steve",
+          "lastname": "von Bergen",
+          "age": 43,
+          "birth": {
+            "date": "1983-06-10",
+            "place": "Neuchâtel",
+            "country": "Switzerland"
+          },
+          "nationality": "Switzerland",
+          "height": "182 cm",
+          "weight": "79 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/949.png"
+        }
+      },
+      {
+        "player": {
+          "id": 1934,
+          "name": "S. Berge",
+          "firstname": "Sander Gard",
+          "lastname": "Bolin Berge",
+          "age": 28,
+          "birth": {
+            "date": "1998-02-14",
+            "place": "Bærum",
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": "195",
+          "weight": "96",
+          "number": 16,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/1934.png"
+        }
+      },
+      {
+        "player": {
+          "id": 1968,
+          "name": "J. Inge Berget",
+          "firstname": "Jo Inge",
+          "lastname": "Berget",
+          "age": 36,
+          "birth": {
+            "date": "1990-09-11",
+            "place": "Hadeland",
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": "184",
+          "weight": "78",
+          "number": 14,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/1968.png"
+        }
+      },
+      {
+        "player": {
+          "id": 2863,
+          "name": "M. Berg",
+          "firstname": "Bengt Erik Markus",
+          "lastname": "Berg",
+          "age": 40,
+          "birth": {
+            "date": "1986-08-17",
+            "place": "Torsby",
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": "184 cm",
+          "weight": "75 kg",
+          "number": 9,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/2863.png"
+        }
+      },
+      {
+        "player": {
+          "id": 8379,
+          "name": "Vladislav Berg",
+          "firstname": "Vladislav",
+          "lastname": "Berg",
+          "age": 30,
+          "birth": {
+            "date": "1996-06-17",
+            "place": null,
+            "country": "Belarus"
+          },
+          "nationality": "Belarus",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/8379.png"
+        }
+      },
+      {
+        "player": {
+          "id": 8900,
+          "name": "J. Van den Bergh",
+          "firstname": "Jan",
+          "lastname": "Van den Bergh",
+          "age": 32,
+          "birth": {
+            "date": "1994-10-02",
+            "place": "Bonheiden",
+            "country": "Belgium"
+          },
+          "nationality": "Belgium",
+          "height": "189 cm",
+          "weight": "80 kg",
+          "number": 12,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/8900.png"
+        }
+      },
+      {
+        "player": {
+          "id": 9919,
+          "name": "Lucas Bergantin",
+          "firstname": "Lucas",
+          "lastname": "Bergantin Bragança",
+          "age": 25,
+          "birth": {
+            "date": "2001-03-12",
+            "place": "São Paulo",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "192",
+          "weight": "80",
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/9919.png"
+        }
+      },
+      {
+        "player": {
+          "id": 16693,
+          "name": "Marcelo Raúl Bergese Costamagna",
+          "firstname": "Marcelo Raúl",
+          "lastname": "Bergese Costamagna",
+          "age": 41,
+          "birth": {
+            "date": "1985-04-30",
+            "place": "Villa María",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "176 cm",
+          "weight": "75 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/16693.png"
+        }
+      },
+      {
+        "player": {
+          "id": 24960,
+          "name": "J. van den Bergh",
+          "firstname": "Johannes",
+          "lastname": "van den Bergh",
+          "age": 40,
+          "birth": {
+            "date": "1986-11-21",
+            "place": "Viersen",
+            "country": "Germany"
+          },
+          "nationality": "Germany",
+          "height": "183 cm",
+          "weight": "75 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/24960.png"
+        }
+      },
+      {
+        "player": {
+          "id": 25470,
+          "name": "Sebastian Berg",
+          "firstname": "Sebastian",
+          "lastname": "Berg",
+          "age": 35,
+          "birth": {
+            "date": "1990-12-11",
+            "place": null,
+            "country": "Germany"
+          },
+          "nationality": "Germany",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/25470.png"
+        }
+      },
+      {
+        "player": {
+          "id": 25486,
+          "name": "Eric Berger",
+          "firstname": "Eric",
+          "lastname": "Berger",
+          "age": 28,
+          "birth": {
+            "date": "1998-02-25",
+            "place": null,
+            "country": "Germany"
+          },
+          "nationality": "Germany",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/25486.png"
+        }
+      },
+      {
+        "player": {
+          "id": 25583,
+          "name": "J. Berger",
+          "firstname": "Johann",
+          "lastname": "Berger",
+          "age": 27,
+          "birth": {
+            "date": "1999-07-23",
+            "place": "Rostock",
+            "country": "Germany"
+          },
+          "nationality": "Germany",
+          "height": "184",
+          "weight": null,
+          "number": 8,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/25583.png"
+        }
+      },
+      {
+        "player": {
+          "id": 25813,
+          "name": "Theodor Bergmann",
+          "firstname": "Theodor",
+          "lastname": "Bergmann",
+          "age": 30,
+          "birth": {
+            "date": "1996-11-08",
+            "place": "Bad Langensalza",
+            "country": "Germany"
+          },
+          "nationality": "Germany",
+          "height": "181 cm",
+          "weight": "75 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/25813.png"
+        }
+      },
+      {
+        "player": {
+          "id": 25924,
+          "name": "E. Berggreen",
+          "firstname": "Emil",
+          "lastname": "Berggreen",
+          "age": 33,
+          "birth": {
+            "date": "1993-05-10",
+            "place": "Helsingør",
+            "country": "Denmark"
+          },
+          "nationality": "Denmark",
+          "height": "194 cm",
+          "weight": "89 kg",
+          "number": 11,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/25924.png"
+        }
+      },
+      {
+        "player": {
+          "id": 28860,
+          "name": "Gardar Bergmann Gunnlaugsson",
+          "firstname": "Gardar",
+          "lastname": "Bergmann Gunnlaugsson",
+          "age": 43,
+          "birth": {
+            "date": "1983-04-25",
+            "place": "Akranes",
+            "country": "Iceland"
+          },
+          "nationality": "Iceland",
+          "height": "182 cm",
+          "weight": "79 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/28860.png"
+        }
+      },
+      {
+        "player": {
+          "id": 31254,
+          "name": "Dario Bergamelli",
+          "firstname": "Dario",
+          "lastname": "Bergamelli",
+          "age": 39,
+          "birth": {
+            "date": "1987-04-26",
+            "place": "Alzano Lombardo",
+            "country": "Italy"
+          },
+          "nationality": "Italy",
+          "height": "185 cm",
+          "weight": "77 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/31254.png"
+        }
+      },
+      {
+        "player": {
+          "id": 36870,
+          "name": "Roland Bergkamp",
+          "firstname": "Roland",
+          "lastname": "Bergkamp",
+          "age": 35,
+          "birth": {
+            "date": "1991-04-03",
+            "place": "Amstelveen",
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": "194 cm",
+          "weight": "84 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/36870.png"
+        }
+      },
+      {
+        "player": {
+          "id": 36883,
+          "name": "L. Bergsma",
+          "firstname": "Léon",
+          "lastname": "Bergsma",
+          "age": 29,
+          "birth": {
+            "date": "1997-01-25",
+            "place": "Amsterdam",
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": "187",
+          "weight": "75",
+          "number": 21,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/36883.png"
+        }
+      },
+      {
+        "player": {
+          "id": 36922,
+          "name": "S. van den Berg",
+          "firstname": "Sepp",
+          "lastname": "van den Berg",
+          "age": 24,
+          "birth": {
+            "date": "2001-12-20",
+            "place": "Zwolle",
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": "189",
+          "weight": "74",
+          "number": 4,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/36922.png"
+        }
+      },
+      {
+        "player": {
+          "id": 36989,
+          "name": "M. van Bergen",
+          "firstname": "Mitchell",
+          "lastname": "van Bergen",
+          "age": 27,
+          "birth": {
+            "date": "1999-08-27",
+            "place": "Oss",
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": "170",
+          "weight": "56",
+          "number": 7,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/36989.png"
+        }
+      },
+      {
+        "player": {
+          "id": 37160,
+          "name": "S. Berghuis",
+          "firstname": "Steven",
+          "lastname": "Berghuis",
+          "age": 34,
+          "birth": {
+            "date": "1991-12-19",
+            "place": "Apeldoorn",
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": "182",
+          "weight": "75",
+          "number": 23,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/37160.png"
+        }
+      },
+      {
+        "player": {
+          "id": 37168,
+          "name": "E. Bergström",
+          "firstname": "Emil Evert",
+          "lastname": "Bergström",
+          "age": 33,
+          "birth": {
+            "date": "1993-05-19",
+            "place": "Stockholm",
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": "188",
+          "weight": "85",
+          "number": 31,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/37168.png"
+        }
+      },
+      {
+        "player": {
+          "id": 37258,
+          "name": "T. van de Berg",
+          "firstname": "Tim",
+          "lastname": "van de Berg",
+          "age": 29,
+          "birth": {
+            "date": "1997-11-23",
+            "place": "Maarssen",
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": "189 cm",
+          "weight": "74 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/37258.png"
+        }
+      },
+      {
+        "player": {
+          "id": 37375,
+          "name": "Joey van den Berg",
+          "firstname": "Joey",
+          "lastname": "van den Berg",
+          "age": 40,
+          "birth": {
+            "date": "1986-02-13",
+            "place": "Nijeveen",
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": "182 cm",
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/37375.png"
+        }
+      },
+      {
+        "player": {
+          "id": 37629,
+          "name": "M. Bergsen",
+          "firstname": "Menno",
+          "lastname": "Bergsen",
+          "age": 27,
+          "birth": {
+            "date": "1999-08-26",
+            "place": null,
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": "186 cm",
+          "weight": null,
+          "number": 1,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/37629.png"
+        }
+      },
+      {
+        "player": {
+          "id": 37967,
+          "name": "V. van den Berg",
+          "firstname": "Vincent",
+          "lastname": "van den Berg",
+          "age": 37,
+          "birth": {
+            "date": "1989-01-19",
+            "place": null,
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": "183 cm",
+          "weight": "75 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/37967.png"
+        }
+      },
+      {
+        "player": {
+          "id": 38248,
+          "name": "Kim Van den Bergh",
+          "firstname": "Kim",
+          "lastname": "Van den Bergh",
+          "age": 41,
+          "birth": {
+            "date": "1985-08-01",
+            "place": null,
+            "country": "Belgium"
+          },
+          "nationality": "Belgium",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/38248.png"
+        }
+      },
+      {
+        "player": {
+          "id": 38308,
+          "name": "F. van den Berg",
+          "firstname": "Ferdy",
+          "lastname": "van den Berg",
+          "age": 37,
+          "birth": {
+            "date": "1989-08-05",
+            "place": null,
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/38308.png"
+        }
+      },
+      {
+        "player": {
+          "id": 38376,
+          "name": "B. van den Berg",
+          "firstname": "Boris",
+          "lastname": "van den Berg",
+          "age": 28,
+          "birth": {
+            "date": "1998-03-20",
+            "place": null,
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/38376.png"
+        }
+      },
+      {
+        "player": {
+          "id": 38377,
+          "name": "D. van den Berg",
+          "firstname": "Dustin",
+          "lastname": "van den Berg",
+          "age": 28,
+          "birth": {
+            "date": "1998-05-18",
+            "place": null,
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/38377.png"
+        }
+      },
+      {
+        "player": {
+          "id": 39057,
+          "name": "V. Bergan",
+          "firstname": "Vegard",
+          "lastname": "Amundsen Bergan",
+          "age": 31,
+          "birth": {
+            "date": "1995-02-20",
+            "place": "Porsgrunn",
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": "193 cm",
+          "weight": "85 kg",
+          "number": 4,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/39057.png"
+        }
+      },
+      {
+        "player": {
+          "id": 39064,
+          "name": "P. Berg",
+          "firstname": "Patrick",
+          "lastname": "Berg",
+          "age": 29,
+          "birth": {
+            "date": "1997-11-24",
+            "place": null,
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": "178",
+          "weight": null,
+          "number": 7,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/39064.png"
+        }
+      },
+      {
+        "player": {
+          "id": 39087,
+          "name": "F. Semb Berge",
+          "firstname": "Fredrik",
+          "lastname": "Semb Berge",
+          "age": 36,
+          "birth": {
+            "date": "1990-02-06",
+            "place": "Skien",
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": "189 cm",
+          "weight": "82 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/39087.png"
+        }
+      },
+      {
+        "player": {
+          "id": 39228,
+          "name": "D. Bergqvist",
+          "firstname": "Jan Douglas",
+          "lastname": "Bergqvist",
+          "age": 33,
+          "birth": {
+            "date": "1993-03-29",
+            "place": "Stockholm",
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": "184",
+          "weight": "76",
+          "number": 5,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/39228.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41057,
+          "name": "S. Bergier",
+          "firstname": "Sebastian",
+          "lastname": "Bergier",
+          "age": 26,
+          "birth": {
+            "date": "1999-12-20",
+            "place": "Wrocław",
+            "country": "Poland"
+          },
+          "nationality": "Poland",
+          "height": "183",
+          "weight": "75",
+          "number": 99,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/41057.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41232,
+          "name": "Z. Bergdich",
+          "firstname": "Zakarya",
+          "lastname": "Bergdich",
+          "age": 37,
+          "birth": {
+            "date": "1989-01-07",
+            "place": "Compiègne",
+            "country": "France"
+          },
+          "nationality": "Morocco",
+          "height": "178 cm",
+          "weight": "69 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/41232.png"
+        }
+      },
+      {
+        "player": {
+          "id": 46796,
+          "name": "Álex Bergantiños",
+          "firstname": "Alejandro",
+          "lastname": "Bergantiños García",
+          "age": 41,
+          "birth": {
+            "date": "1985-06-07",
+            "place": "A Coruña",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "177 cm",
+          "weight": "71 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/46796.png"
+        }
+      },
+      {
+        "player": {
+          "id": 47259,
+          "name": "Bergara",
+          "firstname": "Markel",
+          "lastname": "Bergara Larrañaga",
+          "age": 40,
+          "birth": {
+            "date": "1986-05-05",
+            "place": "Elgoibar",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "180 cm",
+          "weight": "74 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/47259.png"
+        }
+      },
+      {
+        "player": {
+          "id": 47646,
+          "name": "M. Bergsten",
+          "firstname": "Anders Marcus",
+          "lastname": "Bergsten",
+          "age": 27,
+          "birth": {
+            "date": "1999-06-16",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/47646.png"
+        }
+      },
+      {
+        "player": {
+          "id": 47648,
+          "name": "Nils Pontus Mattias Hindrikes-Bergström",
+          "firstname": "Nils Pontus Mattias",
+          "lastname": "Hindrikes-Bergström",
+          "age": 36,
+          "birth": {
+            "date": "1990-04-04",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": "181 cm",
+          "weight": "70 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/47648.png"
+        }
+      },
+      {
+        "player": {
+          "id": 47729,
+          "name": "J. Bergström",
+          "firstname": "Anders Jacob",
+          "lastname": "Bergström",
+          "age": 31,
+          "birth": {
+            "date": "1995-04-26",
+            "place": "Karlskrona",
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": "195",
+          "weight": "95",
+          "number": 18,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/47729.png"
+        }
+      },
+      {
+        "player": {
+          "id": 47745,
+          "name": "Marcus Bergholtz",
+          "firstname": "Marcus",
+          "lastname": "Bergholtz",
+          "age": 36,
+          "birth": {
+            "date": "1989-12-15",
+            "place": "Örkelljunga",
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": "186 cm",
+          "weight": "80 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/47745.png"
+        }
+      },
+      {
+        "player": {
+          "id": 47839,
+          "name": "E. Berger",
+          "firstname": "Henrik Emil",
+          "lastname": "Hahne Berger",
+          "age": 35,
+          "birth": {
+            "date": "1991-05-23",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": "172 cm",
+          "weight": "73 kg",
+          "number": 7,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/47839.png"
+        }
+      },
+      {
+        "player": {
+          "id": 47855,
+          "name": "M. Berg",
+          "firstname": "Axel Månz Fabian",
+          "lastname": "Berg",
+          "age": 37,
+          "birth": {
+            "date": "1989-04-04",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": "191 cm",
+          "weight": "82 kg",
+          "number": 3,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/47855.png"
+        }
+      },
+      {
+        "player": {
+          "id": 48010,
+          "name": "G. Berggren",
+          "firstname": "Karl Gustav Vilhelm",
+          "lastname": "Berggren",
+          "age": 29,
+          "birth": {
+            "date": "1997-09-07",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": "187",
+          "weight": "80",
+          "number": 5,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/48010.png"
+        }
+      },
+      {
+        "player": {
+          "id": 48038,
+          "name": "E. Berg",
+          "firstname": "Erik",
+          "lastname": "Berg",
+          "age": 37,
+          "birth": {
+            "date": "1988-12-30",
+            "place": "Falkenberg",
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": "191 cm",
+          "weight": "84 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/48038.png"
+        }
+      },
+      {
+        "player": {
+          "id": 48169,
+          "name": "O. Berg",
+          "firstname": "Oliver",
+          "lastname": "Berg",
+          "age": 33,
+          "birth": {
+            "date": "1993-08-28",
+            "place": null,
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": "178",
+          "weight": "74",
+          "number": 10,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/48169.png"
+        }
+      },
+      {
+        "player": {
+          "id": 48198,
+          "name": "Í. Bergmann Jóhannesson",
+          "firstname": "Ísak",
+          "lastname": "Bergmann Jóhannesson",
+          "age": 23,
+          "birth": {
+            "date": "2003-03-23",
+            "place": "Sutton Coldfield",
+            "country": "England"
+          },
+          "nationality": "Iceland",
+          "height": "180",
+          "weight": "72",
+          "number": 8,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/48198.png"
+        }
+      },
+      {
+        "player": {
+          "id": 51585,
+          "name": "G. Bergessio",
+          "firstname": "Gonzalo Rubén",
+          "lastname": "Bergessio",
+          "age": 42,
+          "birth": {
+            "date": "1984-07-20",
+            "place": "Córdoba",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "179 cm",
+          "weight": "74 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/51585.png"
+        }
+      },
+      {
+        "player": {
+          "id": 57202,
+          "name": "S. Berge",
+          "firstname": "Sebastian",
+          "lastname": "Remme Berge",
+          "age": 31,
+          "birth": {
+            "date": "1995-09-29",
+            "place": "Fredrikstad",
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": "177 cm",
+          "weight": "74 kg",
+          "number": 10,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/57202.png"
+        }
+      },
+      {
+        "player": {
+          "id": 57243,
+          "name": "E. Berger",
+          "firstname": "Espen",
+          "lastname": "Hammer Berger",
+          "age": 32,
+          "birth": {
+            "date": "1994-03-09",
+            "place": null,
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": null,
+          "weight": null,
+          "number": 3,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/57243.png"
+        }
+      },
+      {
+        "player": {
+          "id": 57343,
+          "name": "Jonas Bergersen",
+          "firstname": "Jonas",
+          "lastname": "Bergersen",
+          "age": 32,
+          "birth": {
+            "date": "1994-09-27",
+            "place": null,
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/57343.png"
+        }
+      },
+      {
+        "player": {
+          "id": 57344,
+          "name": "F. Berglie",
+          "firstname": "Fredrik Tobias",
+          "lastname": "Berglie",
+          "age": 29,
+          "birth": {
+            "date": "1996-12-28",
+            "place": null,
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": null,
+          "weight": null,
+          "number": 5,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/57344.png"
+        }
+      },
+      {
+        "player": {
+          "id": 57431,
+          "name": "Kristian Bergheim Rutlin",
+          "firstname": "Kristian Bergheim",
+          "lastname": "Rutlin",
+          "age": 27,
+          "birth": {
+            "date": "1999-06-14",
+            "place": "Sogndal",
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": "183 cm",
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/57431.png"
+        }
+      },
+      {
+        "player": {
+          "id": 57481,
+          "name": "Simen Berg Melby",
+          "firstname": "Simen Berg",
+          "lastname": "Melby",
+          "age": 29,
+          "birth": {
+            "date": "1997-11-30",
+            "place": null,
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": "178 cm",
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/57481.png"
+        }
+      },
+      {
+        "player": {
+          "id": 57514,
+          "name": "Vegard  Bergstedt Lysvoll",
+          "firstname": "Vegard",
+          "lastname": "Bergstedt Lysvoll",
+          "age": 37,
+          "birth": {
+            "date": "1989-08-16",
+            "place": "Bodø",
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": "171 cm",
+          "weight": "67 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/57514.png"
+        }
+      },
+      {
+        "player": {
+          "id": 61580,
+          "name": "A. Bergmann",
+          "firstname": "Alex",
+          "lastname": "Bergmann Arnarsson",
+          "age": 26,
+          "birth": {
+            "date": "1999-12-27",
+            "place": "Akranes",
+            "country": "Iceland"
+          },
+          "nationality": "Iceland",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/61580.png"
+        }
+      },
+      {
+        "player": {
+          "id": 61697,
+          "name": "D. Bergsson",
+          "firstname": "Daði",
+          "lastname": "Bergsson",
+          "age": 31,
+          "birth": {
+            "date": "1995-03-11",
+            "place": "Reykjavík",
+            "country": "Iceland"
+          },
+          "nationality": "Iceland",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/61697.png"
+        }
+      },
+      {
+        "player": {
+          "id": 61794,
+          "name": "Bergvin Jóhannsson",
+          "firstname": "Bergvin",
+          "lastname": "Jóhannsson",
+          "age": 31,
+          "birth": {
+            "date": "1995-01-22",
+            "place": null,
+            "country": "Iceland"
+          },
+          "nationality": "Iceland",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/61794.png"
+        }
+      },
+      {
+        "player": {
+          "id": 67468,
+          "name": "E. Bergamin",
+          "firstname": "Eros",
+          "lastname": "Bergamin",
+          "age": 36,
+          "birth": {
+            "date": "1990-05-24",
+            "place": null,
+            "country": "Australia"
+          },
+          "nationality": "Australia",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/67468.png"
+        }
+      },
+      {
+        "player": {
+          "id": 68432,
+          "name": "D. van den Berg",
+          "firstname": "Danny",
+          "lastname": "van den Berg",
+          "age": 34,
+          "birth": {
+            "date": "1992-09-20",
+            "place": null,
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/68432.png"
+        }
+      },
+      {
+        "player": {
+          "id": 68768,
+          "name": "V. Bergamaschi",
+          "firstname": "Valentina",
+          "lastname": "Bergamaschi",
+          "age": 29,
+          "birth": {
+            "date": "1997-01-22",
+            "place": "Varese",
+            "country": "Italy"
+          },
+          "nationality": "Italy",
+          "height": "168",
+          "weight": "57",
+          "number": 23,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/68768.png"
+        }
+      },
+      {
+        "player": {
+          "id": 71066,
+          "name": "Philip Alexander Bergqvist Rasmussen",
+          "firstname": "Philip Alexander",
+          "lastname": "Bergqvist Rasmussen",
+          "age": 37,
+          "birth": {
+            "date": "1989-01-12",
+            "place": "København",
+            "country": "Denmark"
+          },
+          "nationality": "Denmark",
+          "height": "183 cm",
+          "weight": "80 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/71066.png"
+        }
+      },
+      {
+        "player": {
+          "id": 72598,
+          "name": "Bergsveinn Ás Haflidason",
+          "firstname": "Bergsveinn Ás",
+          "lastname": "Haflidason",
+          "age": 26,
+          "birth": {
+            "date": "2000-03-22",
+            "place": null,
+            "country": "Iceland"
+          },
+          "nationality": "Iceland",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/72598.png"
+        }
+      },
+      {
+        "player": {
+          "id": 72676,
+          "name": "Bergur Jónmundsson",
+          "firstname": "Bergur",
+          "lastname": "Jónmundsson",
+          "age": 36,
+          "birth": {
+            "date": "1990-01-04",
+            "place": null,
+            "country": "Iceland"
+          },
+          "nationality": "Iceland",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/72676.png"
+        }
+      },
+      {
+        "player": {
+          "id": 72739,
+          "name": "Haraldur Bergvinsson",
+          "firstname": "Haraldur",
+          "lastname": "Bergvinsson",
+          "age": 34,
+          "birth": {
+            "date": "1992-06-22",
+            "place": null,
+            "country": "Iceland"
+          },
+          "nationality": "Iceland",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/72739.png"
+        }
+      },
+      {
+        "player": {
+          "id": 72758,
+          "name": "Hafþór Berg Ríkarðsson",
+          "firstname": "Hafþór Berg",
+          "lastname": "Ríkarðsson",
+          "age": 26,
+          "birth": {
+            "date": "2000-02-28",
+            "place": null,
+            "country": "Iceland"
+          },
+          "nationality": "Iceland",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/72758.png"
+        }
+      },
+      {
+        "player": {
+          "id": 72936,
+          "name": "Mikkjal Á Bergi",
+          "firstname": "Mikkjal",
+          "lastname": "Á Bergi",
+          "age": 29,
+          "birth": {
+            "date": "1997-02-03",
+            "place": null,
+            "country": "Faroe Islands"
+          },
+          "nationality": "Faroe Islands",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/72936.png"
+        }
+      },
+      {
+        "player": {
+          "id": 73038,
+          "name": "Erland Berg Danielsen",
+          "firstname": "Erland Berg",
+          "lastname": "Danielsen",
+          "age": 36,
+          "birth": {
+            "date": "1990-05-16",
+            "place": null,
+            "country": "Faroe Islands"
+          },
+          "nationality": "Faroe Islands",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/73038.png"
+        }
+      },
+      {
+        "player": {
+          "id": 74877,
+          "name": "Hugo Damián Bergese",
+          "firstname": "Hugo Damián",
+          "lastname": "Bergese",
+          "age": 38,
+          "birth": {
+            "date": "1988-02-05",
+            "place": "Sunchales",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/74877.png"
+        }
+      },
+      {
+        "player": {
+          "id": 77619,
+          "name": "S. Bergmeister",
+          "firstname": "Stefan",
+          "lastname": "Bergmeister",
+          "age": 30,
+          "birth": {
+            "date": "1996-07-18",
+            "place": "Schwarzach im Pongau",
+            "country": "Austria"
+          },
+          "nationality": "Austria",
+          "height": "174 cm",
+          "weight": "65 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/77619.png"
+        }
+      },
+      {
+        "player": {
+          "id": 77665,
+          "name": "Bérgson",
+          "firstname": "Bérgson Gustavo",
+          "lastname": "Silveira da Silva",
+          "age": 35,
+          "birth": {
+            "date": "1991-02-09",
+            "place": "Alegrete",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "181",
+          "weight": "76",
+          "number": 9,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/77665.png"
+        }
+      },
+      {
+        "player": {
+          "id": 78270,
+          "name": "M. Berger",
+          "firstname": "Michael",
+          "lastname": "Berger",
+          "age": 36,
+          "birth": {
+            "date": "1990-12-01",
+            "place": "Deutschlandsberg",
+            "country": "Austria"
+          },
+          "nationality": "Austria",
+          "height": "183 cm",
+          "weight": "75 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/78270.png"
+        }
+      },
+      {
+        "player": {
+          "id": 78284,
+          "name": "C. Berger",
+          "firstname": "Christian",
+          "lastname": "Berger",
+          "age": 29,
+          "birth": {
+            "date": "1997-05-09",
+            "place": null,
+            "country": "Austria"
+          },
+          "nationality": "Austria",
+          "height": "185",
+          "weight": "81",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/78284.png"
+        }
+      },
+      {
+        "player": {
+          "id": 78382,
+          "name": "Thomas Bergmann",
+          "firstname": "Thomas",
+          "lastname": "Bergmann",
+          "age": 37,
+          "birth": {
+            "date": "1989-09-20",
+            "place": "Wien",
+            "country": "Austria"
+          },
+          "nationality": "Austria",
+          "height": "177 cm",
+          "weight": "75 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/78382.png"
+        }
+      },
+      {
+        "player": {
+          "id": 81944,
+          "name": "A. Berger",
+          "firstname": "Ann-Katrin",
+          "lastname": "Berger",
+          "age": 36,
+          "birth": {
+            "date": "1990-10-09",
+            "place": "Göppingen",
+            "country": "Germany"
+          },
+          "nationality": "Germany",
+          "height": "180",
+          "weight": "63",
+          "number": 30,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/81944.png"
+        }
+      },
+      {
+        "player": {
+          "id": 83118,
+          "name": "Arnhold Berg",
+          "firstname": "Arnhold",
+          "lastname": "Berg",
+          "age": 43,
+          "birth": {
+            "date": "1983-09-07",
+            "place": null,
+            "country": "Faroe Islands"
+          },
+          "nationality": "Faroe Islands",
+          "height": "177",
+          "weight": null,
+          "number": 25,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/83118.png"
+        }
+      },
+      {
+        "player": {
+          "id": 83133,
+          "name": "M. Bergvold",
+          "firstname": "Martin",
+          "lastname": "Bergvold",
+          "age": 42,
+          "birth": {
+            "date": "1984-02-20",
+            "place": "Rodovre",
+            "country": "Denmark"
+          },
+          "nationality": "Denmark",
+          "height": "184 cm",
+          "weight": "70 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/83133.png"
+        }
+      },
+      {
+        "player": {
+          "id": 83183,
+          "name": "Bergtórur Thomsen",
+          "firstname": "Bergtórur",
+          "lastname": "Thomsen",
+          "age": 32,
+          "birth": {
+            "date": "1994-04-04",
+            "place": null,
+            "country": "Faroe Islands"
+          },
+          "nationality": "Faroe Islands",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/83183.png"
+        }
+      },
+      {
+        "player": {
+          "id": 83378,
+          "name": "Juho-Teppo Berg",
+          "firstname": "Juho-Teppo",
+          "lastname": "Berg",
+          "age": 34,
+          "birth": {
+            "date": "1992-11-25",
+            "place": null,
+            "country": "Finland"
+          },
+          "nationality": "Finland",
+          "height": "172 cm",
+          "weight": "63 kg",
+          "number": 8,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/83378.png"
+        }
+      },
+      {
+        "player": {
+          "id": 84336,
+          "name": "Adrien Bergere",
+          "firstname": "Adrien",
+          "lastname": "Bergere",
+          "age": 35,
+          "birth": {
+            "date": "1991-01-29",
+            "place": null,
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/84336.png"
+        }
+      },
+      {
+        "player": {
+          "id": 85615,
+          "name": "B. Bergougnoux",
+          "firstname": "Bryan",
+          "lastname": "Bergougnoux",
+          "age": 43,
+          "birth": {
+            "date": "1983-01-12",
+            "place": "Lyon",
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": "178 cm",
+          "weight": "75 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/85615.png"
+        }
+      },
+      {
+        "player": {
+          "id": 87500,
+          "name": "E. Berglund",
+          "firstname": "Emma Sofia",
+          "lastname": "Berglund",
+          "age": 37,
+          "birth": {
+            "date": "1988-12-19",
+            "place": "Täfteå",
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": "172 cm",
+          "weight": "64 kg",
+          "number": 25,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/87500.png"
+        }
+      },
+      {
+        "player": {
+          "id": 88049,
+          "name": "R. Berger",
+          "firstname": "Robert",
+          "lastname": "Berger",
+          "age": 30,
+          "birth": {
+            "date": "1996-11-07",
+            "place": "Bad Muskau",
+            "country": "Germany"
+          },
+          "nationality": "Kazakhstan",
+          "height": "179",
+          "weight": "80",
+          "number": 2,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/88049.png"
+        }
+      },
+      {
+        "player": {
+          "id": 88894,
+          "name": "Francisco Emiliano Techera Bergalo",
+          "firstname": "Francisco Emiliano",
+          "lastname": "Techera Bergalo",
+          "age": 31,
+          "birth": {
+            "date": "1994-12-16",
+            "place": "Maldonado",
+            "country": "Uruguay"
+          },
+          "nationality": "Uruguay",
+          "height": "180 cm",
+          "weight": "74 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/88894.png"
+        }
+      },
+      {
+        "player": {
+          "id": 89783,
+          "name": "B. Bergsson",
+          "firstname": "Arnar Bragi",
+          "lastname": "Bergsson",
+          "age": 33,
+          "birth": {
+            "date": "1993-04-30",
+            "place": null,
+            "country": "Iceland"
+          },
+          "nationality": "Iceland",
+          "height": "184 cm",
+          "weight": "76 kg",
+          "number": 8,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/89783.png"
+        }
+      },
+      {
+        "player": {
+          "id": 90877,
+          "name": "D. Berger",
+          "firstname": "Danny Kevin",
+          "lastname": "Berger",
+          "age": 28,
+          "birth": {
+            "date": "1998-02-17",
+            "place": null,
+            "country": "Germany"
+          },
+          "nationality": "Germany",
+          "height": null,
+          "weight": null,
+          "number": 25,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/90877.png"
+        }
+      },
+      {
+        "player": {
+          "id": 93287,
+          "name": "Niek van den Berg",
+          "firstname": "Niek",
+          "lastname": "van den Berg",
+          "age": 29,
+          "birth": {
+            "date": "1997-07-23",
+            "place": null,
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/93287.png"
+        }
+      },
+      {
+        "player": {
+          "id": 93820,
+          "name": "Joey van den Berg",
+          "firstname": "Joey",
+          "lastname": "van den Berg",
+          "age": 29,
+          "birth": {
+            "date": "1997-04-03",
+            "place": null,
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/93820.png"
+        }
+      },
+      {
+        "player": {
+          "id": 93946,
+          "name": "Niek van de Berg",
+          "firstname": "Niek",
+          "lastname": "van de Berg",
+          "age": 35,
+          "birth": {
+            "date": "1991-08-10",
+            "place": null,
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/93946.png"
+        }
+      },
+      {
+        "player": {
+          "id": 94078,
+          "name": "Davey van de Berg",
+          "firstname": "Davey",
+          "lastname": "van de Berg",
+          "age": 29,
+          "birth": {
+            "date": "1997-09-13",
+            "place": "Moordrecht",
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": "184 cm",
+          "weight": "75 kg",
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/94078.png"
+        }
+      },
+      {
+        "player": {
+          "id": 94159,
+          "name": "Thijs  van den Berg",
+          "firstname": "Thijs",
+          "lastname": "van den Berg",
+          "age": 36,
+          "birth": {
+            "date": "1990-01-26",
+            "place": null,
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": null,
+          "weight": null,
+          "number": 4,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/94159.png"
+        }
+      },
+      {
+        "player": {
+          "id": 94250,
+          "name": "Gijs van den Berg",
+          "firstname": "Gijs",
+          "lastname": "van den Berg",
+          "age": 33,
+          "birth": {
+            "date": "1993-06-22",
+            "place": null,
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/94250.png"
+        }
+      },
+      {
+        "player": {
+          "id": 94603,
+          "name": "Ulrik Reinaldo Berglann",
+          "firstname": "Ulrik Reinaldo",
+          "lastname": "Berglann",
+          "age": 34,
+          "birth": {
+            "date": "1992-05-31",
+            "place": "Sao Paolo",
+            "country": "Brazil"
+          },
+          "nationality": "Norway",
+          "height": "170 cm",
+          "weight": "68 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/94603.png"
+        }
+      },
+      {
+        "player": {
+          "id": 94885,
+          "name": "Aksel Berget Skjølsvik",
+          "firstname": "Aksel Berget",
+          "lastname": "Skjølsvik",
+          "age": 39,
+          "birth": {
+            "date": "1987-05-15",
+            "place": "Åndalsnes",
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": "174 cm",
+          "weight": "73 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/94885.png"
+        }
+      },
+      {
+        "player": {
+          "id": 94892,
+          "name": "Kjetil Berge",
+          "firstname": "Kjetil",
+          "lastname": "Berge",
+          "age": 45,
+          "birth": {
+            "date": "1981-06-05",
+            "place": "Kvinnherad",
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": "185 cm",
+          "weight": "80 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/94892.png"
+        }
+      },
+      {
+        "player": {
+          "id": 94946,
+          "name": "D. Berg",
+          "firstname": "Daniel",
+          "lastname": "Berg",
+          "age": 35,
+          "birth": {
+            "date": "1991-07-03",
+            "place": "Bærum",
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": "181 cm",
+          "weight": "72 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/94946.png"
+        }
+      },
+      {
+        "player": {
+          "id": 94974,
+          "name": "Trym Bergan Solli",
+          "firstname": "Trym Bergan",
+          "lastname": "Solli",
+          "age": 29,
+          "birth": {
+            "date": "1997-04-02",
+            "place": null,
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/94974.png"
+        }
+      },
+      {
+        "player": {
+          "id": 98939,
+          "name": "Kristopher Charles Bergman",
+          "firstname": "Kristopher Charles",
+          "lastname": "Bergman",
+          "age": 37,
+          "birth": {
+            "date": "1989-01-31",
+            "place": null,
+            "country": "South Africa"
+          },
+          "nationality": "South Africa",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/98939.png"
+        }
+      },
+      {
+        "player": {
+          "id": 99863,
+          "name": "M. van den Berg",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/99863.png"
+        }
+      },
+      {
+        "player": {
+          "id": 100021,
+          "name": "V. Bergh",
+          "firstname": "Erik Viktor",
+          "lastname": "Bergh",
+          "age": 27,
+          "birth": {
+            "date": "1999-07-26",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": "172",
+          "weight": null,
+          "number": 33,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/100021.png"
+        }
+      },
+      {
+        "player": {
+          "id": 100028,
+          "name": "Teddy Bergqvist",
+          "firstname": "Teddy",
+          "lastname": "Bergqvist",
+          "age": 27,
+          "birth": {
+            "date": "1999-03-16",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": "179 cm",
+          "weight": "72 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/100028.png"
+        }
+      },
+      {
+        "player": {
+          "id": 100035,
+          "name": "J. Bergman",
+          "firstname": "Jakob",
+          "lastname": "Bergman",
+          "age": 30,
+          "birth": {
+            "date": "1996-01-02",
+            "place": "Uppsala",
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": "180 cm",
+          "weight": "65 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/100035.png"
+        }
+      },
+      {
+        "player": {
+          "id": 100103,
+          "name": "Måns Berggren",
+          "firstname": "Måns",
+          "lastname": "Berggren",
+          "age": 25,
+          "birth": {
+            "date": "2001-05-29",
+            "place": "Gävle",
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": 13,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/100103.png"
+        }
+      },
+      {
+        "player": {
+          "id": 100107,
+          "name": "O. Bergman",
+          "firstname": "Oliver",
+          "lastname": "Bergman",
+          "age": 33,
+          "birth": {
+            "date": "1993-06-04",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": 93,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/100107.png"
+        }
+      },
+      {
+        "player": {
+          "id": 100167,
+          "name": "Gabriel Berg",
+          "firstname": "Gabriel",
+          "lastname": "Berg",
+          "age": 24,
+          "birth": {
+            "date": "2002-12-04",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/100167.png"
+        }
+      },
+      {
+        "player": {
+          "id": 100349,
+          "name": "Hugo Bergman",
+          "firstname": "Hugo",
+          "lastname": "Bergman",
+          "age": 27,
+          "birth": {
+            "date": "1999-04-20",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": "183 cm",
+          "weight": "76 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/100349.png"
+        }
+      },
+      {
+        "player": {
+          "id": 100467,
+          "name": "Gino Berg",
+          "firstname": "Gino",
+          "lastname": "Berg",
+          "age": 28,
+          "birth": {
+            "date": "1998-07-03",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/100467.png"
+        }
+      },
+      {
+        "player": {
+          "id": 100477,
+          "name": "Oscar Berglund",
+          "firstname": "Oscar",
+          "lastname": "Berglund",
+          "age": 42,
+          "birth": {
+            "date": "1984-04-13",
+            "place": "Örebro",
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": "200 cm",
+          "weight": "97 kg",
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/100477.png"
+        }
+      },
+      {
+        "player": {
+          "id": 101703,
+          "name": "Sultan Saleh  Berghush Jaralla Al Menhali",
+          "firstname": "Sultan Saleh",
+          "lastname": "Berghush Jaralla Al Menhali",
+          "age": 37,
+          "birth": {
+            "date": "1989-01-18",
+            "place": null,
+            "country": "United Arab Emirates"
+          },
+          "nationality": "United Arab Emirates",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/101703.png"
+        }
+      },
+      {
+        "player": {
+          "id": 106525,
+          "name": "Berguinho",
+          "firstname": "Rosebergne",
+          "lastname": "da Silva",
+          "age": 29,
+          "birth": {
+            "date": "1997-02-18",
+            "place": "Natal",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "185",
+          "weight": "77",
+          "number": 97,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/106525.png"
+        }
+      },
+      {
+        "player": {
+          "id": 106533,
+          "name": "Edenílson Bergonsi",
+          "firstname": "Edenílson",
+          "lastname": "Bergonsi",
+          "age": 39,
+          "birth": {
+            "date": "1987-09-13",
+            "place": "Carlos Barbosa",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "183 cm",
+          "weight": "80 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/106533.png"
+        }
+      },
+      {
+        "player": {
+          "id": 107237,
+          "name": "H. Bergman",
+          "firstname": "Jan Nils Hugo",
+          "lastname": "Bergman",
+          "age": 24,
+          "birth": {
+            "date": "2002-06-22",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/107237.png"
+        }
+      },
+      {
+        "player": {
+          "id": 107922,
+          "name": "Mikael Berglund-Bengtsson",
+          "firstname": "Mikael",
+          "lastname": "Berglund-Bengtsson",
+          "age": 33,
+          "birth": {
+            "date": "1993-01-12",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/107922.png"
+        }
+      },
+      {
+        "player": {
+          "id": 110037,
+          "name": "Rok Bergant",
+          "firstname": "Rok",
+          "lastname": "Bergant",
+          "age": 56,
+          "birth": {
+            "date": "1970-01-01",
+            "place": null,
+            "country": "Slovenia"
+          },
+          "nationality": "Slovenia",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/110037.png"
+        }
+      },
+      {
+        "player": {
+          "id": 110477,
+          "name": "Berg",
+          "firstname": "Waldenberg",
+          "lastname": "Messias Coelho",
+          "age": 37,
+          "birth": {
+            "date": "1989-01-27",
+            "place": "Maceió",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/110477.png"
+        }
+      },
+      {
+        "player": {
+          "id": 113048,
+          "name": "D. Berger",
+          "firstname": "Dennis William",
+          "lastname": "Berger",
+          "age": 27,
+          "birth": {
+            "date": "1998-12-09",
+            "place": "Managua",
+            "country": "Nicaragua"
+          },
+          "nationality": "Nicaragua",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/113048.png"
+        }
+      },
+      {
+        "player": {
+          "id": 116338,
+          "name": "R. van den Bergh",
+          "firstname": "Ricky",
+          "lastname": "van den Bergh",
+          "age": 46,
+          "birth": {
+            "date": "1980-11-17",
+            "place": "Den Haag",
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": "178 cm",
+          "weight": "75 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/116338.png"
+        }
+      },
+      {
+        "player": {
+          "id": 116465,
+          "name": "Markus Berger",
+          "firstname": "Markus",
+          "lastname": "Berger",
+          "age": 41,
+          "birth": {
+            "date": "1985-01-21",
+            "place": "Salzburg",
+            "country": "Austria"
+          },
+          "nationality": "Austria",
+          "height": "186 cm",
+          "weight": "82 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/116465.png"
+        }
+      },
+      {
+        "player": {
+          "id": 121032,
+          "name": "F. Bergschober",
+          "firstname": "Fabian",
+          "lastname": "Bergschober",
+          "age": 29,
+          "birth": {
+            "date": "1997-05-09",
+            "place": "Vöcklabruck",
+            "country": "Austria"
+          },
+          "nationality": "Austria",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/121032.png"
+        }
+      },
+      {
+        "player": {
+          "id": 121205,
+          "name": "Hans-Peter Berger",
+          "firstname": "Hans-Peter",
+          "lastname": "Berger",
+          "age": 45,
+          "birth": {
+            "date": "1981-09-28",
+            "place": null,
+            "country": "Austria"
+          },
+          "nationality": "Austria",
+          "height": "179 cm",
+          "weight": "83 kg",
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/121205.png"
+        }
+      },
+      {
+        "player": {
+          "id": 121382,
+          "name": "M. Berghofer",
+          "firstname": "Marcel",
+          "lastname": "Berghofer",
+          "age": 31,
+          "birth": {
+            "date": "1995-02-21",
+            "place": null,
+            "country": "Austria"
+          },
+          "nationality": "Austria",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/121382.png"
+        }
+      },
+      {
+        "player": {
+          "id": 128307,
+          "name": "T. Berger",
+          "firstname": "Tobias",
+          "lastname": "Berger",
+          "age": 25,
+          "birth": {
+            "date": "2001-11-02",
+            "place": "Schwarzach im Pongau",
+            "country": "Austria"
+          },
+          "nationality": "Austria",
+          "height": "185",
+          "weight": "62",
+          "number": 4,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/128307.png"
+        }
+      },
+      {
+        "player": {
+          "id": 128821,
+          "name": "V. Berg",
+          "firstname": "Viktor",
+          "lastname": "Berg",
+          "age": 32,
+          "birth": {
+            "date": "1994-04-29",
+            "place": "Astana",
+            "country": "Belarus"
+          },
+          "nationality": "Belarus",
+          "height": "175",
+          "weight": null,
+          "number": 15,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/128821.png"
+        }
+      },
+      {
+        "player": {
+          "id": 128875,
+          "name": "S. Berger",
+          "firstname": "Sofus",
+          "lastname": "Berger Brix",
+          "age": 23,
+          "birth": {
+            "date": "2003-06-02",
+            "place": "Viborg",
+            "country": "Denmark"
+          },
+          "nationality": "Denmark",
+          "height": "175",
+          "weight": "65",
+          "number": 14,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/128875.png"
+        }
+      },
+      {
+        "player": {
+          "id": 128983,
+          "name": "S. Bergsson",
+          "firstname": "Sigurður Ingi",
+          "lastname": "Bergsson",
+          "age": 26,
+          "birth": {
+            "date": "2000-09-02",
+            "place": null,
+            "country": "Iceland"
+          },
+          "nationality": "Iceland",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/128983.png"
+        }
+      },
+      {
+        "player": {
+          "id": 129043,
+          "name": "C. van den Berg",
+          "firstname": "Connor",
+          "lastname": "van den Berg",
+          "age": 25,
+          "birth": {
+            "date": "2001-03-18",
+            "place": "IJsselstein",
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": "187 cm",
+          "weight": "81 kg",
+          "number": 1,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/129043.png"
+        }
+      },
+      {
+        "player": {
+          "id": 130672,
+          "name": "Arjen Bergsma",
+          "firstname": "Arjen",
+          "lastname": "Bergsma",
+          "age": 37,
+          "birth": {
+            "date": "1989-03-21",
+            "place": "Gorredijk",
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": "183 cm",
+          "weight": "74 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/130672.png"
+        }
+      },
+      {
+        "player": {
+          "id": 130673,
+          "name": "Paul Bergtop",
+          "firstname": "Paul",
+          "lastname": "Bergtop",
+          "age": 38,
+          "birth": {
+            "date": "1988-05-10",
+            "place": null,
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": "188 cm",
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/130673.png"
+        }
+      },
+      {
+        "player": {
+          "id": 130837,
+          "name": "N. Bergmark",
+          "firstname": "Niclas Nils",
+          "lastname": "Eriksson Bergmark",
+          "age": 24,
+          "birth": {
+            "date": "2002-01-07",
+            "place": "Örebro",
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": "191 cm",
+          "weight": "77 kg",
+          "number": 22,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/130837.png"
+        }
+      },
+      {
+        "player": {
+          "id": 131916,
+          "name": "Steve Berger",
+          "firstname": "Steve",
+          "lastname": "Berger",
+          "age": 39,
+          "birth": {
+            "date": "1987-03-16",
+            "place": null,
+            "country": "Belgium"
+          },
+          "nationality": "Belgium",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/131916.png"
+        }
+      },
+      {
+        "player": {
+          "id": 132222,
+          "name": "Marceau Bergiers",
+          "firstname": "Marceau",
+          "lastname": "Bergiers",
+          "age": 29,
+          "birth": {
+            "date": "1997-06-28",
+            "place": null,
+            "country": "Belgium"
+          },
+          "nationality": "Belgium",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/132222.png"
+        }
+      },
+      {
+        "player": {
+          "id": 132308,
+          "name": "K. Van den Berghe",
+          "firstname": "Kenneth",
+          "lastname": "Van den Berghe",
+          "age": 34,
+          "birth": {
+            "date": "1992-04-26",
+            "place": null,
+            "country": "Belgium"
+          },
+          "nationality": "Belgium",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/132308.png"
+        }
+      },
+      {
+        "player": {
+          "id": 132309,
+          "name": "Thomas Van den Berghe",
+          "firstname": "Thomas",
+          "lastname": "Van den Berghe",
+          "age": 33,
+          "birth": {
+            "date": "1993-06-22",
+            "place": null,
+            "country": "Belgium"
+          },
+          "nationality": "Belgium",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/132309.png"
+        }
+      },
+      {
+        "player": {
+          "id": 132310,
+          "name": "K. Van den Berghe",
+          "firstname": "Ken",
+          "lastname": "Van den Berghe",
+          "age": 27,
+          "birth": {
+            "date": "1998-12-29",
+            "place": null,
+            "country": "Belgium"
+          },
+          "nationality": "Belgium",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/132310.png"
+        }
+      },
+      {
+        "player": {
+          "id": 132454,
+          "name": "Simon Berghmans",
+          "firstname": "Simon",
+          "lastname": "Berghmans",
+          "age": 30,
+          "birth": {
+            "date": "1996-05-27",
+            "place": null,
+            "country": "Belgium"
+          },
+          "nationality": "Belgium",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/132454.png"
+        }
+      },
+      {
+        "player": {
+          "id": 132508,
+          "name": "Reindert Berger",
+          "firstname": "Reindert",
+          "lastname": "Berger",
+          "age": 35,
+          "birth": {
+            "date": "1991-07-12",
+            "place": null,
+            "country": "Belgium"
+          },
+          "nationality": "Belgium",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/132508.png"
+        }
+      },
+      {
+        "player": {
+          "id": 133793,
+          "name": "Tygo de Berg",
+          "firstname": "Tygo",
+          "lastname": "de Berg",
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/133793.png"
+        }
+      },
+      {
+        "player": {
+          "id": 135501,
+          "name": "Samuel Bergman",
+          "firstname": "Samuel",
+          "lastname": "Bergman",
+          "age": 56,
+          "birth": {
+            "date": "1970-01-01",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/135501.png"
+        }
+      },
+      {
+        "player": {
+          "id": 135511,
+          "name": "Fred Berglin",
+          "firstname": "Fred",
+          "lastname": "Berglin",
+          "age": 26,
+          "birth": {
+            "date": "2000-07-19",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": "195 cm",
+          "weight": "79 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/135511.png"
+        }
+      },
+      {
+        "player": {
+          "id": 136725,
+          "name": "Wilhelm Berg",
+          "firstname": "Wilhelm",
+          "lastname": "Berg",
+          "age": 24,
+          "birth": {
+            "date": "2001-12-07",
+            "place": null,
+            "country": "Belarus"
+          },
+          "nationality": "Belarus",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/136725.png"
+        }
+      },
+      {
+        "player": {
+          "id": 137783,
+          "name": "Robin Bergman",
+          "firstname": "Robin",
+          "lastname": "Bergman",
+          "age": 36,
+          "birth": {
+            "date": "1990-01-01",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/137783.png"
+        }
+      },
+      {
+        "player": {
+          "id": 137829,
+          "name": "A. Berggren",
+          "firstname": "Axel",
+          "lastname": "Berggren",
+          "age": 27,
+          "birth": {
+            "date": "1999-02-20",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/137829.png"
+        }
+      },
+      {
+        "player": {
+          "id": 137997,
+          "name": "L. Bergquist",
+          "firstname": "Lukas",
+          "lastname": "Bergquist",
+          "age": 26,
+          "birth": {
+            "date": "2000-06-28",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": 5,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/137997.png"
+        }
+      },
+      {
+        "player": {
+          "id": 138003,
+          "name": "S. Bergman",
+          "firstname": "Sebastian",
+          "lastname": "Bergman Bastdahl",
+          "age": 26,
+          "birth": {
+            "date": "2000-04-14",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/138003.png"
+        }
+      },
+      {
+        "player": {
+          "id": 138017,
+          "name": "J. Berg",
+          "firstname": "Jacob",
+          "lastname": "Berg",
+          "age": 32,
+          "birth": {
+            "date": "1994-07-21",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/138017.png"
+        }
+      },
+      {
+        "player": {
+          "id": 138026,
+          "name": "M. Berg",
+          "firstname": "Marcus",
+          "lastname": "Berg",
+          "age": 32,
+          "birth": {
+            "date": "1994-04-26",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/138026.png"
+        }
+      },
+      {
+        "player": {
+          "id": 138720,
+          "name": "Martin André Berg",
+          "firstname": "Martin André",
+          "lastname": "Berg",
+          "age": 27,
+          "birth": {
+            "date": "1999-10-13",
+            "place": null,
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": null,
+          "weight": null,
+          "number": 6,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/138720.png"
+        }
+      },
+      {
+        "player": {
+          "id": 139648,
+          "name": "F. Bergman",
+          "firstname": "Fredrik",
+          "lastname": "Bergman",
+          "age": 30,
+          "birth": {
+            "date": "1995-12-08",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/139648.png"
+        }
+      },
+      {
+        "player": {
+          "id": 143581,
+          "name": "Bergini Frankson",
+          "firstname": "Bergini",
+          "lastname": "Frankson",
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": "Jamaica"
+          },
+          "nationality": "Jamaica",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/143581.png"
+        }
+      },
+      {
+        "player": {
+          "id": 145786,
+          "name": "Bergþór Frímann Sverrisson",
+          "firstname": "Bergþór Frímann",
+          "lastname": "Sverrisson",
+          "age": 35,
+          "birth": {
+            "date": "1991-02-18",
+            "place": null,
+            "country": "Iceland"
+          },
+          "nationality": "Iceland",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/145786.png"
+        }
+      },
+      {
+        "player": {
+          "id": 145838,
+          "name": "Andre Prosper Berger Malonga",
+          "firstname": "Andre Prosper Berger",
+          "lastname": "Malonga",
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/145838.png"
+        }
+      },
+      {
+        "player": {
+          "id": 145865,
+          "name": "Daníel Bergmann Róbertsson",
+          "firstname": "Daníel",
+          "lastname": "Bergmann Róbertsson",
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": "Iceland"
+          },
+          "nationality": "Iceland",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/145865.png"
+        }
+      },
+      {
+        "player": {
+          "id": 146019,
+          "name": "Berg",
+          "firstname": "Wildemberg Mateus",
+          "lastname": "da Silva Lins",
+          "age": 28,
+          "birth": {
+            "date": "1998-06-09",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/146019.png"
+        }
+      },
+      {
+        "player": {
+          "id": 147793,
+          "name": "Bergsteinn Freyr Árnason",
+          "firstname": "Bergsteinn Freyr",
+          "lastname": "Árnason",
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": "Iceland"
+          },
+          "nationality": "Iceland",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/147793.png"
+        }
+      },
+      {
+        "player": {
+          "id": 149218,
+          "name": "G. van den Berg",
+          "firstname": "Gino",
+          "lastname": "van den Berg",
+          "age": 29,
+          "birth": {
+            "date": "1997-06-04",
+            "place": null,
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": "186 cm",
+          "weight": null,
+          "number": 3,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/149218.png"
+        }
+      },
+      {
+        "player": {
+          "id": 149296,
+          "name": "Thierry van den Bergh",
+          "firstname": "Thierry",
+          "lastname": "van den Bergh",
+          "age": 26,
+          "birth": {
+            "date": "2000-06-05",
+            "place": null,
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/149296.png"
+        }
+      },
+      {
+        "player": {
+          "id": 151140,
+          "name": "Erik Bergsnev",
+          "firstname": "Erik",
+          "lastname": "Bergsnev",
+          "age": 44,
+          "birth": {
+            "date": "1982-04-03",
+            "place": null,
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/151140.png"
+        }
+      },
+      {
+        "player": {
+          "id": 151209,
+          "name": "Björn Olof Johan Berglund",
+          "firstname": "Björn Olof Johan",
+          "lastname": "Berglund",
+          "age": 39,
+          "birth": {
+            "date": "1987-11-09",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": "188 cm",
+          "weight": "84 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/151209.png"
+        }
+      },
+      {
+        "player": {
+          "id": 151267,
+          "name": "Ole Jørgen Rølsåsen Berg",
+          "firstname": "Ole Jørgen",
+          "lastname": "Rølsåsen Berg",
+          "age": 32,
+          "birth": {
+            "date": "1994-05-25",
+            "place": null,
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/151267.png"
+        }
+      },
+      {
+        "player": {
+          "id": 151277,
+          "name": "T. Bergersen",
+          "firstname": "Thomas",
+          "lastname": "Bergersen",
+          "age": 38,
+          "birth": {
+            "date": "1988-08-03",
+            "place": null,
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/151277.png"
+        }
+      },
+      {
+        "player": {
+          "id": 151296,
+          "name": "J. Berge",
+          "firstname": "Joachim",
+          "lastname": "Berge",
+          "age": 39,
+          "birth": {
+            "date": "1987-09-03",
+            "place": null,
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/151296.png"
+        }
+      },
+      {
+        "player": {
+          "id": 151315,
+          "name": "Nicolai Larsen Berg",
+          "firstname": "Nicolai",
+          "lastname": "Larsen Berg",
+          "age": 32,
+          "birth": {
+            "date": "1994-09-06",
+            "place": "Porsgrunn",
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": "192 cm",
+          "weight": "85 kg",
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/151315.png"
+        }
+      },
+      {
+        "player": {
+          "id": 151377,
+          "name": "K. Bergset",
+          "firstname": "Kaspar",
+          "lastname": "Bergset",
+          "age": 32,
+          "birth": {
+            "date": "1994-03-24",
+            "place": null,
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/151377.png"
+        }
+      },
+      {
+        "player": {
+          "id": 151484,
+          "name": "Martin Berg Johnsen",
+          "firstname": "Martin",
+          "lastname": "Berg Johnsen",
+          "age": 34,
+          "birth": {
+            "date": "1992-02-16",
+            "place": null,
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/151484.png"
+        }
+      },
+      {
+        "player": {
+          "id": 151485,
+          "name": "Alex Berger Sørensen",
+          "firstname": "Alex",
+          "lastname": "Berger Sørensen",
+          "age": 34,
+          "birth": {
+            "date": "1992-04-23",
+            "place": "Tromsø",
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": "178 cm",
+          "weight": "65 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/151485.png"
+        }
+      },
+      {
+        "player": {
+          "id": 151540,
+          "name": "Andreas Berg Andresen",
+          "firstname": "Andreas",
+          "lastname": "Berg Andresen",
+          "age": 34,
+          "birth": {
+            "date": "1992-07-10",
+            "place": null,
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": "183 cm",
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/151540.png"
+        }
+      },
+      {
+        "player": {
+          "id": 151626,
+          "name": "Adrian Grasmo Bergman",
+          "firstname": "Adrian",
+          "lastname": "Grasmo Bergman",
+          "age": 56,
+          "birth": {
+            "date": "1970-01-01",
+            "place": null,
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/151626.png"
+        }
+      },
+      {
+        "player": {
+          "id": 152610,
+          "name": "Vinícius Bergantin",
+          "firstname": "Vinícius",
+          "lastname": "Bergantin",
+          "age": 46,
+          "birth": {
+            "date": "1980-07-31",
+            "place": "Saeto",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "190 cm",
+          "weight": "84 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/152610.png"
+        }
+      },
+      {
+        "player": {
+          "id": 152955,
+          "name": "L. Bergström",
+          "firstname": "Lucas Carl Edvard",
+          "lastname": "Bergström",
+          "age": 24,
+          "birth": {
+            "date": "2002-09-05",
+            "place": "Pargas",
+            "country": "Finland"
+          },
+          "nationality": "Finland",
+          "height": "205",
+          "weight": "82",
+          "number": 13,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/152955.png"
+        }
+      },
+      {
+        "player": {
+          "id": 153062,
+          "name": "M. Berg",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/153062.png"
+        }
+      },
+      {
+        "player": {
+          "id": 154108,
+          "name": "L. Bergin",
+          "firstname": "Lewis",
+          "lastname": "Bergin",
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": "England"
+          },
+          "nationality": "England",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/154108.png"
+        }
+      },
+      {
+        "player": {
+          "id": 156998,
+          "name": "D. van den Berg",
+          "firstname": "Davy",
+          "lastname": "van den Berg",
+          "age": 26,
+          "birth": {
+            "date": "2000-02-04",
+            "place": "Uden",
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": "190",
+          "weight": "75",
+          "number": 34,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/156998.png"
+        }
+      },
+      {
+        "player": {
+          "id": 159328,
+          "name": "Jort Berghuis",
+          "firstname": "Jort",
+          "lastname": "Berghuis",
+          "age": 43,
+          "birth": {
+            "date": "1983-06-30",
+            "place": null,
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": null,
+          "weight": null,
+          "number": 23,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/159328.png"
+        }
+      },
+      {
+        "player": {
+          "id": 159674,
+          "name": "Jefersom Berger",
+          "firstname": "Jefersom Roberto",
+          "lastname": "Berger",
+          "age": 38,
+          "birth": {
+            "date": "1987-12-15",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "178 cm",
+          "weight": "78 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/159674.png"
+        }
+      },
+      {
+        "player": {
+          "id": 161145,
+          "name": "Rickard Bergman",
+          "firstname": "Rickard",
+          "lastname": "Bergman",
+          "age": 26,
+          "birth": {
+            "date": "2000-04-17",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/161145.png"
+        }
+      },
+      {
+        "player": {
+          "id": 161169,
+          "name": "Oskar Berggren",
+          "firstname": "Oskar",
+          "lastname": "Berggren",
+          "age": 27,
+          "birth": {
+            "date": "1999-01-05",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/161169.png"
+        }
+      },
+      {
+        "player": {
+          "id": 161230,
+          "name": "L. Bergman",
+          "firstname": "Ludvig",
+          "lastname": "Bergman",
+          "age": 30,
+          "birth": {
+            "date": "1995-12-08",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/161230.png"
+        }
+      },
+      {
+        "player": {
+          "id": 161283,
+          "name": "Filip Bergström",
+          "firstname": "Filip",
+          "lastname": "Bergström",
+          "age": 56,
+          "birth": {
+            "date": "1970-01-01",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/161283.png"
+        }
+      },
+      {
+        "player": {
+          "id": 161304,
+          "name": "Frane Andreas Kakic-Bergstrand",
+          "firstname": "Frane Andreas",
+          "lastname": "Kakic-Bergstrand",
+          "age": 39,
+          "birth": {
+            "date": "1987-05-25",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/161304.png"
+        }
+      },
+      {
+        "player": {
+          "id": 161391,
+          "name": "A. Berg",
+          "firstname": "Olof Anton",
+          "lastname": "Berg",
+          "age": 25,
+          "birth": {
+            "date": "2001-07-24",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": 24,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/161391.png"
+        }
+      },
+      {
+        "player": {
+          "id": 161513,
+          "name": "Sebastian Bichler-Bergenheim",
+          "firstname": "Sebastian",
+          "lastname": "Bichler-Bergenheim",
+          "age": 33,
+          "birth": {
+            "date": "1993-07-18",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/161513.png"
+        }
+      },
+      {
+        "player": {
+          "id": 162046,
+          "name": "F. Bergonzi",
+          "firstname": "Federico",
+          "lastname": "Bergonzi",
+          "age": 25,
+          "birth": {
+            "date": "2001-01-12",
+            "place": null,
+            "country": "Italy"
+          },
+          "nationality": "Italy",
+          "height": null,
+          "weight": null,
+          "number": 33,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/162046.png"
+        }
+      },
+      {
+        "player": {
+          "id": 162373,
+          "name": "S. Bergþórsson",
+          "firstname": "Sigurjón Logi",
+          "lastname": "Bergþórsson",
+          "age": 25,
+          "birth": {
+            "date": "2001-04-05",
+            "place": null,
+            "country": "Iceland"
+          },
+          "nationality": "Iceland",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/162373.png"
+        }
+      },
+      {
+        "player": {
+          "id": 168191,
+          "name": "Jean-Luc Bergen",
+          "firstname": "Jean-Luc",
+          "lastname": "Bergen",
+          "age": 37,
+          "birth": {
+            "date": "1988-12-08",
+            "place": null,
+            "country": "Aruba"
+          },
+          "nationality": "Aruba",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/168191.png"
+        }
+      },
+      {
+        "player": {
+          "id": 173891,
+          "name": "Herman Bergring",
+          "firstname": "Herman",
+          "lastname": "Bergring",
+          "age": 23,
+          "birth": {
+            "date": "2003-08-25",
+            "place": null,
+            "country": "Finland"
+          },
+          "nationality": "Finland",
+          "height": "175 cm",
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/173891.png"
+        }
+      },
+      {
+        "player": {
+          "id": 174029,
+          "name": "L. Bergström",
+          "firstname": "Lauri",
+          "lastname": "Bergström",
+          "age": 33,
+          "birth": {
+            "date": "1993-06-11",
+            "place": null,
+            "country": "Finland"
+          },
+          "nationality": "Finland",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/174029.png"
+        }
+      },
+      {
+        "player": {
+          "id": 174057,
+          "name": "S. Bergman",
+          "firstname": "Santeri",
+          "lastname": "Bergman",
+          "age": 32,
+          "birth": {
+            "date": "1994-05-10",
+            "place": null,
+            "country": "Finland"
+          },
+          "nationality": "Finland",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/174057.png"
+        }
+      },
+      {
+        "player": {
+          "id": 174435,
+          "name": "Jussi-Esko Berg",
+          "firstname": "Jussi-Esko",
+          "lastname": "Berg",
+          "age": 37,
+          "birth": {
+            "date": "1989-07-06",
+            "place": null,
+            "country": "Finland"
+          },
+          "nationality": "Finland",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/174435.png"
+        }
+      },
+      {
+        "player": {
+          "id": 177030,
+          "name": "M. Bergkamp",
+          "firstname": "Mitchel",
+          "lastname": "Bergkamp",
+          "age": 28,
+          "birth": {
+            "date": "1998-09-10",
+            "place": null,
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": null,
+          "weight": null,
+          "number": 14,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/177030.png"
+        }
+      },
+      {
+        "player": {
+          "id": 177540,
+          "name": "T. Bergmiller",
+          "firstname": "Tim",
+          "lastname": "Bergmiller",
+          "age": 26,
+          "birth": {
+            "date": "2000-05-06",
+            "place": null,
+            "country": "Germany"
+          },
+          "nationality": "Germany",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/177540.png"
+        }
+      },
+      {
+        "player": {
+          "id": 177726,
+          "name": "B. van den Berg",
+          "firstname": "Bennet",
+          "lastname": "van den Berg",
+          "age": 27,
+          "birth": {
+            "date": "1999-05-04",
+            "place": null,
+            "country": "Netherlands"
+          },
+          "nationality": "Germany",
+          "height": null,
+          "weight": null,
+          "number": 7,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/177726.png"
+        }
+      },
+      {
+        "player": {
+          "id": 178231,
+          "name": "David Bergmann",
+          "firstname": "David",
+          "lastname": "Bergmann",
+          "age": 29,
+          "birth": {
+            "date": "1997-07-29",
+            "place": null,
+            "country": "Germany"
+          },
+          "nationality": "Germany",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/178231.png"
+        }
+      },
+      {
+        "player": {
+          "id": 178702,
+          "name": "T. Berger",
+          "firstname": "Tom",
+          "lastname": "Kaspar Berger",
+          "age": 25,
+          "birth": {
+            "date": "2001-07-31",
+            "place": null,
+            "country": "Germany"
+          },
+          "nationality": "Germany",
+          "height": "183",
+          "weight": "79",
+          "number": 27,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/178702.png"
+        }
+      },
+      {
+        "player": {
+          "id": 178767,
+          "name": "L. Bergmann",
+          "firstname": "Luca",
+          "lastname": "Bergmann",
+          "age": 27,
+          "birth": {
+            "date": "1999-11-21",
+            "place": null,
+            "country": "Germany"
+          },
+          "nationality": "Germany",
+          "height": "191 cm",
+          "weight": null,
+          "number": 6,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/178767.png"
+        }
+      },
+      {
+        "player": {
+          "id": 179564,
+          "name": "Benedikt Berger",
+          "firstname": "Benedikt",
+          "lastname": "Berger",
+          "age": 27,
+          "birth": {
+            "date": "1999-11-09",
+            "place": null,
+            "country": "Germany"
+          },
+          "nationality": "Germany",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/179564.png"
+        }
+      },
+      {
+        "player": {
+          "id": 185653,
+          "name": "Mateo Bergas",
+          "firstname": "Mateo",
+          "lastname": "Bergas Sánchez",
+          "age": 26,
+          "birth": {
+            "date": "2000-08-21",
+            "place": null,
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/185653.png"
+        }
+      },
+      {
+        "player": {
+          "id": 187274,
+          "name": "Javier Bergua",
+          "firstname": "Javier",
+          "lastname": "Claver Bergua",
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "178 cm",
+          "weight": "73 kg",
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/187274.png"
+        }
+      },
+      {
+        "player": {
+          "id": 187707,
+          "name": "Joan Marc Bergas Más",
+          "firstname": "Joan Marc",
+          "lastname": "Bergas Más",
+          "age": 35,
+          "birth": {
+            "date": "1991-04-10",
+            "place": null,
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/187707.png"
+        }
+      },
+      {
+        "player": {
+          "id": 188046,
+          "name": "Alejandro Pintado Bergas",
+          "firstname": "Alejandro",
+          "lastname": "Pintado Bergas",
+          "age": 35,
+          "birth": {
+            "date": "1991-09-18",
+            "place": "Navalmoral de la Mata",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/188046.png"
+        }
+      },
+      {
+        "player": {
+          "id": 190205,
+          "name": "Aitor Baz Berganza",
+          "firstname": "Aitor",
+          "lastname": "Baz Berganza",
+          "age": 56,
+          "birth": {
+            "date": "1970-01-01",
+            "place": null,
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/190205.png"
+        }
+      },
+      {
+        "player": {
+          "id": 191785,
+          "name": "S. Bergene",
+          "firstname": "Sem Aleksander",
+          "lastname": "Bergene",
+          "age": 22,
+          "birth": {
+            "date": "2004-04-15",
+            "place": null,
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": "194 cm",
+          "weight": "85 kg",
+          "number": 49,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/191785.png"
+        }
+      },
+      {
+        "player": {
+          "id": 191808,
+          "name": "Sander Barstad Bergan",
+          "firstname": "Sander Barstad",
+          "lastname": "Bergan",
+          "age": 26,
+          "birth": {
+            "date": "2000-11-05",
+            "place": null,
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/191808.png"
+        }
+      },
+      {
+        "player": {
+          "id": 191843,
+          "name": "Robin Bergfald",
+          "firstname": "Robin",
+          "lastname": "Bergfald",
+          "age": 56,
+          "birth": {
+            "date": "1970-01-01",
+            "place": null,
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/191843.png"
+        }
+      },
+      {
+        "player": {
+          "id": 192069,
+          "name": "R. Berg",
+          "firstname": "Romain",
+          "lastname": "Berg",
+          "age": 31,
+          "birth": {
+            "date": "1995-08-28",
+            "place": null,
+            "country": "Belgium"
+          },
+          "nationality": "Belgium",
+          "height": null,
+          "weight": null,
+          "number": 20,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/192069.png"
+        }
+      },
+      {
+        "player": {
+          "id": 192460,
+          "name": "Adrien Berger",
+          "firstname": "Adrien",
+          "lastname": "Berger",
+          "age": 42,
+          "birth": {
+            "date": "1984-10-11",
+            "place": null,
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/192460.png"
+        }
+      },
+      {
+        "player": {
+          "id": 193601,
+          "name": "A. Berghout",
+          "firstname": "Alex",
+          "lastname": "Berghout",
+          "age": 32,
+          "birth": {
+            "date": "1994-06-06",
+            "place": null,
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": null,
+          "weight": null,
+          "number": 1,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/193601.png"
+        }
+      },
+      {
+        "player": {
+          "id": 194111,
+          "name": "Kenzo Berger",
+          "firstname": "Kenzo",
+          "lastname": "Berger",
+          "age": 25,
+          "birth": {
+            "date": "2001-02-11",
+            "place": "Nantes",
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": "180 cm",
+          "weight": "67 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/194111.png"
+        }
+      },
+      {
+        "player": {
+          "id": 198663,
+          "name": "Arvid Bergman-Lövborg",
+          "firstname": "Arvid",
+          "lastname": "Bergman-Lövborg",
+          "age": 30,
+          "birth": {
+            "date": "1996-01-22",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/198663.png"
+        }
+      },
+      {
+        "player": {
+          "id": 198707,
+          "name": "G. Berggren",
+          "firstname": "Lars Gustav Hjalmar",
+          "lastname": "Berggren",
+          "age": 26,
+          "birth": {
+            "date": "2000-07-01",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": 10,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/198707.png"
+        }
+      },
+      {
+        "player": {
+          "id": 200760,
+          "name": "Wouter van den Berg",
+          "firstname": "Wouter",
+          "lastname": "van den Berg",
+          "age": 35,
+          "birth": {
+            "date": "1991-05-27",
+            "place": null,
+            "country": "Netherlands"
+          },
+          "nationality": "Netherlands",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/200760.png"
+        }
+      },
+      {
+        "player": {
+          "id": 201221,
+          "name": "Bergson Vieira Nascimento",
+          "firstname": "Bergson",
+          "lastname": "Vieira Nascimento",
+          "age": 56,
+          "birth": {
+            "date": "1970-01-01",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/201221.png"
+        }
+      },
+      {
+        "player": {
+          "id": 201973,
+          "name": "C. Bergmann",
+          "firstname": "Christoffer",
+          "lastname": "Bergmann",
+          "age": 25,
+          "birth": {
+            "date": "2001-01-02",
+            "place": null,
+            "country": "Denmark"
+          },
+          "nationality": "Denmark",
+          "height": null,
+          "weight": null,
+          "number": 8,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/201973.png"
+        }
+      },
+      {
+        "player": {
+          "id": 203071,
+          "name": "J. Berg",
+          "firstname": "Jonas",
+          "lastname": "Berg",
+          "age": 24,
+          "birth": {
+            "date": "2002-01-18",
+            "place": null,
+            "country": "Germany"
+          },
+          "nationality": "Germany",
+          "height": null,
+          "weight": null,
+          "number": 13,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/203071.png"
+        }
+      },
+      {
+        "player": {
+          "id": 203202,
+          "name": "Cedric Bergmann",
+          "firstname": "Cedric",
+          "lastname": "Bergmann",
+          "age": 25,
+          "birth": {
+            "date": "2001-07-20",
+            "place": null,
+            "country": "Germany"
+          },
+          "nationality": "Germany",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/203202.png"
+        }
+      },
+      {
+        "player": {
+          "id": 206711,
+          "name": "Jonas Berg",
+          "firstname": "Jonas",
+          "lastname": "Berg",
+          "age": 29,
+          "birth": {
+            "date": "1997-01-13",
+            "place": null,
+            "country": "Denmark"
+          },
+          "nationality": "Denmark",
+          "height": "179 cm",
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/206711.png"
+        }
+      },
+      {
+        "player": {
+          "id": 207046,
+          "name": "J. Bergmann",
+          "firstname": "Johannes",
+          "lastname": "Bergmann",
+          "age": 32,
+          "birth": {
+            "date": "1994-09-29",
+            "place": "Bad Langensalza",
+            "country": "Germany"
+          },
+          "nationality": "Germany",
+          "height": "185 cm",
+          "weight": "80 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/207046.png"
+        }
+      },
+      {
+        "player": {
+          "id": 209402,
+          "name": "Francesco Bergamini",
+          "firstname": "Francesco",
+          "lastname": "Bergamini",
+          "age": 32,
+          "birth": {
+            "date": "1994-11-05",
+            "place": null,
+            "country": "Italy"
+          },
+          "nationality": "Italy",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/209402.png"
+        }
+      },
+      {
+        "player": {
+          "id": 210250,
+          "name": "Daniel Berg Hestad",
+          "firstname": "Daniel",
+          "lastname": "Berg Hestad",
+          "age": 51,
+          "birth": {
+            "date": "1975-07-30",
+            "place": "Molde",
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": "184 cm",
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/210250.png"
+        }
+      },
+      {
+        "player": {
+          "id": 212746,
+          "name": "Tarek Berguiga",
+          "firstname": "Tarek",
+          "lastname": "Berguiga",
+          "age": 41,
+          "birth": {
+            "date": "1985-11-09",
+            "place": null,
+            "country": "Algeria"
+          },
+          "nationality": "Algeria",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/212746.png"
+        }
+      },
+      {
+        "player": {
+          "id": 213552,
+          "name": "O. Bergmann",
+          "firstname": "Olivia Luna",
+          "lastname": "Bergmann Dyhr",
+          "age": 25,
+          "birth": {
+            "date": "2001-02-23",
+            "place": null,
+            "country": "Denmark"
+          },
+          "nationality": "Denmark",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/213552.png"
+        }
+      },
+      {
+        "player": {
+          "id": 217068,
+          "name": "G. Bergsson",
+          "firstname": "Grétar Áki",
+          "lastname": "Bergsson",
+          "age": 30,
+          "birth": {
+            "date": "1996-06-12",
+            "place": null,
+            "country": "Iceland"
+          },
+          "nationality": "Iceland",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/217068.png"
+        }
+      },
+      {
+        "player": {
+          "id": 217095,
+          "name": "Ole Höyland Berg",
+          "firstname": "Ole Höyland",
+          "lastname": "Berg",
+          "age": 27,
+          "birth": {
+            "date": "1999-03-18",
+            "place": null,
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/217095.png"
+        }
+      },
+      {
+        "player": {
+          "id": 219793,
+          "name": "Evan Berger",
+          "firstname": "Evan",
+          "lastname": "Berger",
+          "age": 39,
+          "birth": {
+            "date": "1987-08-16",
+            "place": "Sydney",
+            "country": "Australia"
+          },
+          "nationality": "Australia",
+          "height": "169 cm",
+          "weight": "62 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/219793.png"
+        }
+      },
+      {
+        "player": {
+          "id": 219946,
+          "name": "F. Berger",
+          "firstname": "Florian",
+          "lastname": "Berger",
+          "age": 41,
+          "birth": {
+            "date": "1985-02-11",
+            "place": null,
+            "country": "Austria"
+          },
+          "nationality": "Austria",
+          "height": "194 cm",
+          "weight": "87 kg",
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/219946.png"
+        }
+      },
+      {
+        "player": {
+          "id": 220261,
+          "name": "C. Berger",
+          "firstname": "Claudio",
+          "lastname": "Berger",
+          "age": 34,
+          "birth": {
+            "date": "1992-03-07",
+            "place": null,
+            "country": "Austria"
+          },
+          "nationality": "Austria",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/220261.png"
+        }
+      },
+      {
+        "player": {
+          "id": 220866,
+          "name": "G. Berger-Steiner",
+          "firstname": "Gerhard",
+          "lastname": "Berger-Steiner",
+          "age": 46,
+          "birth": {
+            "date": "1980-11-19",
+            "place": null,
+            "country": "Austria"
+          },
+          "nationality": "Austria",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/220866.png"
+        }
+      },
+      {
+        "player": {
+          "id": 222369,
+          "name": "Daniel Berger",
+          "firstname": "Daniel",
+          "lastname": "Berger",
+          "age": 36,
+          "birth": {
+            "date": "1990-03-19",
+            "place": null,
+            "country": "Austria"
+          },
+          "nationality": "Austria",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/222369.png"
+        }
+      },
+      {
+        "player": {
+          "id": 222977,
+          "name": "Sergey Berg",
+          "firstname": "Sergey",
+          "lastname": "Berg",
+          "age": 42,
+          "birth": {
+            "date": "1984-05-01",
+            "place": null,
+            "country": "Belarus"
+          },
+          "nationality": "Belarus",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/222977.png"
+        }
+      },
+      {
+        "player": {
+          "id": 225928,
+          "name": "Søren Berg Andersen",
+          "firstname": "Søren",
+          "lastname": "Berg Andersen",
+          "age": 50,
+          "birth": {
+            "date": "1976-05-15",
+            "place": "Odense",
+            "country": "Denmark"
+          },
+          "nationality": "Denmark",
+          "height": "185 cm",
+          "weight": "80 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/225928.png"
+        }
+      },
+      {
+        "player": {
+          "id": 226491,
+          "name": "Kevin Berg",
+          "firstname": "Kevin",
+          "lastname": "Berg",
+          "age": 30,
+          "birth": {
+            "date": "1996-03-05",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/226491.png"
+        }
+      },
+      {
+        "player": {
+          "id": 226606,
+          "name": "J. Bergman",
+          "firstname": "Jacob",
+          "lastname": "Bergman",
+          "age": 24,
+          "birth": {
+            "date": "2002-06-05",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/226606.png"
+        }
+      },
+      {
+        "player": {
+          "id": 226737,
+          "name": "Joakim Berggren",
+          "firstname": "Joakim",
+          "lastname": "Berggren",
+          "age": 30,
+          "birth": {
+            "date": "1996-08-14",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": "176 cm",
+          "weight": "62 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/226737.png"
+        }
+      },
+      {
+        "player": {
+          "id": 226764,
+          "name": "E. Berg",
+          "firstname": "Elias",
+          "lastname": "Berg",
+          "age": 24,
+          "birth": {
+            "date": "2002-03-17",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/226764.png"
+        }
+      },
+      {
+        "player": {
+          "id": 226792,
+          "name": "Kid Bergqvist Månskär",
+          "firstname": "Kid",
+          "lastname": "Bergqvist Månskär",
+          "age": 56,
+          "birth": {
+            "date": "1970-01-01",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/226792.png"
+        }
+      },
+      {
+        "player": {
+          "id": 226877,
+          "name": "L. Bergström",
+          "firstname": "Linus",
+          "lastname": "Bergström",
+          "age": 25,
+          "birth": {
+            "date": "2001-08-07",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/226877.png"
+        }
+      },
+      {
+        "player": {
+          "id": 226933,
+          "name": "A. Bergman",
+          "firstname": "Tony Andreas",
+          "lastname": "Bergman",
+          "age": 29,
+          "birth": {
+            "date": "1997-06-07",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/226933.png"
+        }
+      },
+      {
+        "player": {
+          "id": 226948,
+          "name": "M. Berglöf",
+          "firstname": "Magnus",
+          "lastname": "Berglöf",
+          "age": 39,
+          "birth": {
+            "date": "1987-03-25",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": "188 cm",
+          "weight": "84 kg",
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/226948.png"
+        }
+      },
+      {
+        "player": {
+          "id": 228780,
+          "name": "Hampus Bergdahl",
+          "firstname": "Hampus",
+          "lastname": "Bergdahl",
+          "age": 31,
+          "birth": {
+            "date": "1995-02-05",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": "184 cm",
+          "weight": "79 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/228780.png"
+        }
+      },
+      {
+        "player": {
+          "id": 228873,
+          "name": "B. Berg-Johansen",
+          "firstname": "Birk",
+          "lastname": "Berg-Johansen",
+          "age": 27,
+          "birth": {
+            "date": "1999-10-09",
+            "place": null,
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": null,
+          "weight": null,
+          "number": 11,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/228873.png"
+        }
+      },
+      {
+        "player": {
+          "id": 229041,
+          "name": "M. Bergman-Lundin",
+          "firstname": "Anna Marika",
+          "lastname": "Bergman-Lundin",
+          "age": 27,
+          "birth": {
+            "date": "1999-07-12",
+            "place": "Landvetter",
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": 29,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/229041.png"
+        }
+      },
+      {
+        "player": {
+          "id": 229042,
+          "name": "A. Bergström",
+          "firstname": "Amanda Maria",
+          "lastname": "Bergström",
+          "age": 25,
+          "birth": {
+            "date": "2001-04-28",
+            "place": "Uppsala",
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/229042.png"
+        }
+      },
+      {
+        "player": {
+          "id": 234735,
+          "name": "Berg",
+          "firstname": "Lindbergh",
+          "lastname": "de Sá Carvalho",
+          "age": 34,
+          "birth": {
+            "date": "1992-09-14",
+            "place": "Petrolina",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "174 cm",
+          "weight": "67 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/234735.png"
+        }
+      },
+      {
+        "player": {
+          "id": 236131,
+          "name": "Evandro Rogerio Bergo Ferreira",
+          "firstname": "Evandro Rogerio",
+          "lastname": "Bergo Ferreira",
+          "age": 50,
+          "birth": {
+            "date": "1976-10-14",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/236131.png"
+        }
+      },
+      {
+        "player": {
+          "id": 236452,
+          "name": "Luca Berg",
+          "firstname": "Luca",
+          "lastname": "Berg",
+          "age": 24,
+          "birth": {
+            "date": "2002-09-04",
+            "place": null,
+            "country": "Finland"
+          },
+          "nationality": "Finland",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/236452.png"
+        }
+      },
+      {
+        "player": {
+          "id": 238939,
+          "name": "J. Berger",
+          "firstname": "Jan",
+          "lastname": "Berger",
+          "age": 50,
+          "birth": {
+            "date": "1976-08-18",
+            "place": null,
+            "country": "Czechia"
+          },
+          "nationality": "Czechia",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/238939.png"
+        }
+      },
+      {
+        "player": {
+          "id": 239116,
+          "name": "Simon Berg",
+          "firstname": "Simon",
+          "lastname": "Berg",
+          "age": 32,
+          "birth": {
+            "date": "1994-04-21",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": "171 cm",
+          "weight": "70 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/239116.png"
+        }
+      },
+      {
+        "player": {
+          "id": 239158,
+          "name": "Rasmus Bergström",
+          "firstname": "Rasmus",
+          "lastname": "Bergström",
+          "age": 30,
+          "birth": {
+            "date": "1996-10-18",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/239158.png"
+        }
+      },
+      {
+        "player": {
+          "id": 239281,
+          "name": "J. Gadd-Berglund",
+          "firstname": "Joar Per",
+          "lastname": "Einar Gadd-Berglund",
+          "age": 29,
+          "birth": {
+            "date": "1996-12-14",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/239281.png"
+        }
+      }
+    ]
+  }
+}

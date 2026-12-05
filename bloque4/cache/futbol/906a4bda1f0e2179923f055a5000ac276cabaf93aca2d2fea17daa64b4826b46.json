@@ -1,0 +1,5023 @@
+{
+  "fecha_utc": "2026-12-05T18:38:14.169405+00:00",
+  "recurso": "players/profiles",
+  "parametros": {
+    "search": "cost",
+    "page": 1
+  },
+  "datos": {
+    "get": "players/profiles",
+    "parameters": {
+      "search": "cost",
+      "page": 1
+    },
+    "errors": [],
+    "results": 250,
+    "paging": {
+      "current": 1,
+      "total": 2
+    },
+    "response": [
+      {
+        "player": {
+          "id": 54,
+          "name": "Diego Costa",
+          "firstname": "Diego",
+          "lastname": "da Silva Costa",
+          "age": 38,
+          "birth": {
+            "date": "1988-10-07",
+            "place": "Lagarto",
+            "country": "Brazil"
+          },
+          "nationality": "Spain",
+          "height": "188 cm",
+          "weight": "83 kg",
+          "number": 19,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/54.png"
+        }
+      },
+      {
+        "player": {
+          "id": 369,
+          "name": "Diogo Costa",
+          "firstname": "Diogo",
+          "lastname": "Meireles da Costa",
+          "age": 27,
+          "birth": {
+            "date": "1999-09-19",
+            "place": "Santo Tirso",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "186",
+          "weight": "82",
+          "number": 99,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/369.png"
+        }
+      },
+      {
+        "player": {
+          "id": 379,
+          "name": "Bruno Costa",
+          "firstname": "Bruno Xavier",
+          "lastname": "Almeida Costa",
+          "age": 29,
+          "birth": {
+            "date": "1997-04-19",
+            "place": "Oliveira de Azeméis",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "174 cm",
+          "weight": "65 kg",
+          "number": 28,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/379.png"
+        }
+      },
+      {
+        "player": {
+          "id": 865,
+          "name": "Douglas Costa",
+          "firstname": "Douglas",
+          "lastname": "Costa de Souza",
+          "age": 36,
+          "birth": {
+            "date": "1990-09-14",
+            "place": "Sapucaia do Sul",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "172",
+          "weight": "70",
+          "number": 10,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/865.png"
+        }
+      },
+      {
+        "player": {
+          "id": 1253,
+          "name": "B. Costil",
+          "firstname": "Benoît Guy",
+          "lastname": "Robert Costil",
+          "age": 39,
+          "birth": {
+            "date": "1987-07-04",
+            "place": "Caen",
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": "188 cm",
+          "weight": "88 kg",
+          "number": 56,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/1253.png"
+        }
+      },
+      {
+        "player": {
+          "id": 1687,
+          "name": "Jaume Costa",
+          "firstname": "Jaume Vicent",
+          "lastname": "Costa Jordá",
+          "age": 38,
+          "birth": {
+            "date": "1988-03-18",
+            "place": "Valencia",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "171 cm",
+          "weight": "62 kg",
+          "number": 11,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/1687.png"
+        }
+      },
+      {
+        "player": {
+          "id": 1812,
+          "name": "D. da Costa",
+          "firstname": "Danny",
+          "lastname": "Vieira da Costa",
+          "age": 33,
+          "birth": {
+            "date": "1993-07-13",
+            "place": "Neuss",
+            "country": "Germany"
+          },
+          "nationality": "Germany",
+          "height": "187",
+          "weight": "87",
+          "number": 21,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/1812.png"
+        }
+      },
+      {
+        "player": {
+          "id": 2706,
+          "name": "Manuel Marouan da Costa Trindade Senoussi",
+          "firstname": "Manuel Marouan",
+          "lastname": "da Costa Trindade Senoussi",
+          "age": 40,
+          "birth": {
+            "date": "1986-05-06",
+            "place": "Nancy",
+            "country": "France"
+          },
+          "nationality": "Morocco",
+          "height": "191 cm",
+          "weight": "85 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/2706.png"
+        }
+      },
+      {
+        "player": {
+          "id": 3067,
+          "name": "Costa Nhamoinesu",
+          "firstname": "Costa",
+          "lastname": "Nhamoinesu",
+          "age": 40,
+          "birth": {
+            "date": "1986-01-06",
+            "place": "Harare",
+            "country": "Zimbabwe"
+          },
+          "nationality": "Zimbabwe",
+          "height": "187 cm",
+          "weight": "74 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/3067.png"
+        }
+      },
+      {
+        "player": {
+          "id": 3296,
+          "name": "Gerson Bruno da Costa Barros",
+          "firstname": "Gerson Bruno",
+          "lastname": "da Costa Barros",
+          "age": 39,
+          "birth": {
+            "date": "1987-07-27",
+            "place": null,
+            "country": "Angola"
+          },
+          "nationality": "Angola",
+          "height": "193 cm",
+          "weight": "83 kg",
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/3296.png"
+        }
+      },
+      {
+        "player": {
+          "id": 6456,
+          "name": "F. Costa",
+          "firstname": "Federico",
+          "lastname": "Costa",
+          "age": 38,
+          "birth": {
+            "date": "1988-10-08",
+            "place": "Río Cuarto",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "188 cm",
+          "weight": "89 kg",
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/6456.png"
+        }
+      },
+      {
+        "player": {
+          "id": 6682,
+          "name": "A. Costa",
+          "firstname": "Alberto Facundo",
+          "lastname": "Costa",
+          "age": 41,
+          "birth": {
+            "date": "1985-01-09",
+            "place": "Las Flores",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "177 cm",
+          "weight": "74 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/6682.png"
+        }
+      },
+      {
+        "player": {
+          "id": 6692,
+          "name": "R. Costa",
+          "firstname": "Ramiro",
+          "lastname": "Costa",
+          "age": 34,
+          "birth": {
+            "date": "1992-08-21",
+            "place": "Rosario",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "190",
+          "weight": "87",
+          "number": 19,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/6692.png"
+        }
+      },
+      {
+        "player": {
+          "id": 6791,
+          "name": "Anthony Costa",
+          "firstname": "Anthony",
+          "lastname": "Costa",
+          "age": 32,
+          "birth": {
+            "date": "1994-05-01",
+            "place": null,
+            "country": "Australia"
+          },
+          "nationality": "Australia",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/6791.png"
+        }
+      },
+      {
+        "player": {
+          "id": 7358,
+          "name": "Pedro Henrique  Estumano Costa",
+          "firstname": "Pedro Henrique",
+          "lastname": "Estumano Costa",
+          "age": 35,
+          "birth": {
+            "date": "1991-10-24",
+            "place": "Fortaleza",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "184 cm",
+          "weight": "81 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/7358.png"
+        }
+      },
+      {
+        "player": {
+          "id": 7941,
+          "name": "I. Costrov",
+          "firstname": "Igor",
+          "lastname": "Costrov",
+          "age": 39,
+          "birth": {
+            "date": "1987-08-03",
+            "place": "Bender",
+            "country": "Moldova"
+          },
+          "nationality": "Moldova",
+          "height": "176",
+          "weight": "74",
+          "number": 8,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/7941.png"
+        }
+      },
+      {
+        "player": {
+          "id": 9219,
+          "name": "Rafael Costa",
+          "firstname": "Rafael",
+          "lastname": "Costa dos Santos",
+          "age": 39,
+          "birth": {
+            "date": "1987-08-23",
+            "place": "São Luís",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "178 cm",
+          "weight": "70 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/9219.png"
+        }
+      },
+      {
+        "player": {
+          "id": 9341,
+          "name": "Alan Costa",
+          "firstname": "Alan Henrique",
+          "lastname": "Costa",
+          "age": 36,
+          "birth": {
+            "date": "1990-10-30",
+            "place": "Araraquara",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "194",
+          "weight": "82",
+          "number": 3,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/9341.png"
+        }
+      },
+      {
+        "player": {
+          "id": 9584,
+          "name": "Edimar Ribeiro da Costa",
+          "firstname": "Edimar",
+          "lastname": "Ribeiro da Costa",
+          "age": 27,
+          "birth": {
+            "date": "1999-02-26",
+            "place": "Amarante",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "178 cm",
+          "weight": null,
+          "number": 37,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/9584.png"
+        }
+      },
+      {
+        "player": {
+          "id": 9642,
+          "name": "Daniel Costa",
+          "firstname": "Maikel Daniel",
+          "lastname": "Costa",
+          "age": 38,
+          "birth": {
+            "date": "1988-04-05",
+            "place": "Piracicaba",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "183",
+          "weight": "80",
+          "number": 10,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/9642.png"
+        }
+      },
+      {
+        "player": {
+          "id": 9753,
+          "name": "Fabrício Costa",
+          "firstname": "Fabrício",
+          "lastname": "Silva Costa",
+          "age": 28,
+          "birth": {
+            "date": "1998-08-03",
+            "place": "Arapiraca",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "171",
+          "weight": "67",
+          "number": 8,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/9753.png"
+        }
+      },
+      {
+        "player": {
+          "id": 9779,
+          "name": "Guilherme Costa",
+          "firstname": "Guilherme",
+          "lastname": "Costa Machado Silveira",
+          "age": 32,
+          "birth": {
+            "date": "1994-03-31",
+            "place": "Rio de Janeiro",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "176 cm",
+          "weight": "70 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/9779.png"
+        }
+      },
+      {
+        "player": {
+          "id": 10056,
+          "name": "Fernando Costanza",
+          "firstname": "Fernando",
+          "lastname": "Peixoto Costanza",
+          "age": 28,
+          "birth": {
+            "date": "1998-11-29",
+            "place": "Rio de Janeiro",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "182",
+          "weight": "76",
+          "number": 22,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/10056.png"
+        }
+      },
+      {
+        "player": {
+          "id": 11426,
+          "name": "G. Costa",
+          "firstname": "Basilio Gabriel",
+          "lastname": "Costa Heredia",
+          "age": 36,
+          "birth": {
+            "date": "1990-04-02",
+            "place": "San Carlos",
+            "country": "Uruguay"
+          },
+          "nationality": "Peru",
+          "height": "171",
+          "weight": "70",
+          "number": 8,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/11426.png"
+        }
+      },
+      {
+        "player": {
+          "id": 15123,
+          "name": "Costas Pourou",
+          "firstname": "Costas",
+          "lastname": "Pourou",
+          "age": 46,
+          "birth": {
+            "date": "1980-09-05",
+            "place": null,
+            "country": "Cyprus"
+          },
+          "nationality": "Cyprus",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/15123.png"
+        }
+      },
+      {
+        "player": {
+          "id": 16249,
+          "name": "Jerónimo Ignacio Costa",
+          "firstname": "Jerónimo Ignacio",
+          "lastname": "Costa",
+          "age": 42,
+          "birth": {
+            "date": "1984-02-05",
+            "place": "Buenos Aires",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": null,
+          "weight": null,
+          "number": 1,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/16249.png"
+        }
+      },
+      {
+        "player": {
+          "id": 16693,
+          "name": "Marcelo Raúl Bergese Costamagna",
+          "firstname": "Marcelo Raúl",
+          "lastname": "Bergese Costamagna",
+          "age": 41,
+          "birth": {
+            "date": "1985-04-30",
+            "place": "Villa María",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "176 cm",
+          "weight": "75 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/16693.png"
+        }
+      },
+      {
+        "player": {
+          "id": 18752,
+          "name": "Hélder Costa",
+          "firstname": "Hélder Wander",
+          "lastname": "Sousa de Azevedo e Costa",
+          "age": 32,
+          "birth": {
+            "date": "1994-01-12",
+            "place": "Luanda",
+            "country": "Angola"
+          },
+          "nationality": "Angola",
+          "height": "178",
+          "weight": "79",
+          "number": 11,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/18752.png"
+        }
+      },
+      {
+        "player": {
+          "id": 20893,
+          "name": "Lucas Ribeiro Costa",
+          "firstname": "Lucas",
+          "lastname": "Ribeiro Costa",
+          "age": 28,
+          "birth": {
+            "date": "1998-10-09",
+            "place": "Santa Helena",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "181 cm",
+          "weight": null,
+          "number": 10,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/20893.png"
+        }
+      },
+      {
+        "player": {
+          "id": 21466,
+          "name": "T. Da Costa",
+          "firstname": "Tony",
+          "lastname": "Da Costa",
+          "age": 39,
+          "birth": {
+            "date": "1986-12-24",
+            "place": null,
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": "172 cm",
+          "weight": "66 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/21466.png"
+        }
+      },
+      {
+        "player": {
+          "id": 21997,
+          "name": "Logan Costa",
+          "firstname": "Logan",
+          "lastname": "Evans Costa",
+          "age": 25,
+          "birth": {
+            "date": "2001-04-01",
+            "place": "Saint-Denis",
+            "country": "France"
+          },
+          "nationality": "Cape Verde",
+          "height": "190",
+          "weight": "91",
+          "number": 2,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/21997.png"
+        }
+      },
+      {
+        "player": {
+          "id": 22265,
+          "name": "Nuno da Costa",
+          "firstname": "Nuno Miguel",
+          "lastname": "da Costa Jóia",
+          "age": 35,
+          "birth": {
+            "date": "1991-02-10",
+            "place": "Praia",
+            "country": "Cape Verde"
+          },
+          "nationality": "Cape Verde",
+          "height": "184",
+          "weight": "70",
+          "number": 9,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/22265.png"
+        }
+      },
+      {
+        "player": {
+          "id": 22726,
+          "name": "Alexandre Sousa Costa Pardal",
+          "firstname": "Alexandre Sousa",
+          "lastname": "Costa Pardal",
+          "age": 34,
+          "birth": {
+            "date": "1992-10-26",
+            "place": null,
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "177 cm",
+          "weight": "70 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/22726.png"
+        }
+      },
+      {
+        "player": {
+          "id": 23821,
+          "name": "Sergio Da Costa",
+          "firstname": "Sergio",
+          "lastname": "Da Costa",
+          "age": 49,
+          "birth": {
+            "date": "1977-09-25",
+            "place": null,
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/23821.png"
+        }
+      },
+      {
+        "player": {
+          "id": 23986,
+          "name": "C. Costes",
+          "firstname": "Christopher",
+          "lastname": "Costes",
+          "age": 38,
+          "birth": {
+            "date": "1988-07-16",
+            "place": "Toulouse",
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": "175 cm",
+          "weight": "78 kg",
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/23986.png"
+        }
+      },
+      {
+        "player": {
+          "id": 24244,
+          "name": "T. Da Costa",
+          "firstname": "Thomas",
+          "lastname": "Da Costa",
+          "age": 28,
+          "birth": {
+            "date": "1998-03-12",
+            "place": "Quincy-sous-Sénart",
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": "178 cm",
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/24244.png"
+        }
+      },
+      {
+        "player": {
+          "id": 25232,
+          "name": "M. Costly",
+          "firstname": "Marcel",
+          "lastname": "Costly",
+          "age": 31,
+          "birth": {
+            "date": "1995-11-20",
+            "place": "Achim",
+            "country": "Germany"
+          },
+          "nationality": "Germany",
+          "height": "183",
+          "weight": "75",
+          "number": 24,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/25232.png"
+        }
+      },
+      {
+        "player": {
+          "id": 27582,
+          "name": "Carlos Yaír Costly Molina",
+          "firstname": "Carlos Yaír",
+          "lastname": "Costly Molina",
+          "age": 44,
+          "birth": {
+            "date": "1982-07-18",
+            "place": "San Pedro Sula",
+            "country": "Honduras"
+          },
+          "nationality": "Honduras",
+          "height": "188 cm",
+          "weight": "85 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/27582.png"
+        }
+      },
+      {
+        "player": {
+          "id": 29040,
+          "name": "R. Costa",
+          "firstname": "Richard",
+          "lastname": "Costa",
+          "age": 34,
+          "birth": {
+            "date": "1992-01-05",
+            "place": null,
+            "country": "India"
+          },
+          "nationality": "India",
+          "height": null,
+          "weight": null,
+          "number": 33,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/29040.png"
+        }
+      },
+      {
+        "player": {
+          "id": 29558,
+          "name": "Wallace Costa Alves",
+          "firstname": "Wallace",
+          "lastname": "Costa Alves",
+          "age": 40,
+          "birth": {
+            "date": "1986-08-13",
+            "place": "Rio de Janeiro",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "186 cm",
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/29558.png"
+        }
+      },
+      {
+        "player": {
+          "id": 30466,
+          "name": "Angelo da Costa",
+          "firstname": "Angelo Esmael",
+          "lastname": "da Costa Júnior",
+          "age": 43,
+          "birth": {
+            "date": "1983-11-12",
+            "place": "São Bernardo do Campo",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "186 cm",
+          "weight": "81 kg",
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/30466.png"
+        }
+      },
+      {
+        "player": {
+          "id": 30616,
+          "name": "A. Costa",
+          "firstname": "Andrea",
+          "lastname": "Costa",
+          "age": 40,
+          "birth": {
+            "date": "1986-02-01",
+            "place": "Reggio Emilia",
+            "country": "Italy"
+          },
+          "nationality": "Italy",
+          "height": "182 cm",
+          "weight": "73 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/30616.png"
+        }
+      },
+      {
+        "player": {
+          "id": 30854,
+          "name": "F. Costa",
+          "firstname": "Filippo",
+          "lastname": "Costa",
+          "age": 31,
+          "birth": {
+            "date": "1995-05-21",
+            "place": "Noventa Vicentina",
+            "country": "Italy"
+          },
+          "nationality": "Italy",
+          "height": "175 cm",
+          "weight": "70 kg",
+          "number": 32,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/30854.png"
+        }
+      },
+      {
+        "player": {
+          "id": 36312,
+          "name": "Francisco da Costa",
+          "firstname": "Francisco",
+          "lastname": "da Costa Aragão",
+          "age": 31,
+          "birth": {
+            "date": "1995-05-05",
+            "place": "Taquari",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "184",
+          "weight": "83",
+          "number": 91,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/36312.png"
+        }
+      },
+      {
+        "player": {
+          "id": 36438,
+          "name": "Bruno Tiago Costa Araújo",
+          "firstname": "Bruno Tiago",
+          "lastname": "Costa Araújo",
+          "age": 37,
+          "birth": {
+            "date": "1989-03-28",
+            "place": "São Luís",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "172 cm",
+          "weight": "65 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/36438.png"
+        }
+      },
+      {
+        "player": {
+          "id": 36439,
+          "name": "Á. Costanzo",
+          "firstname": "Ángelo",
+          "lastname": "Costanzo Castillo",
+          "age": 34,
+          "birth": {
+            "date": "1992-07-11",
+            "place": "Tuxla Gutiérrez",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "175 cm",
+          "weight": "73 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/36439.png"
+        }
+      },
+      {
+        "player": {
+          "id": 39421,
+          "name": "Tomás Costa",
+          "firstname": "Tomás",
+          "lastname": "Costa",
+          "age": 41,
+          "birth": {
+            "date": "1985-01-30",
+            "place": "Rosario",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "186 cm",
+          "weight": "74 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/39421.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41282,
+          "name": "Edgar Costa",
+          "firstname": "José Edgar",
+          "lastname": "Andrade da Costa",
+          "age": 39,
+          "birth": {
+            "date": "1987-04-14",
+            "place": "Câmara de Lobos",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "177 cm",
+          "weight": "73 kg",
+          "number": 12,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/41282.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41305,
+          "name": "Rafael Costa",
+          "firstname": "Rafael Eduardo",
+          "lastname": "Costa",
+          "age": 35,
+          "birth": {
+            "date": "1991-01-19",
+            "place": "Araras",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "183",
+          "weight": "76",
+          "number": 18,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/41305.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41325,
+          "name": "Vítor Costa",
+          "firstname": "Vítor",
+          "lastname": "Costa de Brito",
+          "age": 32,
+          "birth": {
+            "date": "1994-07-01",
+            "place": "Valente",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "182",
+          "weight": "73",
+          "number": 87,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/41325.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41423,
+          "name": "Costinha",
+          "firstname": "João José",
+          "lastname": "Pereira da Costa",
+          "age": 34,
+          "birth": {
+            "date": "1992-08-25",
+            "place": "Coimbra",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "170",
+          "weight": "66",
+          "number": 10,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/41423.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41439,
+          "name": "Ricardo Costa",
+          "firstname": "Ricardo Miguel",
+          "lastname": "Moreira da Costa",
+          "age": 45,
+          "birth": {
+            "date": "1981-05-16",
+            "place": "Vila Nova de Gaia",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "183 cm",
+          "weight": "80 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/41439.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41617,
+          "name": "Gilson Costa",
+          "firstname": "Gilson",
+          "lastname": "Sequeira da Costa",
+          "age": 30,
+          "birth": {
+            "date": "1996-09-24",
+            "place": "São Tomé",
+            "country": "São Tomé e Príncipe"
+          },
+          "nationality": "Portugal",
+          "height": "181 cm",
+          "weight": "76 kg",
+          "number": 6,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/41617.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41662,
+          "name": "José Costa",
+          "firstname": "José Pedro",
+          "lastname": "Goncalves da Costa",
+          "age": 32,
+          "birth": {
+            "date": "1994-04-09",
+            "place": "Oliveira do Bairro",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "188 cm",
+          "weight": "82 kg",
+          "number": 1,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/41662.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41678,
+          "name": "Gustavo Nascimento da Costa",
+          "firstname": "Gustavo",
+          "lastname": "Nascimento da Costa",
+          "age": 31,
+          "birth": {
+            "date": "1995-03-20",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "177",
+          "weight": null,
+          "number": 11,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/41678.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41682,
+          "name": "Jorge Da Costa Pires",
+          "firstname": "Jorge",
+          "lastname": "Da Costa Pires",
+          "age": 45,
+          "birth": {
+            "date": "1981-04-01",
+            "place": "Amares",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "178 cm",
+          "weight": "73 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/41682.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41737,
+          "name": "Rui Costa",
+          "firstname": "Rui Pedro",
+          "lastname": "Silva Costa",
+          "age": 30,
+          "birth": {
+            "date": "1996-02-20",
+            "place": "Vila Nova de Famalicão",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "179 cm",
+          "weight": "82 kg",
+          "number": 19,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/41737.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41746,
+          "name": "Matheus Costa",
+          "firstname": "Matheus",
+          "lastname": "de Mello Costa",
+          "age": 31,
+          "birth": {
+            "date": "1995-01-26",
+            "place": "Minas Gerais",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "188",
+          "weight": "82",
+          "number": 4,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/41746.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41990,
+          "name": "André Filipe Costa Oliveira Fernandes",
+          "firstname": "André Filipe",
+          "lastname": "Costa Oliveira Fernandes",
+          "age": 31,
+          "birth": {
+            "date": "1995-05-24",
+            "place": "Vila Real",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "189 cm",
+          "weight": "78 kg",
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/41990.png"
+        }
+      },
+      {
+        "player": {
+          "id": 42490,
+          "name": "Costin Gheorghe",
+          "firstname": "Costin",
+          "lastname": "Gheorghe",
+          "age": 37,
+          "birth": {
+            "date": "1989-01-08",
+            "place": "Clinceni",
+            "country": "Romania"
+          },
+          "nationality": "Romania",
+          "height": "171 cm",
+          "weight": "60 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/42490.png"
+        }
+      },
+      {
+        "player": {
+          "id": 42673,
+          "name": "Cristian Costel Melinte",
+          "firstname": "Cristian Costel",
+          "lastname": "Melinte",
+          "age": 38,
+          "birth": {
+            "date": "1988-05-09",
+            "place": "Timişoara",
+            "country": "Romania"
+          },
+          "nationality": "Romania",
+          "height": "183 cm",
+          "weight": "74 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/42673.png"
+        }
+      },
+      {
+        "player": {
+          "id": 42677,
+          "name": "C. Costin",
+          "firstname": "Cristian Ionuț",
+          "lastname": "Costin",
+          "age": 28,
+          "birth": {
+            "date": "1998-06-17",
+            "place": "Beclean",
+            "country": "Romania"
+          },
+          "nationality": "Romania",
+          "height": "178",
+          "weight": "73",
+          "number": 27,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/42677.png"
+        }
+      },
+      {
+        "player": {
+          "id": 42693,
+          "name": "Constantin  Costache",
+          "firstname": "Constantin",
+          "lastname": "Costache",
+          "age": 29,
+          "birth": {
+            "date": "1997-06-05",
+            "place": null,
+            "country": "Romania"
+          },
+          "nationality": "Romania",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/42693.png"
+        }
+      },
+      {
+        "player": {
+          "id": 42815,
+          "name": "Ricardo Rafael da Costa Miranda",
+          "firstname": "Ricardo Rafael",
+          "lastname": "da Costa Miranda",
+          "age": 30,
+          "birth": {
+            "date": "1996-01-23",
+            "place": "Barcelos",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "172 cm",
+          "weight": "66 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/42815.png"
+        }
+      },
+      {
+        "player": {
+          "id": 42821,
+          "name": "A. Costache",
+          "firstname": "Alexandru Silviu",
+          "lastname": "Costache",
+          "age": 27,
+          "birth": {
+            "date": "1999-10-10",
+            "place": "București",
+            "country": "Romania"
+          },
+          "nationality": "Romania",
+          "height": "193 cm",
+          "weight": "89 kg",
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/42821.png"
+        }
+      },
+      {
+        "player": {
+          "id": 42835,
+          "name": "Alexandru Costinel Dinu-Ivănescu",
+          "firstname": "Alexandru Costinel",
+          "lastname": "Dinu-Ivănescu",
+          "age": 27,
+          "birth": {
+            "date": "1999-08-11",
+            "place": "Craiova",
+            "country": "Romania"
+          },
+          "nationality": "Romania",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/42835.png"
+        }
+      },
+      {
+        "player": {
+          "id": 42964,
+          "name": "Costin Ciucureanu",
+          "firstname": "Costin",
+          "lastname": "Ciucureanu",
+          "age": 26,
+          "birth": {
+            "date": "2000-05-29",
+            "place": "Brăila",
+            "country": "Romania"
+          },
+          "nationality": "Romania",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/42964.png"
+        }
+      },
+      {
+        "player": {
+          "id": 42991,
+          "name": "V. Costache",
+          "firstname": "Valentin Ionuț",
+          "lastname": "Costache",
+          "age": 28,
+          "birth": {
+            "date": "1998-08-02",
+            "place": "Videle",
+            "country": "Romania"
+          },
+          "nationality": "Romania",
+          "height": "175 cm",
+          "weight": "72 kg",
+          "number": 20,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/42991.png"
+        }
+      },
+      {
+        "player": {
+          "id": 43167,
+          "name": "Paul Costeluș Costea",
+          "firstname": "Paul Costeluș",
+          "lastname": "Costea",
+          "age": 27,
+          "birth": {
+            "date": "1999-03-02",
+            "place": "Cluj-Napoca",
+            "country": "Romania"
+          },
+          "nationality": "Romania",
+          "height": null,
+          "weight": null,
+          "number": 11,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/43167.png"
+        }
+      },
+      {
+        "player": {
+          "id": 47429,
+          "name": "David Costas",
+          "firstname": "David",
+          "lastname": "Costas Cordal",
+          "age": 31,
+          "birth": {
+            "date": "1995-03-26",
+            "place": "Redondela",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "184",
+          "weight": "71",
+          "number": 4,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/47429.png"
+        }
+      },
+      {
+        "player": {
+          "id": 48394,
+          "name": "David da Costa",
+          "firstname": "David",
+          "lastname": "da Costa",
+          "age": 40,
+          "birth": {
+            "date": "1986-04-19",
+            "place": "Zurich",
+            "country": "Switzerland"
+          },
+          "nationality": "Switzerland",
+          "height": "186 cm",
+          "weight": "76 kg",
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/48394.png"
+        }
+      },
+      {
+        "player": {
+          "id": 48429,
+          "name": "M. Costanzo",
+          "firstname": "Moreno",
+          "lastname": "Costanzo",
+          "age": 38,
+          "birth": {
+            "date": "1988-02-20",
+            "place": "Wil",
+            "country": "Switzerland"
+          },
+          "nationality": "Switzerland",
+          "height": "179 cm",
+          "weight": "74 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/48429.png"
+        }
+      },
+      {
+        "player": {
+          "id": 48518,
+          "name": "Baltazar Costa",
+          "firstname": "Baltazar",
+          "lastname": "Costa Rodrigues de Oliveira",
+          "age": 26,
+          "birth": {
+            "date": "2000-05-06",
+            "place": "Jaraguá",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "178",
+          "weight": "77",
+          "number": 8,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/48518.png"
+        }
+      },
+      {
+        "player": {
+          "id": 48801,
+          "name": "D. Costa",
+          "firstname": "Diogo Rafael",
+          "lastname": "Fernandes Costa",
+          "age": 32,
+          "birth": {
+            "date": "1994-11-25",
+            "place": "Luzern",
+            "country": "Switzerland"
+          },
+          "nationality": "Switzerland",
+          "height": "174 cm",
+          "weight": "65 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/48801.png"
+        }
+      },
+      {
+        "player": {
+          "id": 50099,
+          "name": "Hugo Filipe da Costa Oliveira",
+          "firstname": "Hugo Filipe",
+          "lastname": "da Costa Oliveira",
+          "age": 38,
+          "birth": {
+            "date": "1988-07-25",
+            "place": "Barcelos",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "178 cm",
+          "weight": "73 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/50099.png"
+        }
+      },
+      {
+        "player": {
+          "id": 51368,
+          "name": "Ayrton Mario Costa Sabbatini",
+          "firstname": "Ayrton Mario",
+          "lastname": "Costa Sabbatini",
+          "age": 28,
+          "birth": {
+            "date": "1998-07-07",
+            "place": "Montevideo",
+            "country": "Uruguay"
+          },
+          "nationality": "Uruguay",
+          "height": "170 cm",
+          "weight": "73 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/51368.png"
+        }
+      },
+      {
+        "player": {
+          "id": 51419,
+          "name": "L. Costa",
+          "firstname": "Leonard Richard",
+          "lastname": "Costa Martínez",
+          "age": 28,
+          "birth": {
+            "date": "1998-08-24",
+            "place": "Artigas",
+            "country": "Uruguay"
+          },
+          "nationality": "Uruguay",
+          "height": "182",
+          "weight": "82",
+          "number": 2,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/51419.png"
+        }
+      },
+      {
+        "player": {
+          "id": 51710,
+          "name": "Walter Fernando Ibáñez Costa",
+          "firstname": "Walter Fernando",
+          "lastname": "Ibáñez Costa",
+          "age": 41,
+          "birth": {
+            "date": "1984-12-10",
+            "place": "Rivera",
+            "country": "Uruguay"
+          },
+          "nationality": "Uruguay",
+          "height": "183 cm",
+          "weight": "83 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/51710.png"
+        }
+      },
+      {
+        "player": {
+          "id": 51989,
+          "name": "D. Costa",
+          "firstname": "Wesley Damián",
+          "lastname": "Costa Álvez",
+          "age": 30,
+          "birth": {
+            "date": "1996-01-29",
+            "place": "Artigas",
+            "country": "Uruguay"
+          },
+          "nationality": "Uruguay",
+          "height": "175 cm",
+          "weight": "80 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/51989.png"
+        }
+      },
+      {
+        "player": {
+          "id": 53997,
+          "name": "Marcony Fonseca da Costa",
+          "firstname": "Marcony",
+          "lastname": "Fonseca da Costa",
+          "age": 28,
+          "birth": {
+            "date": "1998-03-17",
+            "place": "Arame",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/53997.png"
+        }
+      },
+      {
+        "player": {
+          "id": 54017,
+          "name": "Felipe Costa de Jesus",
+          "firstname": "Felipe",
+          "lastname": "Costa de Jesus",
+          "age": 29,
+          "birth": {
+            "date": "1997-03-25",
+            "place": "Belém",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "175 cm",
+          "weight": "68 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/54017.png"
+        }
+      },
+      {
+        "player": {
+          "id": 54048,
+          "name": "Pedro Costa",
+          "firstname": "Pedro Henrique",
+          "lastname": "Vieira Costa",
+          "age": 33,
+          "birth": {
+            "date": "1993-08-17",
+            "place": "Cabo Frio",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "184",
+          "weight": "80",
+          "number": 33,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/54048.png"
+        }
+      },
+      {
+        "player": {
+          "id": 54264,
+          "name": "Josias Miranda da Costa Neto",
+          "firstname": "Josias Miranda",
+          "lastname": "da Costa Neto",
+          "age": 35,
+          "birth": {
+            "date": "1991-03-03",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/54264.png"
+        }
+      },
+      {
+        "player": {
+          "id": 54272,
+          "name": "Ítalo Nascimento da Costa",
+          "firstname": "Ítalo",
+          "lastname": "Nascimento da Costa",
+          "age": 28,
+          "birth": {
+            "date": "1997-12-15",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/54272.png"
+        }
+      },
+      {
+        "player": {
+          "id": 54488,
+          "name": "Max Brendon Costa Pinheiro",
+          "firstname": "Max Brendon",
+          "lastname": "Costa Pinheiro",
+          "age": 43,
+          "birth": {
+            "date": "1983-07-10",
+            "place": "São Luís",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "188 cm",
+          "weight": "84 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/54488.png"
+        }
+      },
+      {
+        "player": {
+          "id": 54515,
+          "name": "Vinícius Roberto Conceição da Costa",
+          "firstname": "Vinícius Roberto",
+          "lastname": "Conceição da Costa",
+          "age": 34,
+          "birth": {
+            "date": "1992-06-09",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/54515.png"
+        }
+      },
+      {
+        "player": {
+          "id": 54573,
+          "name": "Maicon Costa",
+          "firstname": "Maicon",
+          "lastname": "Santos Costa",
+          "age": 32,
+          "birth": {
+            "date": "1994-03-24",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/54573.png"
+        }
+      },
+      {
+        "player": {
+          "id": 54607,
+          "name": "Leandro Costa",
+          "firstname": "Leandro",
+          "lastname": "Costa Martins",
+          "age": 41,
+          "birth": {
+            "date": "1985-09-04",
+            "place": "São Paulo",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "174",
+          "weight": "74",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/54607.png"
+        }
+      },
+      {
+        "player": {
+          "id": 54671,
+          "name": "Thiago Tomais Santos Costa",
+          "firstname": "Thiago Tomais",
+          "lastname": "Santos Costa",
+          "age": 29,
+          "birth": {
+            "date": "1997-10-22",
+            "place": "São Luís",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "184 cm",
+          "weight": "72 kg",
+          "number": 3,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/54671.png"
+        }
+      },
+      {
+        "player": {
+          "id": 54723,
+          "name": "Preto Costa",
+          "firstname": "Paulo Henrique",
+          "lastname": "da Costa",
+          "age": 45,
+          "birth": {
+            "date": "1980-12-20",
+            "place": "Três Corações",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "185 cm",
+          "weight": "78 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/54723.png"
+        }
+      },
+      {
+        "player": {
+          "id": 54775,
+          "name": "Danilo Ferreira da Costa",
+          "firstname": "Danilo",
+          "lastname": "Ferreira da Costa",
+          "age": 35,
+          "birth": {
+            "date": "1991-08-02",
+            "place": "Marialva",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "191 cm",
+          "weight": "87 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/54775.png"
+        }
+      },
+      {
+        "player": {
+          "id": 54812,
+          "name": "Gian Peterson Costa",
+          "firstname": "Gian",
+          "lastname": "Peterson Costa",
+          "age": 39,
+          "birth": {
+            "date": "1987-09-06",
+            "place": "Ronda Alta",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "177 cm",
+          "weight": "74 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/54812.png"
+        }
+      },
+      {
+        "player": {
+          "id": 54831,
+          "name": "Rafael Costa da Silva",
+          "firstname": "Rafael",
+          "lastname": "Costa da Silva",
+          "age": 33,
+          "birth": {
+            "date": "1993-03-25",
+            "place": "Porto Alegre",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/54831.png"
+        }
+      },
+      {
+        "player": {
+          "id": 54840,
+          "name": "Matheus Assis da Costa",
+          "firstname": "Matheus",
+          "lastname": "Assis da Costa",
+          "age": 26,
+          "birth": {
+            "date": "1999-12-07",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/54840.png"
+        }
+      },
+      {
+        "player": {
+          "id": 54868,
+          "name": "Márcio Alexandre Pereira da Costa",
+          "firstname": "Márcio Alexandre",
+          "lastname": "Pereira da Costa",
+          "age": 31,
+          "birth": {
+            "date": "1995-08-03",
+            "place": "Belém",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "179 cm",
+          "weight": "69 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/54868.png"
+        }
+      },
+      {
+        "player": {
+          "id": 54877,
+          "name": "Bernardo Lopes da Costa",
+          "firstname": "Bernardo",
+          "lastname": "Lopes da Costa",
+          "age": 25,
+          "birth": {
+            "date": "2001-04-09",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/54877.png"
+        }
+      },
+      {
+        "player": {
+          "id": 54884,
+          "name": "Leandro Costa Miranda Moraes",
+          "firstname": "Leandro",
+          "lastname": "Costa Miranda Moraes",
+          "age": 43,
+          "birth": {
+            "date": "1983-07-18",
+            "place": "Uberlândia",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "189 cm",
+          "weight": "90 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/54884.png"
+        }
+      },
+      {
+        "player": {
+          "id": 54899,
+          "name": "Claudio Nilton Costa Martins",
+          "firstname": "Claudio Nilton",
+          "lastname": "Costa Martins",
+          "age": 42,
+          "birth": {
+            "date": "1984-05-11",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/54899.png"
+        }
+      },
+      {
+        "player": {
+          "id": 54932,
+          "name": "Ruan Luiz Santos da Costa",
+          "firstname": "Ruan Luiz",
+          "lastname": "Santos da Costa",
+          "age": 31,
+          "birth": {
+            "date": "1995-04-15",
+            "place": "Rio de Janeiro",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "179 cm",
+          "weight": "75 kg",
+          "number": 80,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/54932.png"
+        }
+      },
+      {
+        "player": {
+          "id": 55009,
+          "name": "Bernardo Benjamin Costa de Almeida",
+          "firstname": "Bernardo Benjamin",
+          "lastname": "Costa de Almeida",
+          "age": 37,
+          "birth": {
+            "date": "1989-08-26",
+            "place": "Belém",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "187 cm",
+          "weight": "76 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/55009.png"
+        }
+      },
+      {
+        "player": {
+          "id": 55090,
+          "name": "Fagner da Costa Oliveira",
+          "firstname": "Fagner",
+          "lastname": "da Costa Oliveira",
+          "age": 36,
+          "birth": {
+            "date": "1990-08-24",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/55090.png"
+        }
+      },
+      {
+        "player": {
+          "id": 55109,
+          "name": "Paulo Sérgio Costa Carvalho",
+          "firstname": "Paulo Sérgio",
+          "lastname": "Costa Carvalho",
+          "age": 28,
+          "birth": {
+            "date": "1998-02-02",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/55109.png"
+        }
+      },
+      {
+        "player": {
+          "id": 55118,
+          "name": "Sidarta Cauê Cardoso Costa",
+          "firstname": "Sidarta Cauê",
+          "lastname": "Cardoso Costa",
+          "age": 34,
+          "birth": {
+            "date": "1991-12-31",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/55118.png"
+        }
+      },
+      {
+        "player": {
+          "id": 55179,
+          "name": "Lucas Costa",
+          "firstname": "Lucas",
+          "lastname": "Rodrigues Costa",
+          "age": 31,
+          "birth": {
+            "date": "1995-04-02",
+            "place": "Guarulhos",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "186",
+          "weight": "80",
+          "number": 5,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/55179.png"
+        }
+      },
+      {
+        "player": {
+          "id": 55198,
+          "name": "Daniel Costa",
+          "firstname": "Daniel",
+          "lastname": "da Silva Costa",
+          "age": 36,
+          "birth": {
+            "date": "1990-03-31",
+            "place": "São Paulo",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "180 cm",
+          "weight": "71 kg",
+          "number": 16,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/55198.png"
+        }
+      },
+      {
+        "player": {
+          "id": 55223,
+          "name": "João Batista Costa Filho",
+          "firstname": "João",
+          "lastname": "Batista Costa Filho",
+          "age": 30,
+          "birth": {
+            "date": "1995-12-10",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "176 cm",
+          "weight": "66 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/55223.png"
+        }
+      },
+      {
+        "player": {
+          "id": 55277,
+          "name": "Filipe da Costa Figueró",
+          "firstname": "Filipe",
+          "lastname": "da Costa Figueró",
+          "age": 41,
+          "birth": {
+            "date": "1985-04-26",
+            "place": "Rio de Janeiro",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "184 cm",
+          "weight": "76 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/55277.png"
+        }
+      },
+      {
+        "player": {
+          "id": 56534,
+          "name": "R. Costantino",
+          "firstname": "Rocco",
+          "lastname": "Costantino",
+          "age": 36,
+          "birth": {
+            "date": "1990-05-08",
+            "place": "Aarau",
+            "country": "Switzerland"
+          },
+          "nationality": "Italy",
+          "height": null,
+          "weight": null,
+          "number": 9,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/56534.png"
+        }
+      },
+      {
+        "player": {
+          "id": 56988,
+          "name": "Davide Costa",
+          "firstname": "Davide",
+          "lastname": "Costa",
+          "age": 30,
+          "birth": {
+            "date": "1996-03-22",
+            "place": null,
+            "country": "Italy"
+          },
+          "nationality": "Italy",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/56988.png"
+        }
+      },
+      {
+        "player": {
+          "id": 56997,
+          "name": "Sandro Costa",
+          "firstname": "Sandro Rafael",
+          "lastname": "Ferreira Costa",
+          "age": 31,
+          "birth": {
+            "date": "1995-09-23",
+            "place": "Barcelos",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "186 cm",
+          "weight": "76 kg",
+          "number": 3,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/56997.png"
+        }
+      },
+      {
+        "player": {
+          "id": 58572,
+          "name": "Mauro Daniel Dalla Costa",
+          "firstname": "Mauro Daniel",
+          "lastname": "Dalla Costa",
+          "age": 33,
+          "birth": {
+            "date": "1993-09-30",
+            "place": "Santa Fe",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "182 cm",
+          "weight": "80 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/58572.png"
+        }
+      },
+      {
+        "player": {
+          "id": 59135,
+          "name": "M. Costas",
+          "firstname": "Matías Leonardo",
+          "lastname": "Costas",
+          "age": 30,
+          "birth": {
+            "date": "1995-12-12",
+            "place": "Rafael Calzada",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "170 cm",
+          "weight": "67 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/59135.png"
+        }
+      },
+      {
+        "player": {
+          "id": 63996,
+          "name": "Luan Henrique da Costa Bahiano",
+          "firstname": "Luan Henrique",
+          "lastname": "da Costa Bahiano",
+          "age": 29,
+          "birth": {
+            "date": "1997-08-03",
+            "place": "Marília",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "183 cm",
+          "weight": "83 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/63996.png"
+        }
+      },
+      {
+        "player": {
+          "id": 64092,
+          "name": "Iago Lemos da Costa",
+          "firstname": "Iago",
+          "lastname": "Lemos da Costa",
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/64092.png"
+        }
+      },
+      {
+        "player": {
+          "id": 64127,
+          "name": "Ramon Rogerio da Costa Vilhena",
+          "firstname": "Ramon Rogerio",
+          "lastname": "da Costa Vilhena",
+          "age": 34,
+          "birth": {
+            "date": "1992-01-01",
+            "place": "Abaetetuba",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "170 cm",
+          "weight": "70 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/64127.png"
+        }
+      },
+      {
+        "player": {
+          "id": 67765,
+          "name": "N. Costello",
+          "firstname": "Nathan",
+          "lastname": "Costello",
+          "age": 32,
+          "birth": {
+            "date": "1994-09-06",
+            "place": null,
+            "country": "Australia"
+          },
+          "nationality": "Australia",
+          "height": null,
+          "weight": null,
+          "number": 4,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/67765.png"
+        }
+      },
+      {
+        "player": {
+          "id": 69680,
+          "name": "D. Costelloe",
+          "firstname": "Dara James Morgan",
+          "lastname": "Costelloe",
+          "age": 23,
+          "birth": {
+            "date": "2002-12-11",
+            "place": "Limerick",
+            "country": "Republic of Ireland"
+          },
+          "nationality": "Republic of Ireland",
+          "height": null,
+          "weight": null,
+          "number": 11,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/69680.png"
+        }
+      },
+      {
+        "player": {
+          "id": 69736,
+          "name": "Lee Costello",
+          "firstname": "Lee",
+          "lastname": "Costello",
+          "age": 26,
+          "birth": {
+            "date": "2000-11-16",
+            "place": null,
+            "country": "Republic of Ireland"
+          },
+          "nationality": "Republic of Ireland",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/69736.png"
+        }
+      },
+      {
+        "player": {
+          "id": 71379,
+          "name": "Ramón da Silva Costa",
+          "firstname": "Ramón",
+          "lastname": "da Silva Costa",
+          "age": 34,
+          "birth": {
+            "date": "1992-02-27",
+            "place": "Rio de Janeiro",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "184 cm",
+          "weight": "75 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/71379.png"
+        }
+      },
+      {
+        "player": {
+          "id": 71393,
+          "name": "Rareș Costel Enea",
+          "firstname": "Rareș Costel",
+          "lastname": "Enea",
+          "age": 26,
+          "birth": {
+            "date": "2000-02-12",
+            "place": "Lilieci",
+            "country": "Romania"
+          },
+          "nationality": "Romania",
+          "height": "181 cm",
+          "weight": "72 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/71393.png"
+        }
+      },
+      {
+        "player": {
+          "id": 71984,
+          "name": "J. Costa",
+          "firstname": "Joao",
+          "lastname": "Costa",
+          "age": 35,
+          "birth": {
+            "date": "1991-06-12",
+            "place": null,
+            "country": "USA"
+          },
+          "nationality": "USA",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/71984.png"
+        }
+      },
+      {
+        "player": {
+          "id": 73815,
+          "name": "Isaac Costa",
+          "firstname": "Isaac",
+          "lastname": "Correia da Costa",
+          "age": 35,
+          "birth": {
+            "date": "1991-04-25",
+            "place": null,
+            "country": "Angola"
+          },
+          "nationality": "Angola",
+          "height": null,
+          "weight": null,
+          "number": 21,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/73815.png"
+        }
+      },
+      {
+        "player": {
+          "id": 74925,
+          "name": "Patricio Costa Repetto",
+          "firstname": "Patricio",
+          "lastname": "Costa Repetto",
+          "age": 41,
+          "birth": {
+            "date": "1985-08-24",
+            "place": "Buenos Aires",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/74925.png"
+        }
+      },
+      {
+        "player": {
+          "id": 75357,
+          "name": "F. Costantino",
+          "firstname": "Franco Iñaki",
+          "lastname": "Constantino",
+          "age": 28,
+          "birth": {
+            "date": "1998-06-18",
+            "place": "Buenos Aires",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": null,
+          "weight": null,
+          "number": 17,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/75357.png"
+        }
+      },
+      {
+        "player": {
+          "id": 75417,
+          "name": "F. Costa",
+          "firstname": "Franco Lautaro",
+          "lastname": "Costa",
+          "age": 34,
+          "birth": {
+            "date": "1991-12-10",
+            "place": "Luján",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "162",
+          "weight": "63",
+          "number": 10,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/75417.png"
+        }
+      },
+      {
+        "player": {
+          "id": 77651,
+          "name": "João Filipe Rabelo da Costa e Silva",
+          "firstname": "João Filipe",
+          "lastname": "Rabelo da Costa e Silva",
+          "age": 38,
+          "birth": {
+            "date": "1988-06-11",
+            "place": "Rio de Janeiro",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "190 cm",
+          "weight": "76 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/77651.png"
+        }
+      },
+      {
+        "player": {
+          "id": 77679,
+          "name": "José Felipe Costa Martins",
+          "firstname": "José Felipe",
+          "lastname": "Costa Martins",
+          "age": 34,
+          "birth": {
+            "date": "1992-09-17",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/77679.png"
+        }
+      },
+      {
+        "player": {
+          "id": 77742,
+          "name": "Bruno Costa",
+          "firstname": "Bruno",
+          "lastname": "Costa de Souza",
+          "age": 36,
+          "birth": {
+            "date": "1990-02-06",
+            "place": "Salvador",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "180 cm",
+          "weight": "80 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/77742.png"
+        }
+      },
+      {
+        "player": {
+          "id": 77823,
+          "name": "Olívio Aparecido Costa",
+          "firstname": "Olívio",
+          "lastname": "Aparecido Costa",
+          "age": 38,
+          "birth": {
+            "date": "1987-12-21",
+            "place": "Presidente Epitácio",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "178 cm",
+          "weight": "75 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/77823.png"
+        }
+      },
+      {
+        "player": {
+          "id": 77826,
+          "name": "Rodrigo Baldasso da Costa",
+          "firstname": "Rodrigo",
+          "lastname": "Baldasso da Costa",
+          "age": 46,
+          "birth": {
+            "date": "1980-08-27",
+            "place": "Lençóis Paulista",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "182 cm",
+          "weight": "77 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/77826.png"
+        }
+      },
+      {
+        "player": {
+          "id": 77838,
+          "name": "Jonathan Costa",
+          "firstname": "Jonathan",
+          "lastname": "Aparecido de Oliveira da Costa",
+          "age": 31,
+          "birth": {
+            "date": "1995-04-19",
+            "place": "São Paulo",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "186",
+          "weight": "70",
+          "number": 23,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/77838.png"
+        }
+      },
+      {
+        "player": {
+          "id": 77891,
+          "name": "Paulo Victor de Oliveira Costa",
+          "firstname": "Paulo Victor",
+          "lastname": "de Oliveira Costa",
+          "age": 38,
+          "birth": {
+            "date": "1988-02-18",
+            "place": "Rio de Janeiro",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "168 cm",
+          "weight": "69 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/77891.png"
+        }
+      },
+      {
+        "player": {
+          "id": 77984,
+          "name": "Raoni Costa Souza",
+          "firstname": "Raoni",
+          "lastname": "Costa Souza",
+          "age": 31,
+          "birth": {
+            "date": "1995-03-21",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/77984.png"
+        }
+      },
+      {
+        "player": {
+          "id": 78004,
+          "name": "Mario Lucio Duarte Costa",
+          "firstname": "Mario Lucio",
+          "lastname": "Duarte Costa",
+          "age": 46,
+          "birth": {
+            "date": "1980-11-17",
+            "place": "Pouso Alegre",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "191 cm",
+          "weight": "89 kg",
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/78004.png"
+        }
+      },
+      {
+        "player": {
+          "id": 79770,
+          "name": "Iago Soares Costa",
+          "firstname": "Iago",
+          "lastname": "Soares Costa",
+          "age": 33,
+          "birth": {
+            "date": "1993-03-10",
+            "place": "Rio de Janeiro",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "180 cm",
+          "weight": "70 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/79770.png"
+        }
+      },
+      {
+        "player": {
+          "id": 80175,
+          "name": "Tiago da Costa Silva",
+          "firstname": "Tiago",
+          "lastname": "da Costa Silva",
+          "age": 39,
+          "birth": {
+            "date": "1987-04-13",
+            "place": "Rio de Janeiro",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "175 cm",
+          "weight": "75 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/80175.png"
+        }
+      },
+      {
+        "player": {
+          "id": 80257,
+          "name": "Neto Costa",
+          "firstname": "Arnaldo Francisco",
+          "lastname": "da Costa Neto",
+          "age": 29,
+          "birth": {
+            "date": "1997-01-12",
+            "place": "Itabaiana",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "184",
+          "weight": "78",
+          "number": 97,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/80257.png"
+        }
+      },
+      {
+        "player": {
+          "id": 80441,
+          "name": "Blenyson Kleyton Aguiar Costa",
+          "firstname": "Blenyson Kleyton",
+          "lastname": "Aguiar Costa",
+          "age": 37,
+          "birth": {
+            "date": "1989-07-04",
+            "place": "Belém",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "173 cm",
+          "weight": "68 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/80441.png"
+        }
+      },
+      {
+        "player": {
+          "id": 80442,
+          "name": "Lucas da Costa Lima",
+          "firstname": "Lucas",
+          "lastname": "da Costa Lima",
+          "age": 32,
+          "birth": {
+            "date": "1994-10-28",
+            "place": "Brasília",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "178 cm",
+          "weight": "77 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/80442.png"
+        }
+      },
+      {
+        "player": {
+          "id": 80449,
+          "name": "Lucas Vinicios Costa",
+          "firstname": "Lucas Vinicios",
+          "lastname": "Costa",
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/80449.png"
+        }
+      },
+      {
+        "player": {
+          "id": 80581,
+          "name": "Gabriel Costa Gonçalves",
+          "firstname": "Gabriel",
+          "lastname": "Costa Gonçalves",
+          "age": 28,
+          "birth": {
+            "date": "1998-02-26",
+            "place": "Belo Horizonte",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "177 cm",
+          "weight": "70 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/80581.png"
+        }
+      },
+      {
+        "player": {
+          "id": 84272,
+          "name": "Jorge Santos da Costa Júnior",
+          "firstname": "Jorge",
+          "lastname": "Santos da Costa Júnior",
+          "age": 36,
+          "birth": {
+            "date": "1990-01-08",
+            "place": "Belém",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/84272.png"
+        }
+      },
+      {
+        "player": {
+          "id": 84546,
+          "name": "Tiago Ferreira da Costa",
+          "firstname": "Tiago",
+          "lastname": "Ferreira da Costa",
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/84546.png"
+        }
+      },
+      {
+        "player": {
+          "id": 84839,
+          "name": "Alexandre Da Costa",
+          "firstname": "Alexandre",
+          "lastname": "Da Costa",
+          "age": 30,
+          "birth": {
+            "date": "1996-02-17",
+            "place": null,
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/84839.png"
+        }
+      },
+      {
+        "player": {
+          "id": 86258,
+          "name": "Jatniel Costa Da Silva",
+          "firstname": "Jatniel",
+          "lastname": "Costa Da Silva",
+          "age": 40,
+          "birth": {
+            "date": "1985-12-30",
+            "place": "Cayenne",
+            "country": "French Guiana"
+          },
+          "nationality": "French Guiana",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/86258.png"
+        }
+      },
+      {
+        "player": {
+          "id": 86294,
+          "name": "Quentin Coste",
+          "firstname": "Quentin",
+          "lastname": "Coste",
+          "age": 29,
+          "birth": {
+            "date": "1997-04-12",
+            "place": null,
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/86294.png"
+        }
+      },
+      {
+        "player": {
+          "id": 87493,
+          "name": "A. Da Costa",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/87493.png"
+        }
+      },
+      {
+        "player": {
+          "id": 89515,
+          "name": "Victor  da Costa",
+          "firstname": "Victor",
+          "lastname": "da Costa",
+          "age": 38,
+          "birth": {
+            "date": "1988-07-12",
+            "place": null,
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/89515.png"
+        }
+      },
+      {
+        "player": {
+          "id": 90267,
+          "name": "G. Costantino",
+          "firstname": "Ginevra",
+          "lastname": "Costantino",
+          "age": 26,
+          "birth": {
+            "date": "2000-07-05",
+            "place": null,
+            "country": "Italy"
+          },
+          "nationality": "Italy",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/90267.png"
+        }
+      },
+      {
+        "player": {
+          "id": 90474,
+          "name": "Domenico Costigliola",
+          "firstname": "Domenico",
+          "lastname": "Costigliola",
+          "age": 25,
+          "birth": {
+            "date": "2001-01-23",
+            "place": null,
+            "country": "Italy"
+          },
+          "nationality": "Italy",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/90474.png"
+        }
+      },
+      {
+        "player": {
+          "id": 91380,
+          "name": "Bryan Costa",
+          "firstname": "Bryan",
+          "lastname": "Costa",
+          "age": 28,
+          "birth": {
+            "date": "1998-07-28",
+            "place": "Vicenza",
+            "country": "Italy"
+          },
+          "nationality": "Italy",
+          "height": "188 cm",
+          "weight": "75 kg",
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/91380.png"
+        }
+      },
+      {
+        "player": {
+          "id": 91570,
+          "name": "Tommaso Costantini",
+          "firstname": "Tommaso",
+          "lastname": "Costantini",
+          "age": 30,
+          "birth": {
+            "date": "1996-06-23",
+            "place": "Pesaro",
+            "country": "Italy"
+          },
+          "nationality": "Italy",
+          "height": "183 cm",
+          "weight": "76 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/91570.png"
+        }
+      },
+      {
+        "player": {
+          "id": 96341,
+          "name": "Hélder Fernando Cardoso da Costa",
+          "firstname": "Hélder Fernando",
+          "lastname": "Cardoso da Costa",
+          "age": 31,
+          "birth": {
+            "date": "1995-07-06",
+            "place": "Guimarães",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "179 cm",
+          "weight": "72 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/96341.png"
+        }
+      },
+      {
+        "player": {
+          "id": 96381,
+          "name": "Vasco Costa",
+          "firstname": "Vasco António",
+          "lastname": "Barbosa da Costa",
+          "age": 35,
+          "birth": {
+            "date": "1991-08-08",
+            "place": "Ponte de Lima",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "184 cm",
+          "weight": "73 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/96381.png"
+        }
+      },
+      {
+        "player": {
+          "id": 96462,
+          "name": "Nuno Miguel de Almeida Costa Lopes",
+          "firstname": "Nuno Miguel",
+          "lastname": "de Almeida Costa Lopes",
+          "age": 39,
+          "birth": {
+            "date": "1986-12-19",
+            "place": "Vila Nova de Gaia",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "184 cm",
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/96462.png"
+        }
+      },
+      {
+        "player": {
+          "id": 96474,
+          "name": "Patrick Zeferino Costinha",
+          "firstname": "Patrick Zeferino",
+          "lastname": "Costinha",
+          "age": 32,
+          "birth": {
+            "date": "1994-05-13",
+            "place": "Zürich",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "182 cm",
+          "weight": "76 kg",
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/96474.png"
+        }
+      },
+      {
+        "player": {
+          "id": 96589,
+          "name": "Rui Manuel da Costa Varela",
+          "firstname": "Rui Manuel",
+          "lastname": "da Costa Varela",
+          "age": 43,
+          "birth": {
+            "date": "1983-08-09",
+            "place": "Moita",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "190 cm",
+          "weight": "87 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/96589.png"
+        }
+      },
+      {
+        "player": {
+          "id": 96689,
+          "name": "Daniel André da Costa Clemente",
+          "firstname": "Daniel André",
+          "lastname": "da Costa Clemente",
+          "age": 29,
+          "birth": {
+            "date": "1997-10-28",
+            "place": null,
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "189 cm",
+          "weight": "77 kg",
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/96689.png"
+        }
+      },
+      {
+        "player": {
+          "id": 96705,
+          "name": "Nuno Miguel Costa Faria Simões",
+          "firstname": "Nuno Miguel",
+          "lastname": "Costa Faria Simões",
+          "age": 27,
+          "birth": {
+            "date": "1999-07-24",
+            "place": "Barcelos",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "174 cm",
+          "weight": "68 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/96705.png"
+        }
+      },
+      {
+        "player": {
+          "id": 96847,
+          "name": "Raul Răzvan Costin",
+          "firstname": "Raul Răzvan",
+          "lastname": "Costin",
+          "age": 41,
+          "birth": {
+            "date": "1985-01-29",
+            "place": "Nouă",
+            "country": "Romania"
+          },
+          "nationality": "Romania",
+          "height": "176 cm",
+          "weight": "72 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/96847.png"
+        }
+      },
+      {
+        "player": {
+          "id": 96927,
+          "name": "Stelu Gheorghe Costache",
+          "firstname": "Stelu Gheorghe",
+          "lastname": "Costache",
+          "age": 26,
+          "birth": {
+            "date": "2000-01-20",
+            "place": "Urziceni",
+            "country": "Romania"
+          },
+          "nationality": "Romania",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/96927.png"
+        }
+      },
+      {
+        "player": {
+          "id": 97119,
+          "name": "Costin Marius Mirescu",
+          "firstname": "Costin Marius",
+          "lastname": "Mirescu",
+          "age": 37,
+          "birth": {
+            "date": "1989-08-22",
+            "place": null,
+            "country": "Romania"
+          },
+          "nationality": "Romania",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/97119.png"
+        }
+      },
+      {
+        "player": {
+          "id": 97164,
+          "name": "Costin Alexandru Ciochină",
+          "firstname": "Costin Alexandru",
+          "lastname": "Ciochină",
+          "age": 28,
+          "birth": {
+            "date": "1998-05-06",
+            "place": "Gräfelfing",
+            "country": "Germany"
+          },
+          "nationality": "Romania",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/97164.png"
+        }
+      },
+      {
+        "player": {
+          "id": 97347,
+          "name": "F. Costea",
+          "firstname": "Florin Constantin",
+          "lastname": "Costea",
+          "age": 41,
+          "birth": {
+            "date": "1985-05-16",
+            "place": "Drăgăşani",
+            "country": "Romania"
+          },
+          "nationality": "Romania",
+          "height": "185 cm",
+          "weight": "80 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/97347.png"
+        }
+      },
+      {
+        "player": {
+          "id": 97424,
+          "name": "Darius Răzvan Costea",
+          "firstname": "Darius Răzvan",
+          "lastname": "Costea",
+          "age": 29,
+          "birth": {
+            "date": "1997-06-30",
+            "place": null,
+            "country": "Romania"
+          },
+          "nationality": "Romania",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/97424.png"
+        }
+      },
+      {
+        "player": {
+          "id": 97956,
+          "name": "Scott Costello",
+          "firstname": "Scott",
+          "lastname": "Costello",
+          "age": 27,
+          "birth": {
+            "date": "1999-08-22",
+            "place": null,
+            "country": "Scotland"
+          },
+          "nationality": "Scotland",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/97956.png"
+        }
+      },
+      {
+        "player": {
+          "id": 99137,
+          "name": "Da Costa Angula",
+          "firstname": "Da Costa",
+          "lastname": "Angula",
+          "age": 39,
+          "birth": {
+            "date": "1987-03-17",
+            "place": "Grootfontein",
+            "country": "Namibia"
+          },
+          "nationality": "Namibia",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/99137.png"
+        }
+      },
+      {
+        "player": {
+          "id": 99884,
+          "name": "Costa",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/99884.png"
+        }
+      },
+      {
+        "player": {
+          "id": 100605,
+          "name": "Frederico Antonio da Costa Ucalam",
+          "firstname": "Frederico Antonio",
+          "lastname": "da Costa Ucalam",
+          "age": 27,
+          "birth": {
+            "date": "1999-05-17",
+            "place": "Loures",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "180 cm",
+          "weight": "79 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/100605.png"
+        }
+      },
+      {
+        "player": {
+          "id": 101725,
+          "name": "M. Costea",
+          "firstname": "Mihai Alexandru",
+          "lastname": "Costea",
+          "age": 38,
+          "birth": {
+            "date": "1988-05-29",
+            "place": "Drăgăşani",
+            "country": "Romania"
+          },
+          "nationality": "Romania",
+          "height": "185 cm",
+          "weight": "75 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/101725.png"
+        }
+      },
+      {
+        "player": {
+          "id": 102451,
+          "name": "Rodrigo Da Costa",
+          "firstname": "Rodrigo",
+          "lastname": "Bandeira Da Costa",
+          "age": 32,
+          "birth": {
+            "date": "1993-12-20",
+            "place": "Rio de Janeiro",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "183 cm",
+          "weight": "79 kg",
+          "number": 22,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/102451.png"
+        }
+      },
+      {
+        "player": {
+          "id": 103360,
+          "name": "N. Costa",
+          "firstname": "Nick",
+          "lastname": "Costa",
+          "age": 35,
+          "birth": {
+            "date": "1991-05-28",
+            "place": null,
+            "country": "USA"
+          },
+          "nationality": "USA",
+          "height": "173 cm",
+          "weight": "59 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/103360.png"
+        }
+      },
+      {
+        "player": {
+          "id": 104429,
+          "name": "Alan Osório da Costa Silva",
+          "firstname": "Alan Osório da Costa",
+          "lastname": "Silva",
+          "age": 47,
+          "birth": {
+            "date": "1979-09-19",
+            "place": "Salvador",
+            "country": "Brazil"
+          },
+          "nationality": "Portugal",
+          "height": "180 cm",
+          "weight": "70 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/104429.png"
+        }
+      },
+      {
+        "player": {
+          "id": 104530,
+          "name": "Costin Romeo Curelea",
+          "firstname": "Costin Romeo",
+          "lastname": "Curelea",
+          "age": 42,
+          "birth": {
+            "date": "1984-07-11",
+            "place": "Bucureşti",
+            "country": "Romania"
+          },
+          "nationality": "Romania",
+          "height": "185 cm",
+          "weight": "75 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/104530.png"
+        }
+      },
+      {
+        "player": {
+          "id": 104960,
+          "name": "Cristian Bustos Costa",
+          "firstname": "Cristian",
+          "lastname": "Bustos Costa",
+          "age": 43,
+          "birth": {
+            "date": "1983-05-29",
+            "place": "Alicante",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "176 cm",
+          "weight": "75 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/104960.png"
+        }
+      },
+      {
+        "player": {
+          "id": 106079,
+          "name": "M. Costantini",
+          "firstname": "Mattia",
+          "lastname": "Costantini",
+          "age": 37,
+          "birth": {
+            "date": "1989-07-24",
+            "place": null,
+            "country": "Italy"
+          },
+          "nationality": "Italy",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/106079.png"
+        }
+      },
+      {
+        "player": {
+          "id": 106444,
+          "name": "Cleiton Viana da Costa",
+          "firstname": "Cleiton",
+          "lastname": "Viana da Costa",
+          "age": 30,
+          "birth": {
+            "date": "1995-12-31",
+            "place": "Curitiba",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "181 cm",
+          "weight": "79 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/106444.png"
+        }
+      },
+      {
+        "player": {
+          "id": 106590,
+          "name": "Wellington Cabral Costa",
+          "firstname": "Wellington",
+          "lastname": "Cabral Costa",
+          "age": 30,
+          "birth": {
+            "date": "1996-02-01",
+            "place": "Itaboraí",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "168",
+          "weight": "68",
+          "number": 18,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/106590.png"
+        }
+      },
+      {
+        "player": {
+          "id": 107980,
+          "name": "P. Costi",
+          "firstname": "Pablo Sebastián",
+          "lastname": "Costi",
+          "age": 43,
+          "birth": {
+            "date": "1983-12-05",
+            "place": "Rafaela",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "190 cm",
+          "weight": "87 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/107980.png"
+        }
+      },
+      {
+        "player": {
+          "id": 109878,
+          "name": "Geancarlo  Costa Slaviero",
+          "firstname": "Geancarlo",
+          "lastname": "Costa Slaviero",
+          "age": 35,
+          "birth": {
+            "date": "1991-05-16",
+            "place": "São Paulo",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "174 cm",
+          "weight": "74 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/109878.png"
+        }
+      },
+      {
+        "player": {
+          "id": 111545,
+          "name": "Carlos Manuel Costa Fernandes Fonseca",
+          "firstname": "Carlos Manuel",
+          "lastname": "Costa Fernandes Fonseca",
+          "age": 39,
+          "birth": {
+            "date": "1987-08-23",
+            "place": "Barcelos",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "180 cm",
+          "weight": "72 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/111545.png"
+        }
+      },
+      {
+        "player": {
+          "id": 114408,
+          "name": "Marcelo Pereira da Costa",
+          "firstname": "Marcelo",
+          "lastname": "Pereira da Costa",
+          "age": 46,
+          "birth": {
+            "date": "1980-07-24",
+            "place": "Campinas do Sul",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "176 cm",
+          "weight": "70 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/114408.png"
+        }
+      },
+      {
+        "player": {
+          "id": 114434,
+          "name": "Diego Salgado Costa de Menezes",
+          "firstname": "Diego Salgado",
+          "lastname": "Costa de Menezes",
+          "age": 44,
+          "birth": {
+            "date": "1982-02-02",
+            "place": "São Gonçalo",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "185 cm",
+          "weight": "86 kg",
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/114434.png"
+        }
+      },
+      {
+        "player": {
+          "id": 114441,
+          "name": "Léo Costa",
+          "firstname": "Leonardo Fabrício",
+          "lastname": "Soares da Costa",
+          "age": 40,
+          "birth": {
+            "date": "1986-03-03",
+            "place": "São José dos Campos",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "181 cm",
+          "weight": "73 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/114441.png"
+        }
+      },
+      {
+        "player": {
+          "id": 114453,
+          "name": "Jonathan Fernando da Costa Ramos",
+          "firstname": "Jonathan Fernando",
+          "lastname": "da Costa Ramos",
+          "age": 31,
+          "birth": {
+            "date": "1995-06-02",
+            "place": "Cambé",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "177 cm",
+          "weight": "73 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/114453.png"
+        }
+      },
+      {
+        "player": {
+          "id": 114549,
+          "name": "Everton Santos da Costa",
+          "firstname": "Everton",
+          "lastname": "Santos da Costa",
+          "age": 40,
+          "birth": {
+            "date": "1986-01-06",
+            "place": "São Paulo",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "180 cm",
+          "weight": "77 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/114549.png"
+        }
+      },
+      {
+        "player": {
+          "id": 114629,
+          "name": "Eduardo Costa da Silva",
+          "firstname": "Eduardo",
+          "lastname": "Costa da Silva",
+          "age": 32,
+          "birth": {
+            "date": "1994-07-26",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/114629.png"
+        }
+      },
+      {
+        "player": {
+          "id": 115470,
+          "name": "M. Costantino",
+          "firstname": "Marco",
+          "lastname": "Costantino",
+          "age": 35,
+          "birth": {
+            "date": "1991-05-08",
+            "place": "Cento",
+            "country": "Italy"
+          },
+          "nationality": "Italy",
+          "height": "192 cm",
+          "weight": "78 kg",
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/115470.png"
+        }
+      },
+      {
+        "player": {
+          "id": 115499,
+          "name": "Natan Costa",
+          "firstname": "Natanael",
+          "lastname": "de Sá Costa",
+          "age": 31,
+          "birth": {
+            "date": "1995-05-06",
+            "place": "São João do Piauí",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "185",
+          "weight": "78",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/115499.png"
+        }
+      },
+      {
+        "player": {
+          "id": 115513,
+          "name": "Alan Marques da Costa",
+          "firstname": "Alan",
+          "lastname": "Marques da Costa",
+          "age": 32,
+          "birth": {
+            "date": "1994-03-08",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/115513.png"
+        }
+      },
+      {
+        "player": {
+          "id": 115613,
+          "name": "R. Da-Costa",
+          "firstname": "Kossi Romeo Stephane",
+          "lastname": "Da-Costa",
+          "age": 25,
+          "birth": {
+            "date": "2001-02-25",
+            "place": null,
+            "country": "Benin"
+          },
+          "nationality": "Benin",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/115613.png"
+        }
+      },
+      {
+        "player": {
+          "id": 115633,
+          "name": "Fabiano Pereira da Costa",
+          "firstname": "Fabiano",
+          "lastname": "Pereira da Costa",
+          "age": 48,
+          "birth": {
+            "date": "1978-04-06",
+            "place": "Marília",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "181 cm",
+          "weight": "78 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/115633.png"
+        }
+      },
+      {
+        "player": {
+          "id": 115638,
+          "name": "Alan Pereira Costa",
+          "firstname": "Alan",
+          "lastname": "Pereira Costa",
+          "age": 43,
+          "birth": {
+            "date": "1983-01-14",
+            "place": "Itabuna",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "170 cm",
+          "weight": "76 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/115638.png"
+        }
+      },
+      {
+        "player": {
+          "id": 115664,
+          "name": "Fernando Lucio da Costa",
+          "firstname": "Fernando Lucio",
+          "lastname": "da Costa",
+          "age": 48,
+          "birth": {
+            "date": "1978-3-18",
+            "place": "Goiânia",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "190 cm",
+          "weight": "85 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/115664.png"
+        }
+      },
+      {
+        "player": {
+          "id": 115763,
+          "name": "Carlos Vitor da Costa Ressurreição",
+          "firstname": "Carlos Vitor",
+          "lastname": "da Costa Ressurreição",
+          "age": 41,
+          "birth": {
+            "date": "1985-04-15",
+            "place": "Rio de Janeiro",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "190 cm",
+          "weight": "82 kg",
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/115763.png"
+        }
+      },
+      {
+        "player": {
+          "id": 115782,
+          "name": "Anderson Costa",
+          "firstname": "Anderson",
+          "lastname": "Costa",
+          "age": 42,
+          "birth": {
+            "date": "1984-03-13",
+            "place": "Rio de Janeiro",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "188 cm",
+          "weight": "83 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/115782.png"
+        }
+      },
+      {
+        "player": {
+          "id": 115807,
+          "name": "Jeferson da Costa Silva",
+          "firstname": "Jeferson",
+          "lastname": "da Costa Silva",
+          "age": 36,
+          "birth": {
+            "date": "1990-05-03",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/115807.png"
+        }
+      },
+      {
+        "player": {
+          "id": 115820,
+          "name": "Fábio Costa",
+          "firstname": "Fábio",
+          "lastname": "Costa",
+          "age": 49,
+          "birth": {
+            "date": "1977-11-27",
+            "place": "Camaçari",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "185 cm",
+          "weight": "89 kg",
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/115820.png"
+        }
+      },
+      {
+        "player": {
+          "id": 115918,
+          "name": "Marcos Antonio Da Costa",
+          "firstname": "Marcos Antonio",
+          "lastname": "Da Costa",
+          "age": 47,
+          "birth": {
+            "date": "1978-12-18",
+            "place": "Sao Luis",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/115918.png"
+        }
+      },
+      {
+        "player": {
+          "id": 116004,
+          "name": "Alex Costa",
+          "firstname": "Alex",
+          "lastname": "Costa dos Santos",
+          "age": 37,
+          "birth": {
+            "date": "1989-01-29",
+            "place": "Salvador",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "190 cm",
+          "weight": "85 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/116004.png"
+        }
+      },
+      {
+        "player": {
+          "id": 116513,
+          "name": "Mário José da Costa Palmeira",
+          "firstname": "Mário José da Costa",
+          "lastname": "Palmeira",
+          "age": 37,
+          "birth": {
+            "date": "1989-09-24",
+            "place": "Vila Real",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "187 cm",
+          "weight": "78 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/116513.png"
+        }
+      },
+      {
+        "player": {
+          "id": 116517,
+          "name": "Pedro Costa",
+          "firstname": "Pedro Miguel",
+          "lastname": "de Castro Brandão Costa",
+          "age": 45,
+          "birth": {
+            "date": "1981-11-21",
+            "place": "Arouca",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "168 cm",
+          "weight": "70 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/116517.png"
+        }
+      },
+      {
+        "player": {
+          "id": 116541,
+          "name": "Paulo Roberto Costa Regula",
+          "firstname": "Paulo Roberto",
+          "lastname": "Costa Regula",
+          "age": 37,
+          "birth": {
+            "date": "1989-03-12",
+            "place": "Sarilhos Pequenos",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "173 cm",
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/116541.png"
+        }
+      },
+      {
+        "player": {
+          "id": 116547,
+          "name": "Duarte Brás Carneiro da Costa Taveira Machado",
+          "firstname": "Duarte Brás Carneiro",
+          "lastname": "da Costa Taveira Machado",
+          "age": 43,
+          "birth": {
+            "date": "1983-02-12",
+            "place": "Lisboa",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/116547.png"
+        }
+      },
+      {
+        "player": {
+          "id": 116606,
+          "name": "André Costa",
+          "firstname": "André Filipe",
+          "lastname": "Lopes Costa",
+          "age": 34,
+          "birth": {
+            "date": "1992-11-27",
+            "place": "Barcelos",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "183 cm",
+          "weight": "73 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/116606.png"
+        }
+      },
+      {
+        "player": {
+          "id": 116691,
+          "name": "Diego Costa Silva",
+          "firstname": "Diego",
+          "lastname": "Costa Silva",
+          "age": 47,
+          "birth": {
+            "date": "1979-05-11",
+            "place": "Itaqui",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "188 cm",
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/116691.png"
+        }
+      },
+      {
+        "player": {
+          "id": 116692,
+          "name": "Vítor Manuel Andrade Gomes Costa",
+          "firstname": "Vítor Manuel",
+          "lastname": "Andrade Gomes Costa",
+          "age": 49,
+          "birth": {
+            "date": "1977-06-15",
+            "place": "Lisboa",
+            "country": "Portugal"
+          },
+          "nationality": "Cape Verde Islands",
+          "height": "176 cm",
+          "weight": "72 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/116692.png"
+        }
+      },
+      {
+        "player": {
+          "id": 116706,
+          "name": "Tiago José Ribeiro Costa",
+          "firstname": "Tiago José",
+          "lastname": "Ribeiro Costa",
+          "age": 41,
+          "birth": {
+            "date": "1985-04-22",
+            "place": "Lisbon",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "171 cm",
+          "weight": "68 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/116706.png"
+        }
+      },
+      {
+        "player": {
+          "id": 116786,
+          "name": "Jonathas Ricardo Souza da Costa",
+          "firstname": "Jonathas Ricardo",
+          "lastname": "Souza da Costa",
+          "age": 41,
+          "birth": {
+            "date": "1985-10-4",
+            "place": "Porto Alegre",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "187 cm",
+          "weight": "80 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/116786.png"
+        }
+      },
+      {
+        "player": {
+          "id": 116804,
+          "name": "Alex Bruno Costa Fernandes",
+          "firstname": "Alex Bruno",
+          "lastname": "Costa Fernandes",
+          "age": 44,
+          "birth": {
+            "date": "1982-05-09",
+            "place": "Sao Paulo",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "189 cm",
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/116804.png"
+        }
+      },
+      {
+        "player": {
+          "id": 116809,
+          "name": "Diego Martins da Costa Silva",
+          "firstname": "Diego",
+          "lastname": "Martins da Costa Silva",
+          "age": 37,
+          "birth": {
+            "date": "1989-03-10",
+            "place": "Braga",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "190 cm",
+          "weight": "84 kg",
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/116809.png"
+        }
+      },
+      {
+        "player": {
+          "id": 119285,
+          "name": "Tomás Alexandre Seca Duarte Costa",
+          "firstname": "Tomás Alexandre",
+          "lastname": "Seca Duarte Costa",
+          "age": 28,
+          "birth": {
+            "date": "1998-04-16",
+            "place": "Portimão",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "178 cm",
+          "weight": "65 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/119285.png"
+        }
+      },
+      {
+        "player": {
+          "id": 119399,
+          "name": "Diogo Augusto Tavares Fonseca da Costa",
+          "firstname": "Diogo Augusto",
+          "lastname": "Tavares Fonseca da Costa",
+          "age": 41,
+          "birth": {
+            "date": "1984-12-11",
+            "place": "Ponta Delgada",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "187 cm",
+          "weight": "82 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/119399.png"
+        }
+      },
+      {
+        "player": {
+          "id": 119429,
+          "name": "Miguel Ângelo da Costa Guimarães",
+          "firstname": "Miguel Ângelo",
+          "lastname": "da Costa Guimarães",
+          "age": 31,
+          "birth": {
+            "date": "1995-05-03",
+            "place": "Trofa",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "172 cm",
+          "weight": "64 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/119429.png"
+        }
+      },
+      {
+        "player": {
+          "id": 119507,
+          "name": "Jussane  da Costa Marques Ribeiro",
+          "firstname": "Jussane",
+          "lastname": "da Costa Marques Ribeiro",
+          "age": 36,
+          "birth": {
+            "date": "1990-10-28",
+            "place": "Luanda",
+            "country": "Angola"
+          },
+          "nationality": "Angola",
+          "height": "183 cm",
+          "weight": "81 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/119507.png"
+        }
+      },
+      {
+        "player": {
+          "id": 119571,
+          "name": "Bruno Costa",
+          "firstname": "Bruno Eduardo",
+          "lastname": "Noronha Costa",
+          "age": 35,
+          "birth": {
+            "date": "1990-12-13",
+            "place": "Porto",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "178 cm",
+          "weight": "73 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/119571.png"
+        }
+      },
+      {
+        "player": {
+          "id": 119572,
+          "name": "Hugo Miguel Gonçalves da Costa",
+          "firstname": "Hugo Miguel",
+          "lastname": "Gonçalves da Costa",
+          "age": 36,
+          "birth": {
+            "date": "1990-02-20",
+            "place": "Póvoa de Varzim",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "185 cm",
+          "weight": "80 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/119572.png"
+        }
+      },
+      {
+        "player": {
+          "id": 119636,
+          "name": "Marco Costa Amorim",
+          "firstname": "Marco",
+          "lastname": "Costa Amorim",
+          "age": 33,
+          "birth": {
+            "date": "1993-11-24",
+            "place": "Payerne",
+            "country": "Switzerland"
+          },
+          "nationality": "Portugal",
+          "height": "177 cm",
+          "weight": "66 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/119636.png"
+        }
+      },
+      {
+        "player": {
+          "id": 119637,
+          "name": "Fábio Miguel Marques da Costa",
+          "firstname": "Fábio Miguel",
+          "lastname": "Marques da Costa",
+          "age": 32,
+          "birth": {
+            "date": "1994-07-03",
+            "place": "Póvoa do Varzim",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/119637.png"
+        }
+      },
+      {
+        "player": {
+          "id": 119643,
+          "name": "João Nuno Ribeiro da Costa",
+          "firstname": "João Nuno",
+          "lastname": "Ribeiro da Costa",
+          "age": 30,
+          "birth": {
+            "date": "1996-07-17",
+            "place": "Vila Real",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "182 cm",
+          "weight": "77 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/119643.png"
+        }
+      },
+      {
+        "player": {
+          "id": 124928,
+          "name": "Vaz Costa Lineker",
+          "firstname": "Vaz Costa",
+          "lastname": "Lineker",
+          "age": 35,
+          "birth": {
+            "date": "1991-10-09",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "178 cm",
+          "weight": "68 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/124928.png"
+        }
+      },
+      {
+        "player": {
+          "id": 125296,
+          "name": "Khale Da Costa",
+          "firstname": "Khale",
+          "lastname": "Da Costa",
+          "age": 32,
+          "birth": {
+            "date": "1993-12-28",
+            "place": "London",
+            "country": "England"
+          },
+          "nationality": "England",
+          "height": "172 cm",
+          "weight": "70 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/125296.png"
+        }
+      },
+      {
+        "player": {
+          "id": 125552,
+          "name": "Wadir Joelson Silva Costa",
+          "firstname": "Wadir Joelson",
+          "lastname": "Silva Costa",
+          "age": 32,
+          "birth": {
+            "date": "1994-12-05",
+            "place": "Luanda",
+            "country": "Angola"
+          },
+          "nationality": "Angola",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/125552.png"
+        }
+      },
+      {
+        "player": {
+          "id": 126449,
+          "name": "Rafael Delgado Costa",
+          "firstname": "Rafael Delgado",
+          "lastname": "Costa",
+          "age": 27,
+          "birth": {
+            "date": "1999-05-11",
+            "place": null,
+            "country": "Iceland"
+          },
+          "nationality": "Iceland",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/126449.png"
+        }
+      },
+      {
+        "player": {
+          "id": 127347,
+          "name": "Robert Costa",
+          "firstname": "Robert",
+          "lastname": "Costa Ventura",
+          "age": 32,
+          "birth": {
+            "date": "1994-06-06",
+            "place": "Girona",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "184 cm",
+          "weight": "80 kg",
+          "number": 22,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/127347.png"
+        }
+      },
+      {
+        "player": {
+          "id": 127674,
+          "name": "Herlander Costa Santos",
+          "firstname": "Herlander",
+          "lastname": "Costa Santos",
+          "age": 35,
+          "birth": {
+            "date": "1991-09-04",
+            "place": null,
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/127674.png"
+        }
+      },
+      {
+        "player": {
+          "id": 129563,
+          "name": "Rosario Costantino",
+          "firstname": "Rosario",
+          "lastname": "Costantino",
+          "age": 29,
+          "birth": {
+            "date": "1997-03-04",
+            "place": "Palermo",
+            "country": "Italy"
+          },
+          "nationality": "Italy",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/129563.png"
+        }
+      },
+      {
+        "player": {
+          "id": 129624,
+          "name": "Lorenzo Costa",
+          "firstname": "Lorenzo",
+          "lastname": "Costa",
+          "age": 26,
+          "birth": {
+            "date": "2000-09-21",
+            "place": null,
+            "country": "Italy"
+          },
+          "nationality": "Italy",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/129624.png"
+        }
+      },
+      {
+        "player": {
+          "id": 129723,
+          "name": "J. Rankin-Costello",
+          "firstname": "Joseph Scott",
+          "lastname": "Rankin-Costello",
+          "age": 27,
+          "birth": {
+            "date": "1999-07-26",
+            "place": "Stockport",
+            "country": "England"
+          },
+          "nationality": "England",
+          "height": "183",
+          "weight": "64",
+          "number": 26,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/129723.png"
+        }
+      },
+      {
+        "player": {
+          "id": 130239,
+          "name": "Daniel Costa",
+          "firstname": "Daniel",
+          "lastname": "Costa",
+          "age": 26,
+          "birth": {
+            "date": "2000-09-01",
+            "place": null,
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "181 cm",
+          "weight": "71 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/130239.png"
+        }
+      },
+      {
+        "player": {
+          "id": 130968,
+          "name": "Élio Wilson Costa Martins",
+          "firstname": "Élio Wilson",
+          "lastname": "Costa Martins",
+          "age": 38,
+          "birth": {
+            "date": "1987-12-20",
+            "place": null,
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/130968.png"
+        }
+      },
+      {
+        "player": {
+          "id": 131480,
+          "name": "Petru Costin",
+          "firstname": "Petru",
+          "lastname": "Costin",
+          "age": 29,
+          "birth": {
+            "date": "1997-07-08",
+            "place": "Chișinău",
+            "country": "Moldova"
+          },
+          "nationality": "Moldova",
+          "height": "175 cm",
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/131480.png"
+        }
+      },
+      {
+        "player": {
+          "id": 133189,
+          "name": "Sebastião Sousa Costa",
+          "firstname": "Sebastião",
+          "lastname": "Sousa Costa",
+          "age": 26,
+          "birth": {
+            "date": "2000-09-25",
+            "place": "Campos Sales",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/133189.png"
+        }
+      },
+      {
+        "player": {
+          "id": 134227,
+          "name": "Eduard Costin Vraciu",
+          "firstname": "Eduard Costin",
+          "lastname": "Vraciu",
+          "age": 25,
+          "birth": {
+            "date": "2001-07-20",
+            "place": "București",
+            "country": "Romania"
+          },
+          "nationality": "Romania",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/134227.png"
+        }
+      },
+      {
+        "player": {
+          "id": 135266,
+          "name": "K. Costinha",
+          "firstname": "Kevin Zeferino",
+          "lastname": "Costinha",
+          "age": 25,
+          "birth": {
+            "date": "2001-01-05",
+            "place": "Zürich",
+            "country": "Switzerland"
+          },
+          "nationality": "Switzerland",
+          "height": "180 cm",
+          "weight": "67 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/135266.png"
+        }
+      },
+      {
+        "player": {
+          "id": 135282,
+          "name": "João Miguel Oliveira Costa",
+          "firstname": "João Miguel",
+          "lastname": "Oliveira Costa",
+          "age": 31,
+          "birth": {
+            "date": "1995-06-07",
+            "place": "Trofa",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "172 cm",
+          "weight": "67 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/135282.png"
+        }
+      },
+      {
+        "player": {
+          "id": 140083,
+          "name": "Andrei Arison Queiroz da Costa",
+          "firstname": "Andrei",
+          "lastname": "Arison Queiroz da Costa",
+          "age": 29,
+          "birth": {
+            "date": "1997-02-18",
+            "place": "Fortaleza",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "179 cm",
+          "weight": "73 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/140083.png"
+        }
+      },
+      {
+        "player": {
+          "id": 140100,
+          "name": "Pablo Filipe Vieira Costa",
+          "firstname": "Pablo Filipe",
+          "lastname": "Vieira Costa",
+          "age": 30,
+          "birth": {
+            "date": "1996-05-04",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/140100.png"
+        }
+      },
+      {
+        "player": {
+          "id": 140483,
+          "name": "Anderson Martins Costa Rios Junior",
+          "firstname": "Anderson",
+          "lastname": "Martins Costa Rios Junior",
+          "age": 27,
+          "birth": {
+            "date": "1999-03-07",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/140483.png"
+        }
+      },
+      {
+        "player": {
+          "id": 140519,
+          "name": "Anthony Costa da Silva",
+          "firstname": "Anthony",
+          "lastname": "Costa da Silva",
+          "age": 25,
+          "birth": {
+            "date": "2000-12-07",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/140519.png"
+        }
+      },
+      {
+        "player": {
+          "id": 140530,
+          "name": "Luan do Amaral Costa",
+          "firstname": "Luan",
+          "lastname": "do Amaral Costa",
+          "age": 37,
+          "birth": {
+            "date": "1989-05-02",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/140530.png"
+        }
+      },
+      {
+        "player": {
+          "id": 141297,
+          "name": "Rui Miguel Pinto da Costa",
+          "firstname": "Rui Miguel",
+          "lastname": "Pinto da Costa",
+          "age": 28,
+          "birth": {
+            "date": "1998-06-16",
+            "place": "Felgueiras",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "172 cm",
+          "weight": "60 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/141297.png"
+        }
+      },
+      {
+        "player": {
+          "id": 141312,
+          "name": "Leo Costa",
+          "firstname": "Marco Leonardo",
+          "lastname": "Marques Costa",
+          "age": 27,
+          "birth": {
+            "date": "1999-02-05",
+            "place": "Braga",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "178 cm",
+          "weight": "74 kg",
+          "number": 7,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/141312.png"
+        }
+      },
+      {
+        "player": {
+          "id": 141313,
+          "name": "Endric Araújo Menezes Costal",
+          "firstname": "Endric Araújo",
+          "lastname": "Menezes Costal",
+          "age": 32,
+          "birth": {
+            "date": "1994-02-01",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/141313.png"
+        }
+      },
+      {
+        "player": {
+          "id": 141327,
+          "name": "Cândido Costa",
+          "firstname": "Cândido Alves",
+          "lastname": "Moreira da Costa",
+          "age": 45,
+          "birth": {
+            "date": "1981-04-30",
+            "place": "São João da Madeira",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "178 cm",
+          "weight": "73 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/141327.png"
+        }
+      },
+      {
+        "player": {
+          "id": 141349,
+          "name": "Vasco Costa Rodrigues",
+          "firstname": "Vasco Costa",
+          "lastname": "Rodrigues",
+          "age": 31,
+          "birth": {
+            "date": "1995-01-31",
+            "place": "Santa Maria da Feira",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "173 cm",
+          "weight": "64 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/141349.png"
+        }
+      },
+      {
+        "player": {
+          "id": 141353,
+          "name": "Daniel Alexandre Costa Santos",
+          "firstname": "Daniel Alexandre",
+          "lastname": "Costa Santos",
+          "age": 26,
+          "birth": {
+            "date": "2000-03-23",
+            "place": null,
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/141353.png"
+        }
+      },
+      {
+        "player": {
+          "id": 141402,
+          "name": "Vasco Pereira da Costa Fonseca",
+          "firstname": "Vasco",
+          "lastname": "Pereira da Costa Fonseca",
+          "age": 32,
+          "birth": {
+            "date": "1993-12-12",
+            "place": "São João da Madeira",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "178 cm",
+          "weight": "69 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/141402.png"
+        }
+      },
+      {
+        "player": {
+          "id": 141408,
+          "name": "Bruno Filipe  Pereira Costa",
+          "firstname": "Bruno Filipe",
+          "lastname": "Pereira Costa",
+          "age": 42,
+          "birth": {
+            "date": "1984-08-23",
+            "place": "Ovar",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/141408.png"
+        }
+      },
+      {
+        "player": {
+          "id": 141416,
+          "name": "Luís Carlos Costa Ribeiro",
+          "firstname": "Luís Carlos",
+          "lastname": "Costa Ribeiro",
+          "age": 32,
+          "birth": {
+            "date": "1994-01-14",
+            "place": "Valongo",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "170 cm",
+          "weight": "60 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/141416.png"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1263 @@
+{
+  "fecha_utc": "2026-12-05T18:39:30.728025+00:00",
+  "recurso": "players/profiles",
+  "parametros": {
+    "search": "diom",
+    "page": 1
+  },
+  "datos": {
+    "get": "players/profiles",
+    "parameters": {
+      "search": "diom",
+      "page": 1
+    },
+    "errors": [],
+    "results": 62,
+    "paging": {
+      "current": 1,
+      "total": 1
+    },
+    "response": [
+      {
+        "player": {
+          "id": 3239,
+          "name": "I. Diomandé",
+          "firstname": "Ismaël Tiémoko",
+          "lastname": "Diomandé",
+          "age": 34,
+          "birth": {
+            "date": "1992-08-28",
+            "place": "Abidjan",
+            "country": "Côte d'Ivoire"
+          },
+          "nationality": "Côte d'Ivoire",
+          "height": "180 cm",
+          "weight": "82 kg",
+          "number": 82,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/3239.png"
+        }
+      },
+      {
+        "player": {
+          "id": 4626,
+          "name": "Isla Daoudi Diomande",
+          "firstname": "Isla Daoudi",
+          "lastname": "Diomande",
+          "age": 28,
+          "birth": {
+            "date": "1998-04-28",
+            "place": null,
+            "country": "Côte d'Ivoire"
+          },
+          "nationality": "Côte d'Ivoire",
+          "height": "179 cm",
+          "weight": "80 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/4626.png"
+        }
+      },
+      {
+        "player": {
+          "id": 22339,
+          "name": "B. Diomandé",
+          "firstname": "Badara",
+          "lastname": "Diomandé",
+          "age": 29,
+          "birth": {
+            "date": "1997-07-03",
+            "place": "Abidjan",
+            "country": "Côte d'Ivoire"
+          },
+          "nationality": "France",
+          "height": "185 cm",
+          "weight": "85 kg",
+          "number": 70,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/22339.png"
+        }
+      },
+      {
+        "player": {
+          "id": 39198,
+          "name": "V. Diomande",
+          "firstname": "Vamouti",
+          "lastname": "Diomande",
+          "age": 35,
+          "birth": {
+            "date": "1991-01-20",
+            "place": "Abidjan",
+            "country": "Côte d'Ivoire"
+          },
+          "nationality": "Côte d'Ivoire",
+          "height": "169 cm",
+          "weight": "66 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/39198.png"
+        }
+      },
+      {
+        "player": {
+          "id": 51041,
+          "name": "A. Diomande",
+          "firstname": "Valentin Adama",
+          "lastname": "Diomande",
+          "age": 36,
+          "birth": {
+            "date": "1990-02-14",
+            "place": "Oslo",
+            "country": "Norway"
+          },
+          "nationality": "Norway",
+          "height": "180 cm",
+          "weight": "82 kg",
+          "number": 99,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/51041.png"
+        }
+      },
+      {
+        "player": {
+          "id": 114065,
+          "name": "S. Diomandé",
+          "firstname": "Souleymane Baba",
+          "lastname": "Diomandé",
+          "age": 34,
+          "birth": {
+            "date": "1992-01-21",
+            "place": null,
+            "country": "Côte d'Ivoire"
+          },
+          "nationality": "Côte d'Ivoire",
+          "height": "168 cm",
+          "weight": "61 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/114065.png"
+        }
+      },
+      {
+        "player": {
+          "id": 135803,
+          "name": "Ahmed Hervé Diomande",
+          "firstname": "Ahmed Hervé",
+          "lastname": "Diomande",
+          "age": 38,
+          "birth": {
+            "date": "1988-06-17",
+            "place": null,
+            "country": "Côte d'Ivoire"
+          },
+          "nationality": "Côte d'Ivoire",
+          "height": "182 cm",
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/135803.png"
+        }
+      },
+      {
+        "player": {
+          "id": 140157,
+          "name": "Diomande Mory",
+          "firstname": "Diomande",
+          "lastname": "Mory",
+          "age": 29,
+          "birth": {
+            "date": "1997-08-10",
+            "place": null,
+            "country": "Côte d'Ivoire"
+          },
+          "nationality": "Côte d'Ivoire",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/140157.png"
+        }
+      },
+      {
+        "player": {
+          "id": 162466,
+          "name": "S. Diomandé",
+          "firstname": "Sinaly",
+          "lastname": "Diomandé",
+          "age": 25,
+          "birth": {
+            "date": "2001-04-09",
+            "place": "Yopougon",
+            "country": "Côte d'Ivoire"
+          },
+          "nationality": "Côte d'Ivoire",
+          "height": "184",
+          "weight": "74",
+          "number": 20,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/162466.png"
+        }
+      },
+      {
+        "player": {
+          "id": 174571,
+          "name": "Gbaouba Alassane Diomandé",
+          "firstname": "Gbaouba Alassane",
+          "lastname": "Diomandé",
+          "age": 38,
+          "birth": {
+            "date": "1988-11-28",
+            "place": "Man",
+            "country": "Côte d'Ivoire"
+          },
+          "nationality": "Côte d'Ivoire",
+          "height": "174 cm",
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/174571.png"
+        }
+      },
+      {
+        "player": {
+          "id": 175125,
+          "name": "L. Diompy",
+          "firstname": "Lamine",
+          "lastname": "Diompy",
+          "age": 41,
+          "birth": {
+            "date": "1985-08-27",
+            "place": "Lyon",
+            "country": "France"
+          },
+          "nationality": "Senegal",
+          "height": "190 cm",
+          "weight": "75 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/175125.png"
+        }
+      },
+      {
+        "player": {
+          "id": 180664,
+          "name": "T. Diomandé",
+          "firstname": "Tidiane Amédé",
+          "lastname": "Diomandé",
+          "age": 27,
+          "birth": {
+            "date": "1999-03-14",
+            "place": null,
+            "country": "Côte d'Ivoire"
+          },
+          "nationality": "Côte d'Ivoire",
+          "height": null,
+          "weight": null,
+          "number": 13,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/180664.png"
+        }
+      },
+      {
+        "player": {
+          "id": 191619,
+          "name": "S. Diomande",
+          "firstname": "Sindou",
+          "lastname": "Diomande",
+          "age": 25,
+          "birth": {
+            "date": "2001-03-20",
+            "place": null,
+            "country": "Côte d'Ivoire"
+          },
+          "nationality": "Côte d'Ivoire",
+          "height": null,
+          "weight": null,
+          "number": 35,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/191619.png"
+        }
+      },
+      {
+        "player": {
+          "id": 194258,
+          "name": "Tiémoko Diomandé",
+          "firstname": "Tiémoko",
+          "lastname": "Diomandé",
+          "age": 37,
+          "birth": {
+            "date": "1989-03-20",
+            "place": null,
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/194258.png"
+        }
+      },
+      {
+        "player": {
+          "id": 194994,
+          "name": "S. Diombana",
+          "firstname": "Souleymane",
+          "lastname": "Diombana",
+          "age": 24,
+          "birth": {
+            "date": "2002-07-18",
+            "place": null,
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/194994.png"
+        }
+      },
+      {
+        "player": {
+          "id": 195078,
+          "name": "A. Diom",
+          "firstname": "Adama",
+          "lastname": "Diom",
+          "age": 26,
+          "birth": {
+            "date": "2000-07-08",
+            "place": null,
+            "country": "Senegal"
+          },
+          "nationality": "Senegal",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/195078.png"
+        }
+      },
+      {
+        "player": {
+          "id": 199638,
+          "name": "M. Diomandé",
+          "firstname": "Mohammed Baba",
+          "lastname": "Diomandé",
+          "age": 25,
+          "birth": {
+            "date": "2001-10-30",
+            "place": "Yopougon",
+            "country": "Côte d'Ivoire"
+          },
+          "nationality": "Côte d'Ivoire",
+          "height": "175",
+          "weight": "75",
+          "number": 10,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/199638.png"
+        }
+      },
+      {
+        "player": {
+          "id": 209895,
+          "name": "Ismael Diomande",
+          "firstname": "Ismael",
+          "lastname": "Diomande",
+          "age": 56,
+          "birth": {
+            "date": "1970-01-01",
+            "place": null,
+            "country": "Ghana"
+          },
+          "nationality": "Ghana",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/209895.png"
+        }
+      },
+      {
+        "player": {
+          "id": 250741,
+          "name": "Olivier Diompy",
+          "firstname": "Olivier",
+          "lastname": "Diompy",
+          "age": 42,
+          "birth": {
+            "date": "1984-7-5",
+            "place": "Dakar",
+            "country": "Senegal"
+          },
+          "nationality": "Senegal",
+          "height": "178 cm",
+          "weight": "76 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/250741.png"
+        }
+      },
+      {
+        "player": {
+          "id": 262043,
+          "name": "M. Diomande",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/262043.png"
+        }
+      },
+      {
+        "player": {
+          "id": 275308,
+          "name": "Ardjouma Junior Diomandé",
+          "firstname": "Ardjouma Junior",
+          "lastname": "Diomandé",
+          "age": 24,
+          "birth": {
+            "date": "2002-09-14",
+            "place": "Ahouya",
+            "country": "Belgium"
+          },
+          "nationality": "Belgium",
+          "height": "170 cm",
+          "weight": null,
+          "number": 22,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/275308.png"
+        }
+      },
+      {
+        "player": {
+          "id": 292478,
+          "name": "Diomedes Lucero",
+          "firstname": "Diomedes",
+          "lastname": "Lucero",
+          "age": 21,
+          "birth": {
+            "date": "2004-12-26",
+            "place": null,
+            "country": "Panama"
+          },
+          "nationality": "Panama",
+          "height": "180 cm",
+          "weight": "54 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/292478.png"
+        }
+      },
+      {
+        "player": {
+          "id": 293261,
+          "name": "L. Diomande",
+          "firstname": "Lamine Mouhamed",
+          "lastname": "Diomande",
+          "age": 24,
+          "birth": {
+            "date": "2002-06-15",
+            "place": "Treviso",
+            "country": "Italy"
+          },
+          "nationality": "Italy",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/293261.png"
+        }
+      },
+      {
+        "player": {
+          "id": 317722,
+          "name": "Diomande Maxime Guey",
+          "firstname": "Diomande Maxime",
+          "lastname": "Guey",
+          "age": 28,
+          "birth": {
+            "date": "1998-10-29",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/317722.png"
+        }
+      },
+      {
+        "player": {
+          "id": 326163,
+          "name": "V. Diomandé",
+          "firstname": "Vassancy",
+          "lastname": "Diomandé",
+          "age": 23,
+          "birth": {
+            "date": "2003-02-11",
+            "place": null,
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/326163.png"
+        }
+      },
+      {
+        "player": {
+          "id": 327523,
+          "name": "G. Diomandé",
+          "firstname": "Gontie Junior",
+          "lastname": "Diomandé",
+          "age": 23,
+          "birth": {
+            "date": "2003-05-20",
+            "place": null,
+            "country": "Côte d'Ivoire"
+          },
+          "nationality": "Côte d'Ivoire",
+          "height": "169",
+          "weight": "70",
+          "number": 57,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/327523.png"
+        }
+      },
+      {
+        "player": {
+          "id": 334740,
+          "name": "M. Diomande",
+          "firstname": "Muhamed",
+          "lastname": "Nordy Diomande",
+          "age": 20,
+          "birth": {
+            "date": "2006-02-16",
+            "place": "Assisi",
+            "country": "Italy"
+          },
+          "nationality": "Italy",
+          "height": "180 cm",
+          "weight": "78 kg",
+          "number": 29,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/334740.png"
+        }
+      },
+      {
+        "player": {
+          "id": 334907,
+          "name": "K. Diomandé",
+          "firstname": "Kevin Youssouf",
+          "lastname": "Diomandé",
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": "Mauritania"
+          },
+          "nationality": "Mauritania",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/334907.png"
+        }
+      },
+      {
+        "player": {
+          "id": 340465,
+          "name": "K. Diomandé",
+          "firstname": "Kevin",
+          "lastname": "Diomandé",
+          "age": 25,
+          "birth": {
+            "date": "2001-09-27",
+            "place": null,
+            "country": "England"
+          },
+          "nationality": "England",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/340465.png"
+        }
+      },
+      {
+        "player": {
+          "id": 349243,
+          "name": "Ismael Diomande",
+          "firstname": "Ismael",
+          "lastname": "Diomande",
+          "age": 56,
+          "birth": {
+            "date": "1970-01-01",
+            "place": null,
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/349243.png"
+        }
+      },
+      {
+        "player": {
+          "id": 351012,
+          "name": "Amad Diomande",
+          "firstname": "Amad",
+          "lastname": "Diomande",
+          "age": 23,
+          "birth": {
+            "date": "2002-12-30",
+            "place": null,
+            "country": "Côte d'Ivoire"
+          },
+          "nationality": "Côte d'Ivoire",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/351012.png"
+        }
+      },
+      {
+        "player": {
+          "id": 354753,
+          "name": "O. Diomande",
+          "firstname": "Ousmane",
+          "lastname": "Diomande",
+          "age": 23,
+          "birth": {
+            "date": "2003-12-04",
+            "place": "Abidjan",
+            "country": "Côte d'Ivoire"
+          },
+          "nationality": "Côte d'Ivoire",
+          "height": "190",
+          "weight": "86",
+          "number": 2,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/354753.png"
+        }
+      },
+      {
+        "player": {
+          "id": 355089,
+          "name": "Hamed Herve Diomande",
+          "firstname": "Hamed Herve",
+          "lastname": "Diomande",
+          "age": 38,
+          "birth": {
+            "date": "1988-06-17",
+            "place": "Odienne",
+            "country": "CÃ´te d'Ivoire"
+          },
+          "nationality": "CÃ´te d'Ivoire",
+          "height": "182 cm",
+          "weight": "76 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/355089.png"
+        }
+      },
+      {
+        "player": {
+          "id": 357227,
+          "name": "I. Diomandé",
+          "firstname": "Ismaël",
+          "lastname": "Diomandé",
+          "age": 22,
+          "birth": {
+            "date": "2003-12-07",
+            "place": null,
+            "country": "Côte d'Ivoire"
+          },
+          "nationality": "Côte d'Ivoire",
+          "height": null,
+          "weight": null,
+          "number": 7,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/357227.png"
+        }
+      },
+      {
+        "player": {
+          "id": 373752,
+          "name": "Diomel Moncada",
+          "firstname": "Diomel",
+          "lastname": "Moncada",
+          "age": 23,
+          "birth": {
+            "date": "2003-10-27",
+            "place": "Ocotal",
+            "country": "Nicaragua"
+          },
+          "nationality": "Nicaragua",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/373752.png"
+        }
+      },
+      {
+        "player": {
+          "id": 379327,
+          "name": "K. Diomandé",
+          "firstname": "Kader",
+          "lastname": "Diomandé",
+          "age": 23,
+          "birth": {
+            "date": "2003-08-05",
+            "place": "Paris",
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": null,
+          "weight": null,
+          "number": 26,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/379327.png"
+        }
+      },
+      {
+        "player": {
+          "id": 389970,
+          "name": "H. Diomandé",
+          "firstname": "Hamed",
+          "lastname": "Diomandé",
+          "age": 28,
+          "birth": {
+            "date": "1998-05-08",
+            "place": null,
+            "country": "Côte d'Ivoire"
+          },
+          "nationality": "Côte d'Ivoire",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/389970.png"
+        }
+      },
+      {
+        "player": {
+          "id": 390689,
+          "name": "S. Diomande",
+          "firstname": "Soualio",
+          "lastname": "Diomande",
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/390689.png"
+        }
+      },
+      {
+        "player": {
+          "id": 396263,
+          "name": "O. Diomandé",
+          "firstname": "Ousmane",
+          "lastname": "Diomandé",
+          "age": 2025,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/396263.png"
+        }
+      },
+      {
+        "player": {
+          "id": 399901,
+          "name": "M. Diombossegue",
+          "firstname": "Mody",
+          "lastname": "Diombossegue",
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/399901.png"
+        }
+      },
+      {
+        "player": {
+          "id": 404389,
+          "name": "A. Diomandé",
+          "firstname": "Ahmed",
+          "lastname": "Diomandé",
+          "age": 23,
+          "birth": {
+            "date": "2002-12-15",
+            "place": null,
+            "country": "Mali"
+          },
+          "nationality": "Mali",
+          "height": "174",
+          "weight": null,
+          "number": 17,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/404389.png"
+        }
+      },
+      {
+        "player": {
+          "id": 405070,
+          "name": "B. Diomandé",
+          "firstname": "Blamassi",
+          "lastname": "Diomandé",
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": "Côte d'Ivoire"
+          },
+          "nationality": "France",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/405070.png"
+        }
+      },
+      {
+        "player": {
+          "id": 433793,
+          "name": "G. Diomande",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/433793.png"
+        }
+      },
+      {
+        "player": {
+          "id": 437486,
+          "name": "P. Diomande",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/437486.png"
+        }
+      },
+      {
+        "player": {
+          "id": 437750,
+          "name": "D. Diomande",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/437750.png"
+        }
+      },
+      {
+        "player": {
+          "id": 451639,
+          "name": "A. Diomande",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/451639.png"
+        }
+      },
+      {
+        "player": {
+          "id": 455361,
+          "name": "S. Diomandé",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/455361.png"
+        }
+      },
+      {
+        "player": {
+          "id": 471624,
+          "name": "M. Diominde",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/471624.png"
+        }
+      },
+      {
+        "player": {
+          "id": 497764,
+          "name": "A. Diomande",
+          "firstname": "Abdel Razak",
+          "lastname": "Diomande",
+          "age": 25,
+          "birth": {
+            "date": "2000-12-29",
+            "place": null,
+            "country": "Côte d'Ivoire"
+          },
+          "nationality": "Côte d'Ivoire",
+          "height": null,
+          "weight": null,
+          "number": 10,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/497764.png"
+        }
+      },
+      {
+        "player": {
+          "id": 510638,
+          "name": "S. Diomande",
+          "firstname": "Soulemane",
+          "lastname": "Diomande",
+          "age": 25,
+          "birth": {
+            "date": "2001-10-22",
+            "place": null,
+            "country": "Italy"
+          },
+          "nationality": "Italy",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/510638.png"
+        }
+      },
+      {
+        "player": {
+          "id": 513776,
+          "name": "Y. Diomande",
+          "firstname": "Yan",
+          "lastname": "Diomande",
+          "age": 20,
+          "birth": {
+            "date": "2006-11-14",
+            "place": "Abidjan",
+            "country": "Côte d'Ivoire"
+          },
+          "nationality": "Côte d'Ivoire",
+          "height": null,
+          "weight": null,
+          "number": 25,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/513776.png"
+        }
+      },
+      {
+        "player": {
+          "id": 525274,
+          "name": "A. Diomande",
+          "firstname": null,
+          "lastname": null,
+          "age": 21,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/525274.png"
+        }
+      },
+      {
+        "player": {
+          "id": 535336,
+          "name": "D. Diomande",
+          "firstname": null,
+          "lastname": null,
+          "age": 22,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 10,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/535336.png"
+        }
+      },
+      {
+        "player": {
+          "id": 541506,
+          "name": "I. Diomande",
+          "firstname": null,
+          "lastname": null,
+          "age": 27,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 42,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/541506.png"
+        }
+      },
+      {
+        "player": {
+          "id": 556053,
+          "name": "M. Diomande",
+          "firstname": null,
+          "lastname": null,
+          "age": 21,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 4,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/556053.png"
+        }
+      },
+      {
+        "player": {
+          "id": 598234,
+          "name": "N. Diomande",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/598234.png"
+        }
+      },
+      {
+        "player": {
+          "id": 617776,
+          "name": "N. Diomande",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/617776.png"
+        }
+      },
+      {
+        "player": {
+          "id": 643317,
+          "name": "V. Diomande",
+          "firstname": null,
+          "lastname": null,
+          "age": 18,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 25,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/643317.png"
+        }
+      },
+      {
+        "player": {
+          "id": 670192,
+          "name": "V. Diomedi",
+          "firstname": null,
+          "lastname": null,
+          "age": 21,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 16,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/670192.png"
+        }
+      },
+      {
+        "player": {
+          "id": 688080,
+          "name": "L. Diomande",
+          "firstname": null,
+          "lastname": null,
+          "age": 18,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 34,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/688080.png"
+        }
+      },
+      {
+        "player": {
+          "id": 690707,
+          "name": "S. Diomande",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/690707.png"
+        }
+      },
+      {
+        "player": {
+          "id": 696501,
+          "name": "S. Adama Diomande",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/696501.png"
+        }
+      }
+    ]
+  }
+}

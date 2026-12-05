@@ -1,0 +1,383 @@
+{
+  "fecha_utc": "2026-12-05T18:39:18.024612+00:00",
+  "recurso": "players/profiles",
+  "parametros": {
+    "search": "alra",
+    "page": 1
+  },
+  "datos": {
+    "get": "players/profiles",
+    "parameters": {
+      "search": "alra",
+      "page": 1
+    },
+    "errors": [],
+    "results": 18,
+    "paging": {
+      "current": 1,
+      "total": 1
+    },
+    "response": [
+      {
+        "player": {
+          "id": 43950,
+          "name": "Faisal Abdu Alrahman Al Yami",
+          "firstname": "Faisal Abdu",
+          "lastname": "Alrahman Al Yami",
+          "age": 36,
+          "birth": {
+            "date": "1990-11-05",
+            "place": null,
+            "country": "Saudi Arabia"
+          },
+          "nationality": "Saudi Arabia",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/43950.png"
+        }
+      },
+      {
+        "player": {
+          "id": 104727,
+          "name": "Lotfi Alrashdi",
+          "firstname": "Lotfi",
+          "lastname": "Alrashdi",
+          "age": 32,
+          "birth": {
+            "date": "1994-09-11",
+            "place": null,
+            "country": "Saudi Arabia"
+          },
+          "nationality": "Saudi Arabia",
+          "height": "170 cm",
+          "weight": "67 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/104727.png"
+        }
+      },
+      {
+        "player": {
+          "id": 126880,
+          "name": "B. Alram",
+          "firstname": "Benjamin",
+          "lastname": "Alram",
+          "age": 27,
+          "birth": {
+            "date": "1999-04-09",
+            "place": null,
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": "174 cm",
+          "weight": "69 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/126880.png"
+        }
+      },
+      {
+        "player": {
+          "id": 135742,
+          "name": "Omran Hassan Beero Mohammed Alraeesi",
+          "firstname": "Omran Hassan Beero",
+          "lastname": "Mohammed Alraeesi",
+          "age": 28,
+          "birth": {
+            "date": "1998-05-12",
+            "place": null,
+            "country": "United Arab Emirates"
+          },
+          "nationality": "United Arab Emirates",
+          "height": "171 cm",
+          "weight": "60 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/135742.png"
+        }
+      },
+      {
+        "player": {
+          "id": 225790,
+          "name": "Fahd Alrashedy",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/225790.png"
+        }
+      },
+      {
+        "player": {
+          "id": 242789,
+          "name": "Mohamad Abd Alrahman",
+          "firstname": "Mohamad",
+          "lastname": "Abd Alrahman",
+          "age": 33,
+          "birth": {
+            "date": "1993-10-20",
+            "place": null,
+            "country": "United Arab Emirates"
+          },
+          "nationality": "United Arab Emirates",
+          "height": "174 cm",
+          "weight": "74 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/242789.png"
+        }
+      },
+      {
+        "player": {
+          "id": 266406,
+          "name": "Masoud Mohmed Alrahby",
+          "firstname": "Masoud Mohmed",
+          "lastname": "Alrahby",
+          "age": 56,
+          "birth": {
+            "date": "1970-01-01",
+            "place": null,
+            "country": "Qatar"
+          },
+          "nationality": "Qatar",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/266406.png"
+        }
+      },
+      {
+        "player": {
+          "id": 315098,
+          "name": "Mohammad Alrazem",
+          "firstname": "Mohammad Mahmoud Hashem",
+          "lastname": "Alrazem",
+          "age": 31,
+          "birth": {
+            "date": "1995-06-12",
+            "place": null,
+            "country": "Jordan"
+          },
+          "nationality": "Jordan",
+          "height": null,
+          "weight": null,
+          "number": 5,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/315098.png"
+        }
+      },
+      {
+        "player": {
+          "id": 319907,
+          "name": "Patrick Alramseder",
+          "firstname": "Patrick",
+          "lastname": "Alramseder",
+          "age": 56,
+          "birth": {
+            "date": "1970-01-01",
+            "place": null,
+            "country": "Germany"
+          },
+          "nationality": "Germany",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/319907.png"
+        }
+      },
+      {
+        "player": {
+          "id": 320225,
+          "name": "Muhair Mohammed Hareb Alraei Alketbi",
+          "firstname": "Muhair Mohammed Hareb",
+          "lastname": "Alraei Alketbi",
+          "age": 25,
+          "birth": {
+            "date": "2001-06-06",
+            "place": null,
+            "country": "United Arab Emirates"
+          },
+          "nationality": "United Arab Emirates",
+          "height": "163 cm",
+          "weight": "62 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/320225.png"
+        }
+      },
+      {
+        "player": {
+          "id": 320287,
+          "name": "H. Alrawahy",
+          "firstname": "Hemeid",
+          "lastname": "Alrawahy",
+          "age": 26,
+          "birth": {
+            "date": "2000-03-17",
+            "place": null,
+            "country": "Tanzania"
+          },
+          "nationality": "Tanzania",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/320287.png"
+        }
+      },
+      {
+        "player": {
+          "id": 369849,
+          "name": "Omar Alrashidi",
+          "firstname": "Omar",
+          "lastname": "Alrashidi",
+          "age": 24,
+          "birth": {
+            "date": "2002-02-23",
+            "place": null,
+            "country": "Kuwait"
+          },
+          "nationality": "Kuwait",
+          "height": null,
+          "weight": null,
+          "number": 3,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/369849.png"
+        }
+      },
+      {
+        "player": {
+          "id": 387866,
+          "name": "Anas Alraheem",
+          "firstname": "Anas",
+          "lastname": "Abd Alraheem",
+          "age": 33,
+          "birth": {
+            "date": "1993-04-04",
+            "place": null,
+            "country": "Libya"
+          },
+          "nationality": "Libya",
+          "height": null,
+          "weight": null,
+          "number": 27,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/387866.png"
+        }
+      },
+      {
+        "player": {
+          "id": 443298,
+          "name": "S. Alrakaf",
+          "firstname": null,
+          "lastname": null,
+          "age": 23,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/443298.png"
+        }
+      },
+      {
+        "player": {
+          "id": 524252,
+          "name": "Abdulrahman Alrayashi",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/524252.png"
+        }
+      },
+      {
+        "player": {
+          "id": 575074,
+          "name": "M. Alrashed",
+          "firstname": null,
+          "lastname": null,
+          "age": 31,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 17,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/575074.png"
+        }
+      },
+      {
+        "player": {
+          "id": 624591,
+          "name": "Y. F. Alrahma",
+          "firstname": null,
+          "lastname": null,
+          "age": 22,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 50,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/624591.png"
+        }
+      },
+      {
+        "player": {
+          "id": 658422,
+          "name": "A. Alrayashi",
+          "firstname": null,
+          "lastname": null,
+          "age": 29,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 7,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/658422.png"
+        }
+      }
+    ]
+  }
+}

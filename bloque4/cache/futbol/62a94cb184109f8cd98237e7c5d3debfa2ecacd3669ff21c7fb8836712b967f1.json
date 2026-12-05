@@ -1,0 +1,5023 @@
+{
+  "fecha_utc": "2026-12-05T18:37:10.297598+00:00",
+  "recurso": "players/profiles",
+  "parametros": {
+    "search": "rodr",
+    "page": 1
+  },
+  "datos": {
+    "get": "players/profiles",
+    "parameters": {
+      "search": "rodr",
+      "page": 1
+    },
+    "errors": [],
+    "results": 250,
+    "paging": {
+      "current": 1,
+      "total": 2
+    },
+    "response": [
+      {
+        "player": {
+          "id": 44,
+          "name": "Rodri",
+          "firstname": "Rodrigo",
+          "lastname": "Hernández Cascante",
+          "age": 30,
+          "birth": {
+            "date": "1996-06-22",
+            "place": "Madrid",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "190",
+          "weight": "82",
+          "number": 16,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/44.png"
+        }
+      },
+      {
+        "player": {
+          "id": 51,
+          "name": "Cristian Rodríguez",
+          "firstname": "Cristian",
+          "lastname": "Rodríguez Pérez",
+          "age": 30,
+          "birth": {
+            "date": "1996-03-15",
+            "place": "Jerez de la Frontera",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "180 cm",
+          "weight": "70 kg",
+          "number": 10,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/51.png"
+        }
+      },
+      {
+        "player": {
+          "id": 517,
+          "name": "J. Rodríguez",
+          "firstname": "James David",
+          "lastname": "Rodríguez Rubio",
+          "age": 35,
+          "birth": {
+            "date": "1991-07-12",
+            "place": "Cúcuta",
+            "country": "Colombia"
+          },
+          "nationality": "Colombia",
+          "height": "180",
+          "weight": "75",
+          "number": 23,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/517.png"
+        }
+      },
+      {
+        "player": {
+          "id": 589,
+          "name": "Rodrigo Galo Brito",
+          "firstname": "Rodrigo Galo",
+          "lastname": "Brito",
+          "age": 40,
+          "birth": {
+            "date": "1986-09-19",
+            "place": "Rio Branco",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "174 cm",
+          "weight": "70 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/589.png"
+        }
+      },
+      {
+        "player": {
+          "id": 829,
+          "name": "Rodrigo Becão",
+          "firstname": "Rodrigo",
+          "lastname": "Nascimento França",
+          "age": 30,
+          "birth": {
+            "date": "1996-01-19",
+            "place": "Salvador",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "191",
+          "weight": "79",
+          "number": 50,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/829.png"
+        }
+      },
+      {
+        "player": {
+          "id": 935,
+          "name": "Rodrigo",
+          "firstname": "Rodrigo",
+          "lastname": "Moreno Machado",
+          "age": 35,
+          "birth": {
+            "date": "1991-03-06",
+            "place": "Rio de Janeiro",
+            "country": "Brazil"
+          },
+          "nationality": "Spain",
+          "height": "182 cm",
+          "weight": "77 kg",
+          "number": 19,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/935.png"
+        }
+      },
+      {
+        "player": {
+          "id": 1295,
+          "name": "Z. Rodrigues",
+          "firstname": "José Carlos",
+          "lastname": "Gonçalves Rodrigues",
+          "age": 38,
+          "birth": {
+            "date": "1988-08-31",
+            "place": "Lisboa",
+            "country": "Portugal"
+          },
+          "nationality": "Greece",
+          "height": "182",
+          "weight": "67",
+          "number": 6,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/1295.png"
+        }
+      },
+      {
+        "player": {
+          "id": 1631,
+          "name": "R. Rodríguez",
+          "firstname": "Ricardo Iván",
+          "lastname": "Rodríguez Araya",
+          "age": 34,
+          "birth": {
+            "date": "1992-08-25",
+            "place": "Zürich",
+            "country": "Switzerland"
+          },
+          "nationality": "Switzerland",
+          "height": "182",
+          "weight": "83",
+          "number": 13,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/1631.png"
+        }
+      },
+      {
+        "player": {
+          "id": 2476,
+          "name": "G. Rodríguez",
+          "firstname": "Guido",
+          "lastname": "Rodríguez",
+          "age": 32,
+          "birth": {
+            "date": "1994-04-12",
+            "place": "Caseros",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "185",
+          "weight": "80",
+          "number": 2,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/2476.png"
+        }
+      },
+      {
+        "player": {
+          "id": 2616,
+          "name": "J. Rodríguez",
+          "firstname": "Jonathan Javier",
+          "lastname": "Rodríguez Portillo",
+          "age": 33,
+          "birth": {
+            "date": "1993-07-06",
+            "place": "Florida",
+            "country": "Uruguay"
+          },
+          "nationality": "Uruguay",
+          "height": "181",
+          "weight": "83",
+          "number": 33,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/2616.png"
+        }
+      },
+      {
+        "player": {
+          "id": 2876,
+          "name": "L. Rodríguez",
+          "firstname": "Luis Alfonso",
+          "lastname": "Rodríguez Alanís",
+          "age": 35,
+          "birth": {
+            "date": "1991-01-21",
+            "place": "Monterrey",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "175",
+          "weight": "75",
+          "number": 24,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/2876.png"
+        }
+      },
+      {
+        "player": {
+          "id": 2888,
+          "name": "C. Rodríguez",
+          "firstname": "Carlos Alberto",
+          "lastname": "Rodríguez Gómez",
+          "age": 29,
+          "birth": {
+            "date": "1997-01-03",
+            "place": "Monterrey",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "171",
+          "weight": "58",
+          "number": 19,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/2888.png"
+        }
+      },
+      {
+        "player": {
+          "id": 2979,
+          "name": "J. Rodríguez",
+          "firstname": "José Luis",
+          "lastname": "Rodríguez Francis",
+          "age": 28,
+          "birth": {
+            "date": "1998-06-19",
+            "place": "Ciudad de Panamá",
+            "country": "Panama"
+          },
+          "nationality": "Panama",
+          "height": "180",
+          "weight": "77",
+          "number": 11,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/2979.png"
+        }
+      },
+      {
+        "player": {
+          "id": 3385,
+          "name": "Rodrigue Fassinou",
+          "firstname": "Rodrigue",
+          "lastname": "Fassinou",
+          "age": 30,
+          "birth": {
+            "date": "1995-12-16",
+            "place": null,
+            "country": "Benin"
+          },
+          "nationality": "Benin",
+          "height": null,
+          "weight": null,
+          "number": 2,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/3385.png"
+        }
+      },
+      {
+        "player": {
+          "id": 4339,
+          "name": "Jean Rodrigo Lacerda Ferreira",
+          "firstname": "Jean Rodrigo",
+          "lastname": "Lacerda Ferreira",
+          "age": 33,
+          "birth": {
+            "date": "1993-08-27",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/4339.png"
+        }
+      },
+      {
+        "player": {
+          "id": 5053,
+          "name": "Joel Garcia Rodríguez",
+          "firstname": "Joel",
+          "lastname": "Garcia Rodríguez",
+          "age": 31,
+          "birth": {
+            "date": "1995-03-01",
+            "place": null,
+            "country": "Andorra"
+          },
+          "nationality": "Andorra",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/5053.png"
+        }
+      },
+      {
+        "player": {
+          "id": 5064,
+          "name": "Víctor Rodríguez Soria",
+          "firstname": "Víctor",
+          "lastname": "Rodríguez Soria",
+          "age": 39,
+          "birth": {
+            "date": "1987-09-07",
+            "place": "Andorra la Vella",
+            "country": "Andorra"
+          },
+          "nationality": "Andorra",
+          "height": "180 cm",
+          "weight": "80 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/5064.png"
+        }
+      },
+      {
+        "player": {
+          "id": 5119,
+          "name": "Rodrigo Gabriel Guida Darsaut",
+          "firstname": "Rodrigo Gabriel",
+          "lastname": "Guida Darsaut",
+          "age": 44,
+          "birth": {
+            "date": "1982-08-24",
+            "place": null,
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "178 cm",
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/5119.png"
+        }
+      },
+      {
+        "player": {
+          "id": 5151,
+          "name": "Luis Miguel dos Reis Rodrigues",
+          "firstname": "Luis Miguel",
+          "lastname": "dos Reis Rodrigues",
+          "age": 45,
+          "birth": {
+            "date": "1981-03-22",
+            "place": null,
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/5151.png"
+        }
+      },
+      {
+        "player": {
+          "id": 5168,
+          "name": "B. Rodríguez",
+          "firstname": "Bruno Damián",
+          "lastname": "Rodríguez",
+          "age": 26,
+          "birth": {
+            "date": "2000-01-04",
+            "place": null,
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "191",
+          "weight": "81",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/5168.png"
+        }
+      },
+      {
+        "player": {
+          "id": 5265,
+          "name": "Rodrigo Ariel Izco",
+          "firstname": "Rodrigo Ariel",
+          "lastname": "Izco",
+          "age": 32,
+          "birth": {
+            "date": "1994-10-17",
+            "place": null,
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/5265.png"
+        }
+      },
+      {
+        "player": {
+          "id": 5354,
+          "name": "Leandro Rodrigo Becerra",
+          "firstname": "Leandro Rodrigo",
+          "lastname": "Becerra",
+          "age": 42,
+          "birth": {
+            "date": "1984-01-26",
+            "place": "Córdoba",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "175 cm",
+          "weight": "84 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/5354.png"
+        }
+      },
+      {
+        "player": {
+          "id": 5442,
+          "name": "Rodrigo Iñaki Melo",
+          "firstname": "Rodrigo Iñaki",
+          "lastname": "Melo",
+          "age": 31,
+          "birth": {
+            "date": "1995-09-24",
+            "place": "Buenos Aires",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "186",
+          "weight": "86",
+          "number": 5,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/5442.png"
+        }
+      },
+      {
+        "player": {
+          "id": 5630,
+          "name": "S. Rodríguez",
+          "firstname": "Sergio Gonzalo",
+          "lastname": "Rodríguez Budes",
+          "age": 41,
+          "birth": {
+            "date": "1985-01-05",
+            "place": "Montevideo",
+            "country": "Uruguay"
+          },
+          "nationality": "Uruguay",
+          "height": "187 cm",
+          "weight": "85 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/5630.png"
+        }
+      },
+      {
+        "player": {
+          "id": 5772,
+          "name": "A. Rodríguez",
+          "firstname": "Axel Alan",
+          "lastname": "Rodríguez",
+          "age": 29,
+          "birth": {
+            "date": "1997-03-25",
+            "place": "Bahía Blanca",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": null,
+          "weight": null,
+          "number": 7,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/5772.png"
+        }
+      },
+      {
+        "player": {
+          "id": 5786,
+          "name": "Alexis Rodríguez",
+          "firstname": "Alexis",
+          "lastname": "Rodríguez",
+          "age": 28,
+          "birth": {
+            "date": "1998-04-17",
+            "place": null,
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/5786.png"
+        }
+      },
+      {
+        "player": {
+          "id": 5807,
+          "name": "N. Rodríguez",
+          "firstname": "Nicolás Fabián",
+          "lastname": "Rodríguez",
+          "age": 33,
+          "birth": {
+            "date": "1993-05-12",
+            "place": "Quilmes",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "191 cm",
+          "weight": "83 kg",
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/5807.png"
+        }
+      },
+      {
+        "player": {
+          "id": 5931,
+          "name": "D. Rodríguez",
+          "firstname": "Diego Matías",
+          "lastname": "Rodríguez",
+          "age": 37,
+          "birth": {
+            "date": "1989-06-25",
+            "place": "Mar del Plata",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "183",
+          "weight": "78",
+          "number": 50,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/5931.png"
+        }
+      },
+      {
+        "player": {
+          "id": 6047,
+          "name": "Gonzalo Ezequiel Rodríguez",
+          "firstname": "Gonzalo Ezequiel",
+          "lastname": "Rodríguez",
+          "age": 29,
+          "birth": {
+            "date": "1997-10-04",
+            "place": "Buenos Aires",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "174 cm",
+          "weight": "67 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/6047.png"
+        }
+      },
+      {
+        "player": {
+          "id": 6143,
+          "name": "L. Rodríguez",
+          "firstname": "Lucas Nahuel",
+          "lastname": "Rodríguez",
+          "age": 33,
+          "birth": {
+            "date": "1993-09-27",
+            "place": "Buenos Aires",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "169",
+          "weight": "66",
+          "number": 18,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/6143.png"
+        }
+      },
+      {
+        "player": {
+          "id": 6157,
+          "name": "E. Rodríguez",
+          "firstname": "Ezequiel Alejandro",
+          "lastname": "Rodríguez",
+          "age": 36,
+          "birth": {
+            "date": "1990-10-26",
+            "place": "San Miguel de Tucumán",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "187 cm",
+          "weight": "83 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/6157.png"
+        }
+      },
+      {
+        "player": {
+          "id": 6302,
+          "name": "Facundo Santiago Rodríguez",
+          "firstname": "Facundo Santiago",
+          "lastname": "Rodríguez",
+          "age": 26,
+          "birth": {
+            "date": "2000-02-26",
+            "place": "San Martín",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "177",
+          "weight": "88",
+          "number": 32,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/6302.png"
+        }
+      },
+      {
+        "player": {
+          "id": 6351,
+          "name": "A. Rodríguez",
+          "firstname": "Alexis Agustín",
+          "lastname": "Rodríguez",
+          "age": 30,
+          "birth": {
+            "date": "1996-03-21",
+            "place": "Rosario",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "173",
+          "weight": "73",
+          "number": 20,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/6351.png"
+        }
+      },
+      {
+        "player": {
+          "id": 6352,
+          "name": "D. Rodríguez",
+          "firstname": "Denis Emanuel",
+          "lastname": "Rodríguez",
+          "age": 30,
+          "birth": {
+            "date": "1996-03-21",
+            "place": "Rosario",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "179 cm",
+          "weight": "70 kg",
+          "number": 5,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/6352.png"
+        }
+      },
+      {
+        "player": {
+          "id": 6353,
+          "name": "M. Rodríguez",
+          "firstname": "Maximiliano Rubén",
+          "lastname": "Rodríguez",
+          "age": 45,
+          "birth": {
+            "date": "1981-01-02",
+            "place": "Rosario",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "180 cm",
+          "weight": "74 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/6353.png"
+        }
+      },
+      {
+        "player": {
+          "id": 6354,
+          "name": "R. Rodríguez",
+          "firstname": "Ribair",
+          "lastname": "Rodríguez Pérez",
+          "age": 39,
+          "birth": {
+            "date": "1987-10-04",
+            "place": "Montevideo",
+            "country": "Uruguay"
+          },
+          "nationality": "Uruguay",
+          "height": "185 cm",
+          "weight": "91 kg",
+          "number": 8,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/6354.png"
+        }
+      },
+      {
+        "player": {
+          "id": 6369,
+          "name": "J. Rodríguez",
+          "firstname": "Jorge Agustín",
+          "lastname": "Rodríguez",
+          "age": 31,
+          "birth": {
+            "date": "1995-09-15",
+            "place": "Mendoza",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "178",
+          "weight": "83",
+          "number": 30,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/6369.png"
+        }
+      },
+      {
+        "player": {
+          "id": 6540,
+          "name": "J. Rodríguez",
+          "firstname": "Juan Gabriel",
+          "lastname": "Rodríguez",
+          "age": 32,
+          "birth": {
+            "date": "1994-02-28",
+            "place": "General Alvear",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "188",
+          "weight": "80",
+          "number": 17,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/6540.png"
+        }
+      },
+      {
+        "player": {
+          "id": 6541,
+          "name": "Gianni Rodríguez",
+          "firstname": "Gianni Danielle",
+          "lastname": "Rodríguez Fernández",
+          "age": 32,
+          "birth": {
+            "date": "1994-06-07",
+            "place": "Montevideo",
+            "country": "Uruguay"
+          },
+          "nationality": "Uruguay",
+          "height": "177",
+          "weight": "70",
+          "number": 17,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/6541.png"
+        }
+      },
+      {
+        "player": {
+          "id": 6607,
+          "name": "G. Rodríguez",
+          "firstname": "Gonzalo Javier",
+          "lastname": "Rodríguez",
+          "age": 42,
+          "birth": {
+            "date": "1984-04-10",
+            "place": "Buenos Aires",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "182 cm",
+          "weight": "79 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/6607.png"
+        }
+      },
+      {
+        "player": {
+          "id": 6642,
+          "name": "Clemente Juan Rodríguez",
+          "firstname": "Clemente Juan",
+          "lastname": "Rodríguez",
+          "age": 45,
+          "birth": {
+            "date": "1981-07-31",
+            "place": "Buenos Aires",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "166 cm",
+          "weight": "66 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/6642.png"
+        }
+      },
+      {
+        "player": {
+          "id": 6663,
+          "name": "L. Rodríguez",
+          "firstname": "Luis Miguel",
+          "lastname": "Rodríguez",
+          "age": 41,
+          "birth": {
+            "date": "1985-01-01",
+            "place": "San Miguel de Tucumán",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "167",
+          "weight": "67",
+          "number": 19,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/6663.png"
+        }
+      },
+      {
+        "player": {
+          "id": 6696,
+          "name": "G. Rodríguez",
+          "firstname": "Gonzalo Emanuel",
+          "lastname": "Rodríguez",
+          "age": 36,
+          "birth": {
+            "date": "1990-09-18",
+            "place": "Aguilares",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "178",
+          "weight": "77",
+          "number": 19,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/6696.png"
+        }
+      },
+      {
+        "player": {
+          "id": 6724,
+          "name": "N. Rodríguez",
+          "firstname": "Nahuel Jonathan",
+          "lastname": "Rodríguez González",
+          "age": 30,
+          "birth": {
+            "date": "1996-03-18",
+            "place": "Ciudadela",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "167 cm",
+          "weight": "63 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/6724.png"
+        }
+      },
+      {
+        "player": {
+          "id": 7114,
+          "name": "William Rodrigues",
+          "firstname": "William",
+          "lastname": "Rodrigues de Freitas",
+          "age": 33,
+          "birth": {
+            "date": "1993-09-09",
+            "place": "Curitiba",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "183",
+          "weight": "75",
+          "number": 3,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/7114.png"
+        }
+      },
+      {
+        "player": {
+          "id": 8000,
+          "name": "Nivaldo Rodrigues Ferreira",
+          "firstname": "Nivaldo",
+          "lastname": "Rodrigues Ferreira",
+          "age": 38,
+          "birth": {
+            "date": "1988-06-22",
+            "place": "Iati",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "185 cm",
+          "weight": "76 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/8000.png"
+        }
+      },
+      {
+        "player": {
+          "id": 8464,
+          "name": "Ivo Rodrigues",
+          "firstname": "Ivo Tiago",
+          "lastname": "dos Santos Rodrigues",
+          "age": 31,
+          "birth": {
+            "date": "1995-03-30",
+            "place": "Porto",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "180",
+          "weight": "75",
+          "number": 7,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/8464.png"
+        }
+      },
+      {
+        "player": {
+          "id": 9194,
+          "name": "Rodrigo Viana Conceição",
+          "firstname": "Rodrigo",
+          "lastname": "Viana Conceição",
+          "age": 37,
+          "birth": {
+            "date": "1989-11-14",
+            "place": "Rio de Janeiro",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "183 cm",
+          "weight": "79 kg",
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/9194.png"
+        }
+      },
+      {
+        "player": {
+          "id": 9261,
+          "name": "Rodrigo Fumaça",
+          "firstname": "Rodrigo",
+          "lastname": "Nascimento de Oliveira Luz",
+          "age": 31,
+          "birth": {
+            "date": "1995-03-06",
+            "place": "Rio de Janeiro",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "172",
+          "weight": "72",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/9261.png"
+        }
+      },
+      {
+        "player": {
+          "id": 9372,
+          "name": "Rodrigo Gomes dos Santos",
+          "firstname": "Rodrigo",
+          "lastname": "Gomes dos Santos",
+          "age": 33,
+          "birth": {
+            "date": "1993-10-13",
+            "place": "Belmonte",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "186",
+          "weight": "92",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/9372.png"
+        }
+      },
+      {
+        "player": {
+          "id": 9390,
+          "name": "Rodrigo Souza",
+          "firstname": "Rodrigo",
+          "lastname": "de Souza Fonseca",
+          "age": 39,
+          "birth": {
+            "date": "1987-10-27",
+            "place": "São Gonçalo",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "186",
+          "weight": "91",
+          "number": 5,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/9390.png"
+        }
+      },
+      {
+        "player": {
+          "id": 9407,
+          "name": "Roberto César Zardin Rodrigues",
+          "firstname": "Roberto César",
+          "lastname": "Zardin Rodrigues",
+          "age": 40,
+          "birth": {
+            "date": "1985-12-19",
+            "place": "Sapiranga",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "180 cm",
+          "weight": "75 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/9407.png"
+        }
+      },
+      {
+        "player": {
+          "id": 9411,
+          "name": "Thiago Rodrigues",
+          "firstname": "Thiago",
+          "lastname": "Rodrigues de Oliveira Nogueira",
+          "age": 38,
+          "birth": {
+            "date": "1988-10-20",
+            "place": "Curitiba",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "190",
+          "weight": "80",
+          "number": 1,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/9411.png"
+        }
+      },
+      {
+        "player": {
+          "id": 9443,
+          "name": "Rodrigo Carioca",
+          "firstname": "Rodrigo",
+          "lastname": "Porto Bezerra",
+          "age": 27,
+          "birth": {
+            "date": "1999-06-21",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "179",
+          "weight": "64",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/9443.png"
+        }
+      },
+      {
+        "player": {
+          "id": 9445,
+          "name": "Bruno Rodrigues",
+          "firstname": "Bruno Rafael",
+          "lastname": "Rodrigues do Nascimento",
+          "age": 29,
+          "birth": {
+            "date": "1997-03-07",
+            "place": "Ceará-Mirim",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "177",
+          "weight": "72",
+          "number": 9,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/9445.png"
+        }
+      },
+      {
+        "player": {
+          "id": 9459,
+          "name": "Rodrigo Angelotti",
+          "firstname": "Rodrigo Luiz",
+          "lastname": "Angelotti",
+          "age": 28,
+          "birth": {
+            "date": "1998-04-27",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "185 cm",
+          "weight": "79 kg",
+          "number": 9,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/9459.png"
+        }
+      },
+      {
+        "player": {
+          "id": 9484,
+          "name": "Rodrigo",
+          "firstname": "Rodrigo",
+          "lastname": "Fagundes de Freitas",
+          "age": 39,
+          "birth": {
+            "date": "1987-03-10",
+            "place": "Coxim",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "187",
+          "weight": "82",
+          "number": 3,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/9484.png"
+        }
+      },
+      {
+        "player": {
+          "id": 9527,
+          "name": "Mateus Rodrigues",
+          "firstname": "Mateus",
+          "lastname": "Rodrigues dos Santos",
+          "age": 27,
+          "birth": {
+            "date": "1999-04-03",
+            "place": "São Paulo",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "180",
+          "weight": null,
+          "number": 26,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/9527.png"
+        }
+      },
+      {
+        "player": {
+          "id": 9533,
+          "name": "Rodrigo Andrade",
+          "firstname": "Jose Rodrigo",
+          "lastname": "Andrade Ramos",
+          "age": 29,
+          "birth": {
+            "date": "1997-02-03",
+            "place": "Belém",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "174",
+          "weight": "75",
+          "number": 32,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/9533.png"
+        }
+      },
+      {
+        "player": {
+          "id": 9601,
+          "name": "Felipe Rodrigues",
+          "firstname": "Felipe",
+          "lastname": "Rodrigues dos Santos",
+          "age": 31,
+          "birth": {
+            "date": "1995-10-31",
+            "place": "Diadema",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "183",
+          "weight": "82",
+          "number": 22,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/9601.png"
+        }
+      },
+      {
+        "player": {
+          "id": 9635,
+          "name": "Rodrigo",
+          "firstname": "Rodrigo Augusto",
+          "lastname": "Ribeiro da Silva",
+          "age": 28,
+          "birth": {
+            "date": "1998-02-21",
+            "place": "Itu",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/9635.png"
+        }
+      },
+      {
+        "player": {
+          "id": 9799,
+          "name": "Cléber Rodrigo Alves",
+          "firstname": "Cléber Rodrigo",
+          "lastname": "Alves",
+          "age": 40,
+          "birth": {
+            "date": "1986-07-15",
+            "place": "Limeira",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "188 cm",
+          "weight": "92 kg",
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/9799.png"
+        }
+      },
+      {
+        "player": {
+          "id": 9861,
+          "name": "Fernando Rodrigues Caixeta Barbosa",
+          "firstname": "Fernando",
+          "lastname": "Rodrigues Caixeta Barbosa",
+          "age": 29,
+          "birth": {
+            "date": "1997-08-01",
+            "place": "Uberlândia",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/9861.png"
+        }
+      },
+      {
+        "player": {
+          "id": 9950,
+          "name": "Rodrigo Freitas",
+          "firstname": "Rodrigo",
+          "lastname": "dos Santos de Freitas",
+          "age": 28,
+          "birth": {
+            "date": "1998-06-17",
+            "place": "Salvador",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "188 cm",
+          "weight": "83 kg",
+          "number": 32,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/9950.png"
+        }
+      },
+      {
+        "player": {
+          "id": 9954,
+          "name": "Rodrigo Nestor",
+          "firstname": "Rodrigo Nestor",
+          "lastname": "Bertalia",
+          "age": 26,
+          "birth": {
+            "date": "2000-08-09",
+            "place": "São Paulo",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "175",
+          "weight": "67",
+          "number": 11,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/9954.png"
+        }
+      },
+      {
+        "player": {
+          "id": 9984,
+          "name": "Rodrigo da Conceição Santos",
+          "firstname": "Rodrigo",
+          "lastname": "da Conceição Santos",
+          "age": 33,
+          "birth": {
+            "date": "1993-07-17",
+            "place": "Salvador",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "193 cm",
+          "weight": "87 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/9984.png"
+        }
+      },
+      {
+        "player": {
+          "id": 10009,
+          "name": "Rodrygo",
+          "firstname": "Rodrygo",
+          "lastname": "Silva de Goes",
+          "age": 25,
+          "birth": {
+            "date": "2001-01-09",
+            "place": "Osasco",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "174",
+          "weight": "64",
+          "number": 11,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/10009.png"
+        }
+      },
+      {
+        "player": {
+          "id": 10022,
+          "name": "Ernando Rodrigues Lopes",
+          "firstname": "Ernando",
+          "lastname": "Rodrigues Lopes",
+          "age": 38,
+          "birth": {
+            "date": "1988-04-17",
+            "place": "Formosa",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "184 cm",
+          "weight": "75 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/10022.png"
+        }
+      },
+      {
+        "player": {
+          "id": 10076,
+          "name": "Rodrigo Pimpão",
+          "firstname": "Rodrigo",
+          "lastname": "Pimpão Vianna",
+          "age": 39,
+          "birth": {
+            "date": "1987-10-23",
+            "place": "Curitiba",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "176 cm",
+          "weight": "71 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/10076.png"
+        }
+      },
+      {
+        "player": {
+          "id": 10094,
+          "name": "Rodriguinho",
+          "firstname": "Rodrigo Eduardo",
+          "lastname": "Costa Marinho",
+          "age": 38,
+          "birth": {
+            "date": "1988-03-27",
+            "place": "Natal",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "177 cm",
+          "weight": "68 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/10094.png"
+        }
+      },
+      {
+        "player": {
+          "id": 10156,
+          "name": "Rodrigo Caio",
+          "firstname": "Rodrigo Caio",
+          "lastname": "Coquette Russo",
+          "age": 33,
+          "birth": {
+            "date": "1993-08-17",
+            "place": "Dracena",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "183 cm",
+          "weight": "74 kg",
+          "number": 3,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/10156.png"
+        }
+      },
+      {
+        "player": {
+          "id": 10211,
+          "name": "Márcio Rodrigues Araújo",
+          "firstname": "Márcio",
+          "lastname": "Rodrigues Araújo",
+          "age": 42,
+          "birth": {
+            "date": "1984-06-11",
+            "place": "São Luís",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "172 cm",
+          "weight": "70 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/10211.png"
+        }
+      },
+      {
+        "player": {
+          "id": 10246,
+          "name": "Rodrigo Figueiredo de Carvalho",
+          "firstname": "Rodrigo",
+          "lastname": "Figueiredo de Carvalho",
+          "age": 30,
+          "birth": {
+            "date": "1996-03-27",
+            "place": "São Paulo",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "179 cm",
+          "weight": "65 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/10246.png"
+        }
+      },
+      {
+        "player": {
+          "id": 10250,
+          "name": "Jádson Rodrigues da Silva",
+          "firstname": "Jádson",
+          "lastname": "Rodrigues da Silva",
+          "age": 43,
+          "birth": {
+            "date": "1983-10-05",
+            "place": "Londrina",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "169 cm",
+          "weight": "74 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/10250.png"
+        }
+      },
+      {
+        "player": {
+          "id": 10294,
+          "name": "Romario Marques Rodrigues",
+          "firstname": "Romario",
+          "lastname": "Marques Rodrigues",
+          "age": 34,
+          "birth": {
+            "date": "1992-10-27",
+            "place": "Fortaleza",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": null,
+          "weight": "85 kg",
+          "number": 9,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/10294.png"
+        }
+      },
+      {
+        "player": {
+          "id": 10307,
+          "name": "Rodrigo Júnior Paula Silva",
+          "firstname": "Rodrigo Júnior",
+          "lastname": "Paula Silva",
+          "age": 38,
+          "birth": {
+            "date": "1988-05-07",
+            "place": "Duque de Caxias",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "187 cm",
+          "weight": "85 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/10307.png"
+        }
+      },
+      {
+        "player": {
+          "id": 10378,
+          "name": "Rodrigo Moledo",
+          "firstname": "Rodrigo",
+          "lastname": "Modesto da Silva Moledo",
+          "age": 39,
+          "birth": {
+            "date": "1987-10-27",
+            "place": "Rio de Janeiro",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "188",
+          "weight": "96",
+          "number": 4,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/10378.png"
+        }
+      },
+      {
+        "player": {
+          "id": 10389,
+          "name": "Richard Rodrigues",
+          "firstname": "Richard Alexandre",
+          "lastname": "Birkheun Rodrigues",
+          "age": 27,
+          "birth": {
+            "date": "1999-10-11",
+            "place": "Barão",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "176",
+          "weight": "69",
+          "number": 30,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/10389.png"
+        }
+      },
+      {
+        "player": {
+          "id": 10393,
+          "name": "Rodrigo Dourado",
+          "firstname": "Rodrigo",
+          "lastname": "Dourado Cunha",
+          "age": 32,
+          "birth": {
+            "date": "1994-06-17",
+            "place": "Pelotas",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "187",
+          "weight": "81",
+          "number": 13,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/10393.png"
+        }
+      },
+      {
+        "player": {
+          "id": 10395,
+          "name": "Rodrigo Lindoso",
+          "firstname": "Rodrigo",
+          "lastname": "Oliveira Lindoso",
+          "age": 37,
+          "birth": {
+            "date": "1989-06-06",
+            "place": "São Luís",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "183",
+          "weight": "79",
+          "number": 19,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/10395.png"
+        }
+      },
+      {
+        "player": {
+          "id": 10488,
+          "name": "Rodrigues",
+          "firstname": "Antônio Josenildo",
+          "lastname": "Rodrigues de Oliveira",
+          "age": 29,
+          "birth": {
+            "date": "1997-10-10",
+            "place": "Carnaúba",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "188",
+          "weight": "76",
+          "number": 97,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/10488.png"
+        }
+      },
+      {
+        "player": {
+          "id": 11006,
+          "name": "Tiago Rodrigues",
+          "firstname": "Tiago Filipe",
+          "lastname": "Sousa da Nóbrega Rodrigues",
+          "age": 34,
+          "birth": {
+            "date": "1992-01-29",
+            "place": "Vila Real",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "177 cm",
+          "weight": "72 kg",
+          "number": 42,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/11006.png"
+        }
+      },
+      {
+        "player": {
+          "id": 11121,
+          "name": "Rodrigo Henrique",
+          "firstname": "Rodrigo",
+          "lastname": "Henrique Santana da Silva",
+          "age": 33,
+          "birth": {
+            "date": "1993-07-02",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "180",
+          "weight": "77",
+          "number": 25,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/11121.png"
+        }
+      },
+      {
+        "player": {
+          "id": 11375,
+          "name": "R. Rodríguez",
+          "firstname": "Ricardo",
+          "lastname": "Rodríguez Marengo",
+          "age": 28,
+          "birth": {
+            "date": "1998-05-10",
+            "place": null,
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/11375.png"
+        }
+      },
+      {
+        "player": {
+          "id": 11400,
+          "name": "T. Rodríguez",
+          "firstname": "Thomas",
+          "lastname": "Rodríguez Trogsar",
+          "age": 30,
+          "birth": {
+            "date": "1996-04-05",
+            "place": "Santiago de Chile",
+            "country": "Chile"
+          },
+          "nationality": "Chile",
+          "height": "184 cm",
+          "weight": "75 kg",
+          "number": 77,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/11400.png"
+        }
+      },
+      {
+        "player": {
+          "id": 11469,
+          "name": "Rodrigo Ignacio Yáñez Castillo",
+          "firstname": "Rodrigo Ignacio",
+          "lastname": "Yáñez Castillo",
+          "age": 31,
+          "birth": {
+            "date": "1995-06-06",
+            "place": "Longaví",
+            "country": "Chile"
+          },
+          "nationality": "Chile",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/11469.png"
+        }
+      },
+      {
+        "player": {
+          "id": 11632,
+          "name": "C. Rodríguez",
+          "firstname": "Camilo Bryan",
+          "lastname": "Rodríguez Pedraza",
+          "age": 31,
+          "birth": {
+            "date": "1995-03-04",
+            "place": null,
+            "country": "Chile"
+          },
+          "nationality": "Chile",
+          "height": "166",
+          "weight": "62",
+          "number": 28,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/11632.png"
+        }
+      },
+      {
+        "player": {
+          "id": 11672,
+          "name": "M. Rodríguez",
+          "firstname": "Maximiliano Alexander",
+          "lastname": "Rodríguez Vejar",
+          "age": 26,
+          "birth": {
+            "date": "2000-05-31",
+            "place": null,
+            "country": "Chile"
+          },
+          "nationality": "Chile",
+          "height": null,
+          "weight": null,
+          "number": 15,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/11672.png"
+        }
+      },
+      {
+        "player": {
+          "id": 11834,
+          "name": "M. Rodríguez",
+          "firstname": "Matías Nicolás",
+          "lastname": "Rodríguez",
+          "age": 40,
+          "birth": {
+            "date": "1986-04-14",
+            "place": "Buenos Aires",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "178 cm",
+          "weight": "71 kg",
+          "number": 6,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/11834.png"
+        }
+      },
+      {
+        "player": {
+          "id": 11951,
+          "name": "Rodrigo Canosa Martínez",
+          "firstname": "Rodrigo",
+          "lastname": "Canosa Martínez",
+          "age": 38,
+          "birth": {
+            "date": "1988-05-18",
+            "place": "San Jacinto",
+            "country": "Uruguay"
+          },
+          "nationality": "Uruguay",
+          "height": "188 cm",
+          "weight": "74 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/11951.png"
+        }
+      },
+      {
+        "player": {
+          "id": 11979,
+          "name": "Jonathan Joel Rodríguez",
+          "firstname": "Jonathan Joel",
+          "lastname": "Rodríguez",
+          "age": 32,
+          "birth": {
+            "date": "1994-03-30",
+            "place": "Marcos Juárez",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "186 cm",
+          "weight": "83 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/11979.png"
+        }
+      },
+      {
+        "player": {
+          "id": 12033,
+          "name": "Rodrigo Horacio Jara Santana",
+          "firstname": "Rodrigo Horacio",
+          "lastname": "Jara Santana",
+          "age": 41,
+          "birth": {
+            "date": "1985-04-09",
+            "place": "San Vicente de Tagua Tagua",
+            "country": "Chile"
+          },
+          "nationality": "Chile",
+          "height": "176 cm",
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/12033.png"
+        }
+      },
+      {
+        "player": {
+          "id": 12112,
+          "name": "A. Rodríguez",
+          "firstname": "Alonso Andrés",
+          "lastname": "Rodríguez Rojas",
+          "age": 28,
+          "birth": {
+            "date": "1998-06-08",
+            "place": null,
+            "country": "Chile"
+          },
+          "nationality": "Chile",
+          "height": "171",
+          "weight": "72",
+          "number": 16,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/12112.png"
+        }
+      },
+      {
+        "player": {
+          "id": 12393,
+          "name": "Joel Rodríguez",
+          "firstname": "Joel",
+          "lastname": "Rodríguez",
+          "age": 27,
+          "birth": {
+            "date": "1999-03-23",
+            "place": null,
+            "country": "Chile"
+          },
+          "nationality": "Chile",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/12393.png"
+        }
+      },
+      {
+        "player": {
+          "id": 12397,
+          "name": "Diego Jesús Alvarado Rodriguez",
+          "firstname": "Diego Jesús",
+          "lastname": "Alvarado Rodriguez",
+          "age": 35,
+          "birth": {
+            "date": "1991-11-20",
+            "place": null,
+            "country": "Chile"
+          },
+          "nationality": "Chile",
+          "height": "179 cm",
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/12397.png"
+        }
+      },
+      {
+        "player": {
+          "id": 13210,
+          "name": "F. Rodríguez",
+          "firstname": "Fábio Darío",
+          "lastname": "Rodríguez Mejía",
+          "age": 41,
+          "birth": {
+            "date": "1985-10-03",
+            "place": "Cartagena",
+            "country": "Colombia"
+          },
+          "nationality": "Colombia",
+          "height": "171 cm",
+          "weight": "69 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/13210.png"
+        }
+      },
+      {
+        "player": {
+          "id": 13257,
+          "name": "Michael Stiven López Rodríguez",
+          "firstname": "Michael Stiven",
+          "lastname": "López Rodríguez",
+          "age": 35,
+          "birth": {
+            "date": "1991-01-07",
+            "place": "Medellín",
+            "country": "Colombia"
+          },
+          "nationality": "Colombia",
+          "height": "183 cm",
+          "weight": "80 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/13257.png"
+        }
+      },
+      {
+        "player": {
+          "id": 13405,
+          "name": "C. Rodríguez",
+          "firstname": "Carlos Mario",
+          "lastname": "Rodríguez Torres",
+          "age": 31,
+          "birth": {
+            "date": "1995-01-30",
+            "place": "Fonseca",
+            "country": "Colombia"
+          },
+          "nationality": "Colombia",
+          "height": "180 cm",
+          "weight": "72 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/13405.png"
+        }
+      },
+      {
+        "player": {
+          "id": 13452,
+          "name": "Carlos Rodrigo Núñez Techera",
+          "firstname": "Carlos Rodrigo",
+          "lastname": "Núñez Techera",
+          "age": 34,
+          "birth": {
+            "date": "1992-06-22",
+            "place": "Canelones",
+            "country": "Uruguay"
+          },
+          "nationality": "Uruguay",
+          "height": "173 cm",
+          "weight": "83 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/13452.png"
+        }
+      },
+      {
+        "player": {
+          "id": 13530,
+          "name": "S. Rodríguez",
+          "firstname": "Andrés Steven",
+          "lastname": "Rodríguez Ossa",
+          "age": 28,
+          "birth": {
+            "date": "1998-10-13",
+            "place": "Itagüí",
+            "country": "Colombia"
+          },
+          "nationality": "Colombia",
+          "height": "177",
+          "weight": "66",
+          "number": 23,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/13530.png"
+        }
+      },
+      {
+        "player": {
+          "id": 13687,
+          "name": "J. Rodríguez",
+          "firstname": "Juan David",
+          "lastname": "Rodríguez Rico",
+          "age": 34,
+          "birth": {
+            "date": "1992-09-24",
+            "place": "Medellín",
+            "country": "Colombia"
+          },
+          "nationality": "Colombia",
+          "height": "180 cm",
+          "weight": "65 kg",
+          "number": 21,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/13687.png"
+        }
+      },
+      {
+        "player": {
+          "id": 13693,
+          "name": "D. Rodríguez",
+          "firstname": "Darío Andrés",
+          "lastname": "Rodríguez Parra",
+          "age": 31,
+          "birth": {
+            "date": "1995-05-15",
+            "place": "Bogotá",
+            "country": "Colombia"
+          },
+          "nationality": "Colombia",
+          "height": "172 cm",
+          "weight": "72 kg",
+          "number": 10,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/13693.png"
+        }
+      },
+      {
+        "player": {
+          "id": 13738,
+          "name": "S. Rodríguez",
+          "firstname": "Johan Sebastián",
+          "lastname": "Rodríguez Cordoba",
+          "age": 26,
+          "birth": {
+            "date": "2000-12-03",
+            "place": "Itagüí",
+            "country": "Colombia"
+          },
+          "nationality": "Colombia",
+          "height": "185",
+          "weight": "78",
+          "number": 28,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/13738.png"
+        }
+      },
+      {
+        "player": {
+          "id": 13745,
+          "name": "F. Rodríguez",
+          "firstname": "Francisco Javier",
+          "lastname": "Rodríguez Ibarra",
+          "age": 39,
+          "birth": {
+            "date": "1987-06-24",
+            "place": "Candelaria",
+            "country": "Colombia"
+          },
+          "nationality": "Colombia",
+          "height": "182 cm",
+          "weight": "76 kg",
+          "number": 28,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/13745.png"
+        }
+      },
+      {
+        "player": {
+          "id": 13791,
+          "name": "Arley Rodríguez",
+          "firstname": "Arley José",
+          "lastname": "Rodríguez Henry",
+          "age": 33,
+          "birth": {
+            "date": "1993-02-13",
+            "place": "San Andrés Isla",
+            "country": "Colombia"
+          },
+          "nationality": "Colombia",
+          "height": "178 cm",
+          "weight": "70 kg",
+          "number": 93,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/13791.png"
+        }
+      },
+      {
+        "player": {
+          "id": 13806,
+          "name": "Andrés Felipe Rodríguez Gordon",
+          "firstname": "Andrés Felipe",
+          "lastname": "Rodríguez Gordon",
+          "age": 31,
+          "birth": {
+            "date": "1995-06-11",
+            "place": "Santa Marta",
+            "country": "Colombia"
+          },
+          "nationality": "Colombia",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/13806.png"
+        }
+      },
+      {
+        "player": {
+          "id": 13833,
+          "name": "A.  Rodríguez",
+          "firstname": "Alex Raúl",
+          "lastname": "Rodríguez Ledezma",
+          "age": 36,
+          "birth": {
+            "date": "1990-08-05",
+            "place": "Ciudad de Panamá",
+            "country": "Panama"
+          },
+          "nationality": "Panama",
+          "height": "197 cm",
+          "weight": "70 kg",
+          "number": 1,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/13833.png"
+        }
+      },
+      {
+        "player": {
+          "id": 13857,
+          "name": "Jose Armando Rodríguez Elizondo",
+          "firstname": "Jose Armando",
+          "lastname": "Rodríguez Elizondo",
+          "age": 28,
+          "birth": {
+            "date": "1998-02-11",
+            "place": "Ciudad Quesada",
+            "country": "Costa Rica"
+          },
+          "nationality": "Costa Rica",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/13857.png"
+        }
+      },
+      {
+        "player": {
+          "id": 13858,
+          "name": "O. Rodríguez",
+          "firstname": "Osvaldo Roberto",
+          "lastname": "Rodríguez Flores",
+          "age": 35,
+          "birth": {
+            "date": "1990-12-17",
+            "place": "Guápiles",
+            "country": "Costa Rica"
+          },
+          "nationality": "Costa Rica",
+          "height": "181 cm",
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/13858.png"
+        }
+      },
+      {
+        "player": {
+          "id": 13917,
+          "name": "Rafael Ángel Rodríguez Aguilar",
+          "firstname": "Rafael Ángel",
+          "lastname": "Rodríguez Aguilar",
+          "age": 44,
+          "birth": {
+            "date": "1982-06-06",
+            "place": "San José",
+            "country": "Costa Rica"
+          },
+          "nationality": "Costa Rica",
+          "height": "179 cm",
+          "weight": "71 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/13917.png"
+        }
+      },
+      {
+        "player": {
+          "id": 13947,
+          "name": "José Martín Leitón Rodriguez",
+          "firstname": "José Martín",
+          "lastname": "Leitón Rodriguez",
+          "age": 33,
+          "birth": {
+            "date": "1993-08-06",
+            "place": null,
+            "country": "Costa Rica"
+          },
+          "nationality": "Costa Rica",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/13947.png"
+        }
+      },
+      {
+        "player": {
+          "id": 13959,
+          "name": "Víctor Núñez Rodríguez",
+          "firstname": "Víctor",
+          "lastname": "Núñez Rodríguez",
+          "age": 46,
+          "birth": {
+            "date": "1980-04-15",
+            "place": "Santo Domingo",
+            "country": "Dominican Republic"
+          },
+          "nationality": "Costa Rica",
+          "height": "178 cm",
+          "weight": "81 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/13959.png"
+        }
+      },
+      {
+        "player": {
+          "id": 13980,
+          "name": "Sebastían Rodríguez Vargas",
+          "firstname": "Sebastían",
+          "lastname": "Rodríguez Vargas",
+          "age": 28,
+          "birth": {
+            "date": "1998-10-19",
+            "place": "La Unión",
+            "country": "Costa Rica"
+          },
+          "nationality": "Costa Rica",
+          "height": "178 cm",
+          "weight": "72 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/13980.png"
+        }
+      },
+      {
+        "player": {
+          "id": 14014,
+          "name": "P. Rodríguez",
+          "firstname": "José Paulo",
+          "lastname": "Rodríguez Santamaría",
+          "age": 25,
+          "birth": {
+            "date": "2001-05-24",
+            "place": null,
+            "country": "Costa Rica"
+          },
+          "nationality": "Costa Rica",
+          "height": null,
+          "weight": null,
+          "number": 8,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/14014.png"
+        }
+      },
+      {
+        "player": {
+          "id": 14052,
+          "name": "Alejandro de Jesús Pacheco Rodríguez",
+          "firstname": "Alejandro de Jesús",
+          "lastname": "Pacheco Rodríguez",
+          "age": 30,
+          "birth": {
+            "date": "1996-08-07",
+            "place": "Ciudad Quesada",
+            "country": "Costa Rica"
+          },
+          "nationality": "Costa Rica",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/14052.png"
+        }
+      },
+      {
+        "player": {
+          "id": 14054,
+          "name": "Alexander Rodríguez Araya",
+          "firstname": "Alexander",
+          "lastname": "Rodríguez Araya",
+          "age": 35,
+          "birth": {
+            "date": "1991-01-25",
+            "place": "Grecia",
+            "country": "Costa Rica"
+          },
+          "nationality": "Costa Rica",
+          "height": "177 cm",
+          "weight": "78 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/14054.png"
+        }
+      },
+      {
+        "player": {
+          "id": 14055,
+          "name": "E. Rodríguez",
+          "firstname": "Esteban Eduardo",
+          "lastname": "Rodríguez Ballestero",
+          "age": 38,
+          "birth": {
+            "date": "1988-01-24",
+            "place": "Grecia",
+            "country": "Costa Rica"
+          },
+          "nationality": "Costa Rica",
+          "height": "166 cm",
+          "weight": "61 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/14055.png"
+        }
+      },
+      {
+        "player": {
+          "id": 14096,
+          "name": "F. Rodríguez",
+          "firstname": "Francisco Javier",
+          "lastname": "Rodríguez Hernández",
+          "age": 33,
+          "birth": {
+            "date": "1993-02-08",
+            "place": "Alajuela",
+            "country": "Costa Rica"
+          },
+          "nationality": "Costa Rica",
+          "height": "182",
+          "weight": "73",
+          "number": 14,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/14096.png"
+        }
+      },
+      {
+        "player": {
+          "id": 14103,
+          "name": "Juan Carlos Ávila Rodríguez",
+          "firstname": "Juan Carlos",
+          "lastname": "Ávila Rodríguez",
+          "age": 32,
+          "birth": {
+            "date": "1994-02-24",
+            "place": "Guácimo",
+            "country": "Costa Rica"
+          },
+          "nationality": "Costa Rica",
+          "height": "176 cm",
+          "weight": "76 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/14103.png"
+        }
+      },
+      {
+        "player": {
+          "id": 14162,
+          "name": "Carlos Alberto Palacios Rodríguez",
+          "firstname": "Carlos Alberto",
+          "lastname": "Palacios Rodríguez",
+          "age": 29,
+          "birth": {
+            "date": "1997-11-23",
+            "place": null,
+            "country": "Colombia"
+          },
+          "nationality": "Colombia",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/14162.png"
+        }
+      },
+      {
+        "player": {
+          "id": 14199,
+          "name": "Brayan Adiak Rodríguez Torres",
+          "firstname": "Brayan Adiak",
+          "lastname": "Rodríguez Torres",
+          "age": 30,
+          "birth": {
+            "date": "1996-09-23",
+            "place": "Alajuela",
+            "country": "Nicaragua"
+          },
+          "nationality": "Nicaragua",
+          "height": "174",
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/14199.png"
+        }
+      },
+      {
+        "player": {
+          "id": 14218,
+          "name": "Carlos Adriel Montenegro Rodríguez",
+          "firstname": "Carlos Adriel",
+          "lastname": "Montenegro Rodríguez",
+          "age": 35,
+          "birth": {
+            "date": "1991-01-07",
+            "place": "Heredia",
+            "country": "Costa Rica"
+          },
+          "nationality": "Nicaragua",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/14218.png"
+        }
+      },
+      {
+        "player": {
+          "id": 14227,
+          "name": "N. Rodríguez",
+          "firstname": "Nextaly",
+          "lastname": "Rodríguez Medina",
+          "age": 28,
+          "birth": {
+            "date": "1998-03-03",
+            "place": "Upala",
+            "country": "Costa Rica"
+          },
+          "nationality": "Nicaragua",
+          "height": "167",
+          "weight": "59",
+          "number": 29,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/14227.png"
+        }
+      },
+      {
+        "player": {
+          "id": 14252,
+          "name": "P. Rodríguez",
+          "firstname": "Paulo César",
+          "lastname": "Rodríguez Chávez",
+          "age": 43,
+          "birth": {
+            "date": "1983-02-17",
+            "place": "Turrialba",
+            "country": "Costa Rica"
+          },
+          "nationality": "Costa Rica",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/14252.png"
+        }
+      },
+      {
+        "player": {
+          "id": 14475,
+          "name": "Julio Rodríguez",
+          "firstname": "Julio César",
+          "lastname": "Rodríguez López",
+          "age": 30,
+          "birth": {
+            "date": "1995-12-07",
+            "place": "Mieres",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "194 cm",
+          "weight": "86 kg",
+          "number": 4,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/14475.png"
+        }
+      },
+      {
+        "player": {
+          "id": 15610,
+          "name": "Ramón Rodrígues Da Silva",
+          "firstname": "Ramón",
+          "lastname": "Rodrígues Da Silva",
+          "age": 36,
+          "birth": {
+            "date": "1990-08-22",
+            "place": "Ipiaú",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "182 cm",
+          "weight": "83 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/15610.png"
+        }
+      },
+      {
+        "player": {
+          "id": 16236,
+          "name": "Walter Javier Rodríguez Orellana",
+          "firstname": "Walter Javier",
+          "lastname": "Rodríguez Orellana",
+          "age": 28,
+          "birth": {
+            "date": "1998-01-28",
+            "place": "Machala",
+            "country": "Ecuador"
+          },
+          "nationality": "Ecuador",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/16236.png"
+        }
+      },
+      {
+        "player": {
+          "id": 16399,
+          "name": "M. Rodríguez",
+          "firstname": "Matías Ezequiel",
+          "lastname": "Rodríguez",
+          "age": 33,
+          "birth": {
+            "date": "1993-03-29",
+            "place": "Pablo Podestá",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "175",
+          "weight": "71",
+          "number": 16,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/16399.png"
+        }
+      },
+      {
+        "player": {
+          "id": 16469,
+          "name": "C. Rodríguez",
+          "firstname": "Carlos Emiliano",
+          "lastname": "Rodríguez Rodríguez",
+          "age": 36,
+          "birth": {
+            "date": "1990-04-07",
+            "place": "Salto",
+            "country": "Uruguay"
+          },
+          "nationality": "Uruguay",
+          "height": "183",
+          "weight": "88",
+          "number": 4,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/16469.png"
+        }
+      },
+      {
+        "player": {
+          "id": 16535,
+          "name": "E. Rodríguez",
+          "firstname": "Enson Jesús",
+          "lastname": "Rodríguez Mesa",
+          "age": 37,
+          "birth": {
+            "date": "1989-09-05",
+            "place": "Ureña",
+            "country": "Venezuela"
+          },
+          "nationality": "Venezuela",
+          "height": "161 cm",
+          "weight": "60 kg",
+          "number": 10,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/16535.png"
+        }
+      },
+      {
+        "player": {
+          "id": 16568,
+          "name": "Pedro Ángel Quiñónez Rodríguez",
+          "firstname": "Pedro Ángel",
+          "lastname": "Quiñónez Rodríguez",
+          "age": 40,
+          "birth": {
+            "date": "1986-03-04",
+            "place": "Esmeraldas",
+            "country": "Ecuador"
+          },
+          "nationality": "Ecuador",
+          "height": "171 cm",
+          "weight": "69 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/16568.png"
+        }
+      },
+      {
+        "player": {
+          "id": 16600,
+          "name": "Darwin Temistocles Rodríguez Zambrano",
+          "firstname": "Darwin Temistocles",
+          "lastname": "Rodríguez Zambrano",
+          "age": 33,
+          "birth": {
+            "date": "1993-10-10",
+            "place": "El Carmen",
+            "country": "Colombia"
+          },
+          "nationality": "Colombia",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/16600.png"
+        }
+      },
+      {
+        "player": {
+          "id": 16632,
+          "name": "J. Rodríguez",
+          "firstname": "Jhon Jairo",
+          "lastname": "Rodríguez Monserrate",
+          "age": 30,
+          "birth": {
+            "date": "1996-09-26",
+            "place": "Guayaquil",
+            "country": "Ecuador"
+          },
+          "nationality": "Ecuador",
+          "height": "163 cm",
+          "weight": "63 kg",
+          "number": 8,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/16632.png"
+        }
+      },
+      {
+        "player": {
+          "id": 16677,
+          "name": "Ronny Ronaldo Rueda Rodríguez",
+          "firstname": "Ronny Ronaldo",
+          "lastname": "Rueda Rodríguez",
+          "age": 29,
+          "birth": {
+            "date": "1997-03-06",
+            "place": "Santa Rosa",
+            "country": "Ecuador"
+          },
+          "nationality": "Ecuador",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/16677.png"
+        }
+      },
+      {
+        "player": {
+          "id": 18573,
+          "name": "Herson Rodrigues Alves",
+          "firstname": "Herson",
+          "lastname": "Rodrigues Alves",
+          "age": 29,
+          "birth": {
+            "date": "1997-01-05",
+            "place": null,
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/18573.png"
+        }
+      },
+      {
+        "player": {
+          "id": 19169,
+          "name": "J. Rodríguez",
+          "firstname": "Jay Enrique",
+          "lastname": "Rodríguez",
+          "age": 37,
+          "birth": {
+            "date": "1989-07-29",
+            "place": "Burnley",
+            "country": "England"
+          },
+          "nationality": "England",
+          "height": "185",
+          "weight": "84",
+          "number": 16,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/19169.png"
+        }
+      },
+      {
+        "player": {
+          "id": 21554,
+          "name": "C. Rodrigues Silva",
+          "firstname": "Christophe",
+          "lastname": "Rodrigues Silva",
+          "age": 30,
+          "birth": {
+            "date": "1996-02-06",
+            "place": null,
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/21554.png"
+        }
+      },
+      {
+        "player": {
+          "id": 22772,
+          "name": "R. Rodriguez",
+          "firstname": "Raphaël",
+          "lastname": "Rodriguez",
+          "age": 36,
+          "birth": {
+            "date": "1990-02-08",
+            "place": null,
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": null,
+          "weight": null,
+          "number": 1,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/22772.png"
+        }
+      },
+      {
+        "player": {
+          "id": 23387,
+          "name": "M. Rodrigues",
+          "firstname": "Matteo",
+          "lastname": "Rodrigues",
+          "age": 25,
+          "birth": {
+            "date": "2001-11-09",
+            "place": null,
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/23387.png"
+        }
+      },
+      {
+        "player": {
+          "id": 24182,
+          "name": "Eduardo Rodrigo",
+          "firstname": "Eduardo",
+          "lastname": "Rodrigo",
+          "age": 40,
+          "birth": {
+            "date": "1986-03-29",
+            "place": "Sarcelles",
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": "186 cm",
+          "weight": "83 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/24182.png"
+        }
+      },
+      {
+        "player": {
+          "id": 26384,
+          "name": "Kevin Rodrigues-Pires",
+          "firstname": "Kevin",
+          "lastname": "Rodrigues-Pires",
+          "age": 35,
+          "birth": {
+            "date": "1991-09-12",
+            "place": "Köln",
+            "country": "Germany"
+          },
+          "nationality": "Portugal",
+          "height": "170",
+          "weight": "60",
+          "number": 10,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/26384.png"
+        }
+      },
+      {
+        "player": {
+          "id": 26498,
+          "name": "Roberto Iván Rodriguez Araya",
+          "firstname": "Roberto Iván",
+          "lastname": "Rodriguez Araya",
+          "age": 36,
+          "birth": {
+            "date": "1990-07-28",
+            "place": "Zürich",
+            "country": "Switzerland"
+          },
+          "nationality": "Switzerland",
+          "height": "180 cm",
+          "weight": "75 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/26498.png"
+        }
+      },
+      {
+        "player": {
+          "id": 27264,
+          "name": "José Rodríguez",
+          "firstname": "José Antonio",
+          "lastname": "Rodríguez Múnera",
+          "age": 41,
+          "birth": {
+            "date": "1985-07-01",
+            "place": "Palma de Mallorca",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "180 cm",
+          "weight": "78 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/27264.png"
+        }
+      },
+      {
+        "player": {
+          "id": 27477,
+          "name": "Kevin Antonio Caminos Rodríguez",
+          "firstname": "Kevin Antonio",
+          "lastname": "Caminos Rodríguez",
+          "age": 29,
+          "birth": {
+            "date": "1997-08-30",
+            "place": "Yoro",
+            "country": "Honduras"
+          },
+          "nationality": "Honduras",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/27477.png"
+        }
+      },
+      {
+        "player": {
+          "id": 27516,
+          "name": "Oscar Rodrigo Padilla Discua",
+          "firstname": "Oscar Rodrigo",
+          "lastname": "Padilla Discua",
+          "age": 34,
+          "birth": {
+            "date": "1992-11-17",
+            "place": "Tegucigalpa",
+            "country": "Honduras"
+          },
+          "nationality": "Honduras",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/27516.png"
+        }
+      },
+      {
+        "player": {
+          "id": 27545,
+          "name": "E. Rodríguez",
+          "firstname": "Edwin Alexander",
+          "lastname": "Rodríguez Castillo",
+          "age": 27,
+          "birth": {
+            "date": "1999-09-25",
+            "place": "Quimistán",
+            "country": "Honduras"
+          },
+          "nationality": "Honduras",
+          "height": "164",
+          "weight": "75",
+          "number": 8,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/27545.png"
+        }
+      },
+      {
+        "player": {
+          "id": 27681,
+          "name": "César Rodríguez",
+          "firstname": "César",
+          "lastname": "Rodríguez",
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": "Honduras"
+          },
+          "nationality": "Honduras",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/27681.png"
+        }
+      },
+      {
+        "player": {
+          "id": 27682,
+          "name": "M. Rodríguez",
+          "firstname": "Mario César",
+          "lastname": "Rodríguez Madrid",
+          "age": 51,
+          "birth": {
+            "date": "1975-07-31",
+            "place": "Potrerillos",
+            "country": "Honduras"
+          },
+          "nationality": "Honduras",
+          "height": "175 cm",
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/27682.png"
+        }
+      },
+      {
+        "player": {
+          "id": 28902,
+          "name": "Rodri",
+          "firstname": "Rodrigo",
+          "lastname": "Gómez Mateo",
+          "age": 37,
+          "birth": {
+            "date": "1989-02-09",
+            "place": "Orihuela",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": null,
+          "weight": null,
+          "number": 4,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/28902.png"
+        }
+      },
+      {
+        "player": {
+          "id": 28965,
+          "name": "Sandro Rodríguez",
+          "firstname": "Sandro",
+          "lastname": "Rodríguez Felipe",
+          "age": 36,
+          "birth": {
+            "date": "1990-05-26",
+            "place": "Santa Cruz de Tenerife",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/28965.png"
+        }
+      },
+      {
+        "player": {
+          "id": 29035,
+          "name": "Rowilson Rodrigues",
+          "firstname": "Rowilson",
+          "lastname": "Rodrigues",
+          "age": 39,
+          "birth": {
+            "date": "1987-03-26",
+            "place": "Majorda",
+            "country": "India"
+          },
+          "nationality": "India",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/29035.png"
+        }
+      },
+      {
+        "player": {
+          "id": 29208,
+          "name": "Jorge Ivan Caceido Rodriguez",
+          "firstname": "Jorge Ivan",
+          "lastname": "Caceido Rodriguez",
+          "age": 31,
+          "birth": {
+            "date": "1995-08-12",
+            "place": null,
+            "country": "Colombia"
+          },
+          "nationality": "Colombia",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/29208.png"
+        }
+      },
+      {
+        "player": {
+          "id": 29817,
+          "name": "Carlos Alberto Chavarría Rodríguez",
+          "firstname": "Carlos Alberto",
+          "lastname": "Chavarría Rodríguez",
+          "age": 32,
+          "birth": {
+            "date": "1994-05-02",
+            "place": "Estelí",
+            "country": "Nicaragua"
+          },
+          "nationality": "Nicaragua",
+          "height": "176 cm",
+          "weight": "72 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/29817.png"
+        }
+      },
+      {
+        "player": {
+          "id": 31152,
+          "name": "Alejandro Rodríguez",
+          "firstname": "Alejandro",
+          "lastname": "Rodríguez de Miguel",
+          "age": 35,
+          "birth": {
+            "date": "1991-07-30",
+            "place": "Terrassa",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "180 cm",
+          "weight": "79 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/31152.png"
+        }
+      },
+      {
+        "player": {
+          "id": 33291,
+          "name": "G. Rodrigues",
+          "firstname": "Gerson Leal",
+          "lastname": "Rodrigues Gouveia",
+          "age": 31,
+          "birth": {
+            "date": "1995-06-20",
+            "place": "Pragal",
+            "country": "Portugal"
+          },
+          "nationality": "Luxembourg",
+          "height": "188",
+          "weight": "82",
+          "number": 7,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/33291.png"
+        }
+      },
+      {
+        "player": {
+          "id": 34292,
+          "name": "Rodrigo Maranhão",
+          "firstname": "Rodrigo",
+          "lastname": "Meneses Quintanilha",
+          "age": 33,
+          "birth": {
+            "date": "1992-12-11",
+            "place": null,
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "179 cm",
+          "weight": "78 kg",
+          "number": 29,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/34292.png"
+        }
+      },
+      {
+        "player": {
+          "id": 35219,
+          "name": "Fernando Rodríguez",
+          "firstname": "Fernando",
+          "lastname": "Rodríguez Ortega",
+          "age": 39,
+          "birth": {
+            "date": "1987-05-11",
+            "place": "Pilas",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "183 cm",
+          "weight": "78 kg",
+          "number": 9,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/35219.png"
+        }
+      },
+      {
+        "player": {
+          "id": 35485,
+          "name": "O. Rodríguez",
+          "firstname": "Osvaldo",
+          "lastname": "Rodríguez del Portal",
+          "age": 30,
+          "birth": {
+            "date": "1996-09-10",
+            "place": "San Luis Potosí",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "174",
+          "weight": "73",
+          "number": 35,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/35485.png"
+        }
+      },
+      {
+        "player": {
+          "id": 35496,
+          "name": "J. Rodríguez",
+          "firstname": "José Iván",
+          "lastname": "Rodríguez Rebollar",
+          "age": 30,
+          "birth": {
+            "date": "1996-06-17",
+            "place": "Morelia",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "171",
+          "weight": "63",
+          "number": 29,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/35496.png"
+        }
+      },
+      {
+        "player": {
+          "id": 35598,
+          "name": "Víctor Jesús Rodríguez Beltrán",
+          "firstname": "Víctor Jesús",
+          "lastname": "Rodríguez Beltrán",
+          "age": 31,
+          "birth": {
+            "date": "1995-04-14",
+            "place": "El Mante",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "162 cm",
+          "weight": "64 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/35598.png"
+        }
+      },
+      {
+        "player": {
+          "id": 35695,
+          "name": "D. Rodríguez",
+          "firstname": "Diego Martín",
+          "lastname": "Rodríguez Berrini",
+          "age": 37,
+          "birth": {
+            "date": "1989-09-04",
+            "place": "Montevideo",
+            "country": "Uruguay"
+          },
+          "nationality": "Uruguay",
+          "height": "170 cm",
+          "weight": "71 kg",
+          "number": 15,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/35695.png"
+        }
+      },
+      {
+        "player": {
+          "id": 35711,
+          "name": "Rodrigo Salinas Dorantes",
+          "firstname": "Rodrigo",
+          "lastname": "Salinas Dorantes",
+          "age": 38,
+          "birth": {
+            "date": "1988-05-09",
+            "place": "Puebla",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "178 cm",
+          "weight": "70 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/35711.png"
+        }
+      },
+      {
+        "player": {
+          "id": 35733,
+          "name": "J. Rodríguez",
+          "firstname": "Jesús Iván",
+          "lastname": "Rodríguez Trujillo",
+          "age": 33,
+          "birth": {
+            "date": "1993-05-21",
+            "place": "Tuxtla Gutiérrez",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "182",
+          "weight": "77",
+          "number": 33,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/35733.png"
+        }
+      },
+      {
+        "player": {
+          "id": 35742,
+          "name": "G. Rodríguez",
+          "firstname": "Carlos Gerardo",
+          "lastname": "Rodríguez Serrano",
+          "age": 41,
+          "birth": {
+            "date": "1985-04-16",
+            "place": "Culiacán",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "181 cm",
+          "weight": "79 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/35742.png"
+        }
+      },
+      {
+        "player": {
+          "id": 35756,
+          "name": "José Daniel Octavio Guerrero Rodríguez",
+          "firstname": "José Daniel Octavio",
+          "lastname": "Guerrero Rodríguez",
+          "age": 39,
+          "birth": {
+            "date": "1987-11-18",
+            "place": "Guadalajara",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "175 cm",
+          "weight": "69 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/35756.png"
+        }
+      },
+      {
+        "player": {
+          "id": 35758,
+          "name": "José Rodríguez",
+          "firstname": "José María",
+          "lastname": "Rodríguez Álvarez",
+          "age": 29,
+          "birth": {
+            "date": "1997-11-20",
+            "place": "Cuautla",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "170 cm",
+          "weight": "67 kg",
+          "number": 24,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/35758.png"
+        }
+      },
+      {
+        "player": {
+          "id": 35781,
+          "name": "H. Rodríguez",
+          "firstname": "Hugo Isaác",
+          "lastname": "Rodríguez de La O",
+          "age": 36,
+          "birth": {
+            "date": "1990-06-08",
+            "place": "Guadalajara",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "185",
+          "weight": "79",
+          "number": 20,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/35781.png"
+        }
+      },
+      {
+        "player": {
+          "id": 35797,
+          "name": "A. Rodríguez",
+          "firstname": "José Antonio",
+          "lastname": "Rodríguez Romero",
+          "age": 34,
+          "birth": {
+            "date": "1992-07-04",
+            "place": "Guadalajara",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "186",
+          "weight": "80",
+          "number": 2,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/35797.png"
+        }
+      },
+      {
+        "player": {
+          "id": 35806,
+          "name": "Francisco Javier Rodríguez Pinedo",
+          "firstname": "Francisco Javier",
+          "lastname": "Rodríguez Pinedo",
+          "age": 45,
+          "birth": {
+            "date": "1981-10-20",
+            "place": "Mazatlán",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "191 cm",
+          "weight": "80 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/35806.png"
+        }
+      },
+      {
+        "player": {
+          "id": 35849,
+          "name": "Jesús Antonio Isijara Rodríguez",
+          "firstname": "Jesús Antonio",
+          "lastname": "Isijara Rodríguez",
+          "age": 37,
+          "birth": {
+            "date": "1989-09-26",
+            "place": "Navolato",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "172 cm",
+          "weight": "68 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/35849.png"
+        }
+      },
+      {
+        "player": {
+          "id": 35910,
+          "name": "G. Rodríguez",
+          "firstname": "Gustavo Adolfo",
+          "lastname": "Rodríguez Garcés",
+          "age": 28,
+          "birth": {
+            "date": "1998-10-12",
+            "place": "Veracruz",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "175 cm",
+          "weight": "65 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/35910.png"
+        }
+      },
+      {
+        "player": {
+          "id": 35911,
+          "name": "Diego Jonathan Rodríguez Miranda",
+          "firstname": "Diego Jonathan",
+          "lastname": "Rodríguez Miranda",
+          "age": 29,
+          "birth": {
+            "date": "1997-07-16",
+            "place": "Cuauhtémoc",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "175 cm",
+          "weight": "78 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/35911.png"
+        }
+      },
+      {
+        "player": {
+          "id": 35925,
+          "name": "M. Rodríguez",
+          "firstname": "Martín Vladimir",
+          "lastname": "Rodríguez Torrejón",
+          "age": 32,
+          "birth": {
+            "date": "1994-08-05",
+            "place": "Diego de Almagro",
+            "country": "Chile"
+          },
+          "nationality": "Chile",
+          "height": "171",
+          "weight": "78",
+          "number": 65,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/35925.png"
+        }
+      },
+      {
+        "player": {
+          "id": 35979,
+          "name": "M. Rodríguez",
+          "firstname": "Martín",
+          "lastname": "Rodríguez Rivera",
+          "age": 28,
+          "birth": {
+            "date": "1998-05-18",
+            "place": "Querétaro",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "173 cm",
+          "weight": "59 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/35979.png"
+        }
+      },
+      {
+        "player": {
+          "id": 36020,
+          "name": "S. Rodríguez",
+          "firstname": "Sebastián Javier",
+          "lastname": "Rodríguez Iriarte",
+          "age": 34,
+          "birth": {
+            "date": "1992-08-16",
+            "place": "Canelones",
+            "country": "Uruguay"
+          },
+          "nationality": "Uruguay",
+          "height": "180",
+          "weight": "72",
+          "number": 8,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/36020.png"
+        }
+      },
+      {
+        "player": {
+          "id": 36031,
+          "name": "F. Rodríguez",
+          "firstname": "Carlos Felipe",
+          "lastname": "Rodríguez Rangel",
+          "age": 37,
+          "birth": {
+            "date": "1989-04-03",
+            "place": "Morelia",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "183",
+          "weight": "77",
+          "number": 25,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/36031.png"
+        }
+      },
+      {
+        "player": {
+          "id": 36124,
+          "name": "Rodrigo Prieto Aubert",
+          "firstname": "Rodrigo",
+          "lastname": "Prieto Aubert",
+          "age": 43,
+          "birth": {
+            "date": "1983-02-08",
+            "place": "Guadalajara",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "182 cm",
+          "weight": "75 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/36124.png"
+        }
+      },
+      {
+        "player": {
+          "id": 36237,
+          "name": "S. Rodríguez",
+          "firstname": "Sergio Alfonso",
+          "lastname": "Rodríguez Aguilera",
+          "age": 31,
+          "birth": {
+            "date": "1995-11-26",
+            "place": "Aguascalientes",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "186",
+          "weight": "74",
+          "number": 24,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/36237.png"
+        }
+      },
+      {
+        "player": {
+          "id": 36268,
+          "name": "Miguel Adrián Moreno Rodríguez",
+          "firstname": "Miguel Adrián",
+          "lastname": "Moreno Rodríguez",
+          "age": 29,
+          "birth": {
+            "date": "1997-01-04",
+            "place": "Celaya",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "170 cm",
+          "weight": "72 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/36268.png"
+        }
+      },
+      {
+        "player": {
+          "id": 36304,
+          "name": "Simón Alejandro Rodríguez López",
+          "firstname": "Simón Alejandro",
+          "lastname": "Rodríguez López",
+          "age": 26,
+          "birth": {
+            "date": "2000-04-18",
+            "place": "Monterrey",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "170",
+          "weight": "58",
+          "number": 30,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/36304.png"
+        }
+      },
+      {
+        "player": {
+          "id": 36392,
+          "name": "Rodrigo José Bronzatti",
+          "firstname": "Rodrigo José",
+          "lastname": "Bronzatti",
+          "age": 39,
+          "birth": {
+            "date": "1986-12-06",
+            "place": "Ijuí",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "182 cm",
+          "weight": "78 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/36392.png"
+        }
+      },
+      {
+        "player": {
+          "id": 36411,
+          "name": "Carlos Amarildo Rodríguez González",
+          "firstname": "Carlos Amarildo",
+          "lastname": "Rodríguez González",
+          "age": 33,
+          "birth": {
+            "date": "1993-08-11",
+            "place": "Tacámbaro",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "170 cm",
+          "weight": "66 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/36411.png"
+        }
+      },
+      {
+        "player": {
+          "id": 36448,
+          "name": "H. Rodríguez",
+          "firstname": "Hugo Emiliano",
+          "lastname": "Rodríguez Chávez",
+          "age": 41,
+          "birth": {
+            "date": "1985-02-04",
+            "place": "Ciudad de México",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "173 cm",
+          "weight": "69 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/36448.png"
+        }
+      },
+      {
+        "player": {
+          "id": 36468,
+          "name": "J. Rodríguez",
+          "firstname": "José Abraham",
+          "lastname": "Rodríguez Zazueta",
+          "age": 28,
+          "birth": {
+            "date": "1998-07-22",
+            "place": "Hermosillo",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "181 cm",
+          "weight": "64 kg",
+          "number": 24,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/36468.png"
+        }
+      },
+      {
+        "player": {
+          "id": 36513,
+          "name": "Jesús Gerardo Rodríguez Dueñez",
+          "firstname": "Jesús Gerardo",
+          "lastname": "Rodríguez Dueñez",
+          "age": 27,
+          "birth": {
+            "date": "1999-11-14",
+            "place": "Lerdo",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "168 cm",
+          "weight": "60 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/36513.png"
+        }
+      },
+      {
+        "player": {
+          "id": 36525,
+          "name": "Carlo Stefano Rodríguez Lara",
+          "firstname": "Carlo Stefano",
+          "lastname": "Rodríguez Lara",
+          "age": 38,
+          "birth": {
+            "date": "1988-09-24",
+            "place": "Guadalajara",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "184 cm",
+          "weight": "87 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/36525.png"
+        }
+      },
+      {
+        "player": {
+          "id": 37019,
+          "name": "José Rodríguez",
+          "firstname": "José",
+          "lastname": "Rodríguez Martínez",
+          "age": 31,
+          "birth": {
+            "date": "1994-12-16",
+            "place": "Villajoyosa",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "180 cm",
+          "weight": "72 kg",
+          "number": 10,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/37019.png"
+        }
+      },
+      {
+        "player": {
+          "id": 38575,
+          "name": "Ruben Rodrigues",
+          "firstname": "Rúben",
+          "lastname": "da Rocha Rodrigues",
+          "age": 30,
+          "birth": {
+            "date": "1996-08-02",
+            "place": "Oliveira de Azeméis",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "181",
+          "weight": "78",
+          "number": 20,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/38575.png"
+        }
+      },
+      {
+        "player": {
+          "id": 39429,
+          "name": "F. Rodríguez",
+          "firstname": "Felipe Jorge",
+          "lastname": "Rodríguez Valla",
+          "age": 36,
+          "birth": {
+            "date": "1990-05-26",
+            "place": "Juanicó",
+            "country": "Uruguay"
+          },
+          "nationality": "Uruguay",
+          "height": "180 cm",
+          "weight": "75 kg",
+          "number": 77,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/39429.png"
+        }
+      },
+      {
+        "player": {
+          "id": 39465,
+          "name": "Alex Enrique Trujillo Rodríguez",
+          "firstname": "Alex Enrique",
+          "lastname": "Trujillo Rodríguez",
+          "age": 30,
+          "birth": {
+            "date": "1996-05-12",
+            "place": "Lima",
+            "country": "Peru"
+          },
+          "nationality": "Peru",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/39465.png"
+        }
+      },
+      {
+        "player": {
+          "id": 39526,
+          "name": "Breno Rodrigo Naranjo Guerrini",
+          "firstname": "Breno Rodrigo",
+          "lastname": "Naranjo Guerrini",
+          "age": 30,
+          "birth": {
+            "date": "1996-01-26",
+            "place": "Lima",
+            "country": "Peru"
+          },
+          "nationality": "Peru",
+          "height": "186 cm",
+          "weight": "84 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/39526.png"
+        }
+      },
+      {
+        "player": {
+          "id": 39581,
+          "name": "Fernando  Adrián Rodríguez",
+          "firstname": "Fernando",
+          "lastname": "Adrián Rodríguez",
+          "age": 37,
+          "birth": {
+            "date": "1989-11-26",
+            "place": "Cochabamba",
+            "country": "Bolivia"
+          },
+          "nationality": "Bolivia",
+          "height": "174 cm",
+          "weight": "74 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/39581.png"
+        }
+      },
+      {
+        "player": {
+          "id": 39583,
+          "name": "A. Rodríguez",
+          "firstname": "Marco Aldair",
+          "lastname": "Rodríguez Iraola",
+          "age": 32,
+          "birth": {
+            "date": "1994-08-06",
+            "place": "Lima",
+            "country": "Peru"
+          },
+          "nationality": "Peru",
+          "height": "184",
+          "weight": "81",
+          "number": 22,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/39583.png"
+        }
+      },
+      {
+        "player": {
+          "id": 39607,
+          "name": "Rodrigo Gary Vilca Betetta",
+          "firstname": "Rodrigo Gary",
+          "lastname": "Vilca Betetta",
+          "age": 27,
+          "birth": {
+            "date": "1999-03-12",
+            "place": "Callao",
+            "country": "Peru"
+          },
+          "nationality": "Peru",
+          "height": "175 cm",
+          "weight": "70 kg",
+          "number": 25,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/39607.png"
+        }
+      },
+      {
+        "player": {
+          "id": 39718,
+          "name": "J. Rodríguez",
+          "firstname": "Josué Alberto",
+          "lastname": "Rodríguez Malpartida",
+          "age": 33,
+          "birth": {
+            "date": "1993-05-13",
+            "place": "Lima",
+            "country": "Peru"
+          },
+          "nationality": "Peru",
+          "height": "182 cm",
+          "weight": "68 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/39718.png"
+        }
+      },
+      {
+        "player": {
+          "id": 39871,
+          "name": "Guillermo Daniel Rodríguez Pérez",
+          "firstname": "Guillermo Daniel",
+          "lastname": "Rodríguez Pérez",
+          "age": 42,
+          "birth": {
+            "date": "1984-03-21",
+            "place": "Montevideo",
+            "country": "Uruguay"
+          },
+          "nationality": "Uruguay",
+          "height": "185 cm",
+          "weight": "75 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/39871.png"
+        }
+      },
+      {
+        "player": {
+          "id": 39872,
+          "name": "A. Rodríguez",
+          "firstname": "Alberto Junior",
+          "lastname": "Rodríguez Valdelomar",
+          "age": 42,
+          "birth": {
+            "date": "1984-03-31",
+            "place": "Lima",
+            "country": "Peru"
+          },
+          "nationality": "Peru",
+          "height": "183 cm",
+          "weight": "78 kg",
+          "number": 30,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/39872.png"
+        }
+      },
+      {
+        "player": {
+          "id": 40001,
+          "name": "J. Rodríguez",
+          "firstname": "Jean Franco",
+          "lastname": "Rodríguez Malpartida",
+          "age": 39,
+          "birth": {
+            "date": "1987-01-31",
+            "place": "Lima",
+            "country": "Peru"
+          },
+          "nationality": "Peru",
+          "height": "190 cm",
+          "weight": "87 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/40001.png"
+        }
+      },
+      {
+        "player": {
+          "id": 40060,
+          "name": "K. Rodriguez",
+          "firstname": "Kike",
+          "lastname": "Rodríguez Castillo",
+          "age": 35,
+          "birth": {
+            "date": "1991-09-06",
+            "place": "Lima",
+            "country": "Peru"
+          },
+          "nationality": "Peru",
+          "height": "182 cm",
+          "weight": "82 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/40060.png"
+        }
+      },
+      {
+        "player": {
+          "id": 40113,
+          "name": "Juergen Alexander Rodríguez Paucarpura",
+          "firstname": "Juergen Alexander",
+          "lastname": "Rodríguez Paucarpura",
+          "age": 32,
+          "birth": {
+            "date": "1994-07-19",
+            "place": "Callao",
+            "country": "Peru"
+          },
+          "nationality": "Peru",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/40113.png"
+        }
+      },
+      {
+        "player": {
+          "id": 40118,
+          "name": "Luis Alfredo Chávez Rodríguez",
+          "firstname": "Luis Alfredo",
+          "lastname": "Chávez Rodríguez",
+          "age": 31,
+          "birth": {
+            "date": "1995-07-06",
+            "place": "Huaura",
+            "country": "Peru"
+          },
+          "nationality": "Peru",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/40118.png"
+        }
+      },
+      {
+        "player": {
+          "id": 40728,
+          "name": "Carlos Alberto Peña Rodríguez",
+          "firstname": "Carlos Alberto",
+          "lastname": "Peña Rodríguez",
+          "age": 36,
+          "birth": {
+            "date": "1990-03-29",
+            "place": "Ciudad Victoria",
+            "country": "Mexico"
+          },
+          "nationality": "Mexico",
+          "height": "175 cm",
+          "weight": "76 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/40728.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41135,
+          "name": "P. Rodríguez",
+          "firstname": "Patricio Julián",
+          "lastname": "Rodríguez",
+          "age": 36,
+          "birth": {
+            "date": "1990-05-04",
+            "place": "Quilmes",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "172",
+          "weight": "60",
+          "number": 17,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/41135.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41155,
+          "name": "Pêpê Rodrigues",
+          "firstname": "Pedro Filipe",
+          "lastname": "Figueiredo Rodrigues",
+          "age": 29,
+          "birth": {
+            "date": "1997-05-20",
+            "place": "Satão",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "183",
+          "weight": "75",
+          "number": 88,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/41155.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41252,
+          "name": "João Rodrigues",
+          "firstname": "João Miguel",
+          "lastname": "Ferreira Rodrigues",
+          "age": 32,
+          "birth": {
+            "date": "1994-10-26",
+            "place": "Óbidos",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "182 cm",
+          "weight": "75 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/41252.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41290,
+          "name": "Rodrigo Pinho",
+          "firstname": "Rodrigo",
+          "lastname": "Cunha Pereira de Pinho",
+          "age": 35,
+          "birth": {
+            "date": "1991-05-30",
+            "place": "Henstedt-Ulzburg",
+            "country": "Germany"
+          },
+          "nationality": "Brazil",
+          "height": "185",
+          "weight": "78",
+          "number": 9,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/41290.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41322,
+          "name": "Rodrigo Soares",
+          "firstname": "Rodrigo",
+          "lastname": "Alves Soares",
+          "age": 33,
+          "birth": {
+            "date": "1992-12-26",
+            "place": "Porangatu",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "176",
+          "weight": "73",
+          "number": 2,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/41322.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41327,
+          "name": "Rodrigo Defendi",
+          "firstname": "Rodrigo",
+          "lastname": "Defendi",
+          "age": 40,
+          "birth": {
+            "date": "1986-06-17",
+            "place": "Ribeirão Preto",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "190 cm",
+          "weight": "79 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/41327.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41345,
+          "name": "Ricardo Rodrigues",
+          "firstname": "Ricardo Jorge",
+          "lastname": "Silva Nogueira Rodrigues",
+          "age": 31,
+          "birth": {
+            "date": "1995-06-28",
+            "place": "Paredes",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "173 cm",
+          "weight": "63 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/41345.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41475,
+          "name": "Fernando Damián Tissone Rodrigues",
+          "firstname": "Fernando Damián",
+          "lastname": "Tissone Rodrigues",
+          "age": 40,
+          "birth": {
+            "date": "1986-07-24",
+            "place": "Quilmes",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "180 cm",
+          "weight": "79 kg",
+          "number": 15,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/41475.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41566,
+          "name": "Rodrigo Conceição",
+          "firstname": "Rodrigo",
+          "lastname": "Fernandes da Conceição",
+          "age": 26,
+          "birth": {
+            "date": "2000-01-02",
+            "place": "Lisboa",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "173",
+          "weight": "64",
+          "number": 27,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/41566.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41598,
+          "name": "Igor Rodrigues",
+          "firstname": "Igor",
+          "lastname": "Carreira Rodrigues",
+          "age": 31,
+          "birth": {
+            "date": "1995-05-05",
+            "place": "Leiria",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "189 cm",
+          "weight": "80 kg",
+          "number": 29,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/41598.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41610,
+          "name": "Miguel Rodrigues",
+          "firstname": "Miguel Fernando",
+          "lastname": "Pereira Rodrigues",
+          "age": 33,
+          "birth": {
+            "date": "1993-03-16",
+            "place": "Fátima",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "189 cm",
+          "weight": "82 kg",
+          "number": 3,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/41610.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41615,
+          "name": "Rubén Belima Rodríguez",
+          "firstname": "Rubén",
+          "lastname": "Belima Rodríguez",
+          "age": 34,
+          "birth": {
+            "date": "1992-02-11",
+            "place": "Móstoles",
+            "country": "Spain"
+          },
+          "nationality": "Equatorial Guinea",
+          "height": "178 cm",
+          "weight": "73 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/41615.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41655,
+          "name": "Rodrigo Abreu de Sá Vilela",
+          "firstname": "Rodrigo Abreu",
+          "lastname": "de Sá Vilela",
+          "age": 31,
+          "birth": {
+            "date": "1995-03-15",
+            "place": "Lisboa",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "174 cm",
+          "weight": "68 kg",
+          "number": 7,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/41655.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41776,
+          "name": "Rodrigo Martins",
+          "firstname": "Rodrigo Miguel",
+          "lastname": "Forte Paes Martins",
+          "age": 28,
+          "birth": {
+            "date": "1998-09-15",
+            "place": "Faro",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "177 cm",
+          "weight": "72 kg",
+          "number": 7,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/41776.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41819,
+          "name": "Nelson Ricardo Cerqueira Rodrigues Lenho",
+          "firstname": "Nelson Ricardo",
+          "lastname": "Cerqueira Rodrigues Lenho",
+          "age": 42,
+          "birth": {
+            "date": "1984-03-22",
+            "place": "Viana do Castelo",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "178 cm",
+          "weight": "74 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/41819.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41873,
+          "name": "Pedro Miguel Silva Rodrigues",
+          "firstname": "Pedro Miguel",
+          "lastname": "Silva Rodrigues",
+          "age": 29,
+          "birth": {
+            "date": "1997-09-30",
+            "place": "Vila Nova de Famalicão",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "169 cm",
+          "weight": "63 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/41873.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41933,
+          "name": "Emanuel Rodrigues Novo",
+          "firstname": "Emanuel",
+          "lastname": "Rodrigues Novo",
+          "age": 34,
+          "birth": {
+            "date": "1992-08-26",
+            "place": "Vila do Conde",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "191 cm",
+          "weight": "78 kg",
+          "number": 23,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/41933.png"
+        }
+      },
+      {
+        "player": {
+          "id": 41962,
+          "name": "Rodrigo Borges",
+          "firstname": "Rodrigo",
+          "lastname": "Da Rocha Borges",
+          "age": 28,
+          "birth": {
+            "date": "1998-08-05",
+            "place": "Guimarães",
+            "country": "Portugal"
+          },
+          "nationality": "Portugal",
+          "height": "188 cm",
+          "weight": "76 kg",
+          "number": 5,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/41962.png"
+        }
+      },
+      {
+        "player": {
+          "id": 42158,
+          "name": "Rodrigo Tabata",
+          "firstname": "Rodrigo",
+          "lastname": "Barbosa Tabata",
+          "age": 46,
+          "birth": {
+            "date": "1980-11-19",
+            "place": "Araçatuba",
+            "country": "Brazil"
+          },
+          "nationality": "Qatar",
+          "height": "171 cm",
+          "weight": "67 kg",
+          "number": 11,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/42158.png"
+        }
+      },
+      {
+        "player": {
+          "id": 43213,
+          "name": "J. Rodríguez",
+          "firstname": "Jonathan Emanuel",
+          "lastname": "Rodríguez",
+          "age": 36,
+          "birth": {
+            "date": "1990-06-07",
+            "place": "Lomas de Zamora",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "174 cm",
+          "weight": null,
+          "number": 5,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/43213.png"
+        }
+      },
+      {
+        "player": {
+          "id": 44612,
+          "name": "Garry Rodrigues",
+          "firstname": "Garry",
+          "lastname": "Mendes Rodrigues",
+          "age": 36,
+          "birth": {
+            "date": "1990-11-27",
+            "place": "Rotterdam",
+            "country": "Netherlands"
+          },
+          "nationality": "Cape Verde",
+          "height": "173",
+          "weight": "73",
+          "number": 10,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/44612.png"
+        }
+      },
+      {
+        "player": {
+          "id": 46696,
+          "name": "Rodri",
+          "firstname": "Rodrigo",
+          "lastname": "Ríos Lozano",
+          "age": 36,
+          "birth": {
+            "date": "1990-06-06",
+            "place": "Soria",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "175 cm",
+          "weight": "74 kg",
+          "number": 9,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/46696.png"
+        }
+      },
+      {
+        "player": {
+          "id": 46742,
+          "name": "Dani Rodríguez",
+          "firstname": "Daniel José",
+          "lastname": "Rodríguez Vázquez",
+          "age": 38,
+          "birth": {
+            "date": "1988-06-06",
+            "place": "Betanzos",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "178",
+          "weight": "71",
+          "number": 14,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/46742.png"
+        }
+      },
+      {
+        "player": {
+          "id": 46821,
+          "name": "Iván Rodríguez",
+          "firstname": "Iván",
+          "lastname": "Rodríguez del Pozo",
+          "age": 30,
+          "birth": {
+            "date": "1996-04-30",
+            "place": "Alameda",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "180 cm",
+          "weight": "70 kg",
+          "number": 19,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/46821.png"
+        }
+      },
+      {
+        "player": {
+          "id": 46883,
+          "name": "Juan Rodríguez",
+          "firstname": "Juan",
+          "lastname": "Rodríguez Martínez",
+          "age": 31,
+          "birth": {
+            "date": "1995-05-08",
+            "place": "Cedeira",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "184 cm",
+          "weight": "81 kg",
+          "number": 14,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/46883.png"
+        }
+      },
+      {
+        "player": {
+          "id": 46912,
+          "name": "Fran Rodríguez",
+          "firstname": "Francisco José",
+          "lastname": "Rodríguez Gaitán",
+          "age": 31,
+          "birth": {
+            "date": "1995-05-22",
+            "place": "Almuñécar",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "175 cm",
+          "weight": "70 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/46912.png"
+        }
+      },
+      {
+        "player": {
+          "id": 46971,
+          "name": "Manu Rodríguez Morgade",
+          "firstname": "José Manuel",
+          "lastname": "Rodríguez Morgade",
+          "age": 42,
+          "birth": {
+            "date": "1984-06-22",
+            "place": "Wetzikom",
+            "country": "Switzerland"
+          },
+          "nationality": "Spain",
+          "height": "179 cm",
+          "weight": "71 kg",
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/46971.png"
+        }
+      },
+      {
+        "player": {
+          "id": 47147,
+          "name": "David Rodríguez",
+          "firstname": "David",
+          "lastname": "Rodríguez Sánchez",
+          "age": 40,
+          "birth": {
+            "date": "1986-02-14",
+            "place": "Talavera de la Reina",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "178 cm",
+          "weight": "75 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/47147.png"
+        }
+      },
+      {
+        "player": {
+          "id": 47175,
+          "name": "Rayco Rodríguez",
+          "firstname": "Rayco",
+          "lastname": "Rodríguez Medina",
+          "age": 30,
+          "birth": {
+            "date": "1996-11-24",
+            "place": "Las Palmas de Gran Canaria",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "178 cm",
+          "weight": "65 kg",
+          "number": 7,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/47175.png"
+        }
+      },
+      {
+        "player": {
+          "id": 47266,
+          "name": "Ángel Rodríguez",
+          "firstname": "Ángel Luis",
+          "lastname": "Rodríguez Díaz",
+          "age": 39,
+          "birth": {
+            "date": "1987-04-26",
+            "place": "Santa Cruz de Tenerife",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "172 cm",
+          "weight": "64 kg",
+          "number": 9,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/47266.png"
+        }
+      },
+      {
+        "player": {
+          "id": 47304,
+          "name": "Kévin Rodrigues",
+          "firstname": "Kévin Manuel",
+          "lastname": "Rodrigues",
+          "age": 32,
+          "birth": {
+            "date": "1994-03-05",
+            "place": "Bayonne",
+            "country": "France"
+          },
+          "nationality": "Portugal",
+          "height": "170",
+          "weight": "70",
+          "number": 77,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/47304.png"
+        }
+      },
+      {
+        "player": {
+          "id": 47356,
+          "name": "Rodrigo Ely",
+          "firstname": "Rodrigo",
+          "lastname": "Ely",
+          "age": 33,
+          "birth": {
+            "date": "1993-11-03",
+            "place": "Lajeado",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "188",
+          "weight": "83",
+          "number": 19,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/47356.png"
+        }
+      },
+      {
+        "player": {
+          "id": 47410,
+          "name": "Rodri Tarín",
+          "firstname": "Rodrigo",
+          "lastname": "Tarín Higón",
+          "age": 30,
+          "birth": {
+            "date": "1996-07-05",
+            "place": "Chiva",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "184 cm",
+          "weight": "76 kg",
+          "number": 3,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/47410.png"
+        }
+      },
+      {
+        "player": {
+          "id": 47416,
+          "name": "Óscar Rodríguez",
+          "firstname": "Óscar",
+          "lastname": "Rodríguez Arnaiz",
+          "age": 28,
+          "birth": {
+            "date": "1998-06-28",
+            "place": "Talavera de la Reina",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "174 cm",
+          "weight": "67 kg",
+          "number": 14,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/47416.png"
+        }
+      },
+      {
+        "player": {
+          "id": 47459,
+          "name": "Chema Rodríguez",
+          "firstname": "José Manuel",
+          "lastname": "Rodríguez Benito",
+          "age": 34,
+          "birth": {
+            "date": "1992-03-03",
+            "place": "Caudete",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "189 cm",
+          "weight": "80 kg",
+          "number": 12,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/47459.png"
+        }
+      },
+      {
+        "player": {
+          "id": 47476,
+          "name": "Yoel Rodríguez",
+          "firstname": "Yoel",
+          "lastname": "Rodríguez Oterino",
+          "age": 38,
+          "birth": {
+            "date": "1988-08-28",
+            "place": "Vigo",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "186 cm",
+          "weight": "78 kg",
+          "number": 13,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/47476.png"
+        }
+      },
+      {
+        "player": {
+          "id": 47555,
+          "name": "Javier Guerra Rodríguez",
+          "firstname": "Javier",
+          "lastname": "Guerra Rodríguez",
+          "age": 44,
+          "birth": {
+            "date": "1982-03-15",
+            "place": "Vélez-Málaga",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "178 cm",
+          "weight": "76 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/47555.png"
+        }
+      },
+      {
+        "player": {
+          "id": 48427,
+          "name": "M. Rodrigues",
+          "firstname": "Miguel",
+          "lastname": "Rodrigues",
+          "age": 29,
+          "birth": {
+            "date": "1996-12-07",
+            "place": "Geneva",
+            "country": "Switzerland"
+          },
+          "nationality": "Switzerland",
+          "height": "183 cm",
+          "weight": "80 kg",
+          "number": 3,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/48427.png"
+        }
+      },
+      {
+        "player": {
+          "id": 48462,
+          "name": "F. Rodríguez",
+          "firstname": "Francísco Jose",
+          "lastname": "Rodríguez Araya",
+          "age": 31,
+          "birth": {
+            "date": "1995-09-14",
+            "place": "Zürich",
+            "country": "Switzerland"
+          },
+          "nationality": "Switzerland",
+          "height": "177 cm",
+          "weight": "77 kg",
+          "number": 44,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/48462.png"
+        }
+      },
+      {
+        "player": {
+          "id": 48527,
+          "name": "Mauro Rodrigues",
+          "firstname": "Mauro Daniel",
+          "lastname": "Rodrigues Teixeira",
+          "age": 25,
+          "birth": {
+            "date": "2001-04-15",
+            "place": "Funchal",
+            "country": "Guinea-Bissau"
+          },
+          "nationality": "Guinea-Bissau",
+          "height": "178",
+          "weight": "72",
+          "number": 19,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/48527.png"
+        }
+      },
+      {
+        "player": {
+          "id": 49295,
+          "name": "A. Rodríguez",
+          "firstname": "Ariel Francisco",
+          "lastname": "Rodríguez Araya",
+          "age": 37,
+          "birth": {
+            "date": "1989-09-27",
+            "place": "San José",
+            "country": "Costa Rica"
+          },
+          "nationality": "Costa Rica",
+          "height": "176",
+          "weight": "77",
+          "number": 14,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/49295.png"
+        }
+      },
+      {
+        "player": {
+          "id": 50354,
+          "name": "Leonardo Rodriguez Pereira",
+          "firstname": "Leonardo",
+          "lastname": "Rodriguez Pereira",
+          "age": 40,
+          "birth": {
+            "date": "1986-09-22",
+            "place": "Vila Velha",
+            "country": "Brazil"
+          },
+          "nationality": "Brazil",
+          "height": "173 cm",
+          "weight": "70 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/50354.png"
+        }
+      },
+      {
+        "player": {
+          "id": 50768,
+          "name": "L. Rodríguez",
+          "firstname": "Lucas Ariel",
+          "lastname": "Rodríguez",
+          "age": 29,
+          "birth": {
+            "date": "1997-04-27",
+            "place": "Florencio Varela",
+            "country": "Argentina"
+          },
+          "nationality": "Argentina",
+          "height": "170",
+          "weight": "64",
+          "number": 7,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/50768.png"
+        }
+      },
+      {
+        "player": {
+          "id": 51093,
+          "name": "M. Rodríguez",
+          "firstname": "José Guillermo",
+          "lastname": "Rodríguez",
+          "age": 30,
+          "birth": {
+            "date": "1995-12-27",
+            "place": "Wharton",
+            "country": "USA"
+          },
+          "nationality": "USA",
+          "height": "173",
+          "weight": "66",
+          "number": 8,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/51093.png"
+        }
+      },
+      {
+        "player": {
+          "id": 51112,
+          "name": "Víctor Rodríguez",
+          "firstname": "Víctor",
+          "lastname": "Rodríguez Romero",
+          "age": 37,
+          "birth": {
+            "date": "1989-07-23",
+            "place": "Barcelona",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "170 cm",
+          "weight": "70 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/51112.png"
+        }
+      },
+      {
+        "player": {
+          "id": 51165,
+          "name": "Ángelo Rodríguez",
+          "firstname": "Ángelo José",
+          "lastname": "Rodríguez Henry",
+          "age": 37,
+          "birth": {
+            "date": "1989-04-04",
+            "place": "San Andrés Isla",
+            "country": "Colombia"
+          },
+          "nationality": "Colombia",
+          "height": "182",
+          "weight": "80",
+          "number": 9,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/51165.png"
+        }
+      },
+      {
+        "player": {
+          "id": 51343,
+          "name": "L. Rodríguez",
+          "firstname": "Lucas Guzmán",
+          "lastname": "Rodríguez Cardoso",
+          "age": 33,
+          "birth": {
+            "date": "1993-05-08",
+            "place": "Chuy",
+            "country": "Uruguay"
+          },
+          "nationality": "Uruguay",
+          "height": "168",
+          "weight": "65",
+          "number": 23,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/51343.png"
+        }
+      },
+      {
+        "player": {
+          "id": 51351,
+          "name": "F. Rodríguez",
+          "firstname": "Facundo",
+          "lastname": "Rodríguez Calleriza",
+          "age": 31,
+          "birth": {
+            "date": "1995-09-20",
+            "place": "Montevideo",
+            "country": "Uruguay"
+          },
+          "nationality": "Uruguay",
+          "height": "181",
+          "weight": "78",
+          "number": 7,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/51351.png"
+        }
+      }
+    ]
+  }
+}
