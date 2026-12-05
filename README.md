@@ -11,9 +11,13 @@ oficial. El tamaño representa partidos y el color representa goles; las dos
 escalas se mantienen al filtrar.
 
 **Pendiente:** consultas autenticadas de fútbol, fechas de nacimiento y ligas
-contrastadas, conclusiones de esos dos análisis y publicación del repositorio
-privado compartido. Esta preparación no debe presentarse como una entrega final
+contrastadas y conclusiones de esos dos análisis. El repositorio privado ya está
+publicado en https://github.com/lucaspiaz06/Adqui_Visua_de_datos_Grupo5 y se ha
+invitado a `CarlosMonteroH` con permiso de escritura. Esta preparación no debe presentarse como una entrega final
 completa. No se incluyen fechas, clasificaciones de liga ni conclusiones inventadas.
+
+La **V5 y el aviso de Jorge permiten datos parciales**, con cobertura y límites
+explícitos. Se acepta `.py` o `.ipynb` y el plazo es el **10 de diciembre a las 23:59**.
 
 ## Organización
 
@@ -53,25 +57,44 @@ python bloque4.py --estadios datos/partidosWC26.xlsx
 También se admite otro Excel con una columna `estadio`, y opcionalmente
 `ciudad_partido` y `pais_partido`. El programa busca el nombre del estadio en OSM.
 
-Para el fútbol, copiar `.env.example` como `.env` dentro de `bloque4` y completar
-`API_FOOTBALL_KEY` **solo en el equipo local**. Nunca subir `.env` al repositorio.
+Para el fútbol, introducir la clave **solo en el terminal del equipo local**:
+
+```powershell
+python bloque4.py --configurar-clave
+```
+
+La entrada es oculta y se guarda en `.env`, excluido de Git. También se admite la
+variable de entorno `API_FOOTBALL_KEY`. No escribir la clave en el código ni en el chat.
 
 ```powershell
 python bloque4.py --futbol --max-consultas 90
 ```
 
-El programa consulta el Mundial 2026 y las ligas europeas de la temporada que
-empieza en 2025. En API-Football las temporadas se identifican por el año inicial.
+El programa consulta primero perfiles de jugadores sin filtro de temporada,
+con hasta 250 perfiles por página. Después consulta catálogos y estadísticas
+del Mundial 2026 y de las cinco ligas de 2025/26. En API-Football las temporadas
+se identifican por el año inicial.
 Las consultas se guardan por recurso y parámetros: si se interrumpe el proceso,
 al continuar no se vuelven a descargar las páginas completadas. El límite local
-es por ejecución y no sustituye la cuota real que imponga el proveedor.
+es por ejecución y no sustituye la cuota real que imponga el proveedor. Se leen
+hasta tres páginas por consulta para respetar la restricción del plan gratuito;
+`estado_extraccion.json` indica cuántas faltan. Una consulta no permitida no impide
+analizar otras respuestas válidas. Aumentar `--max-paginas` solo si el plan lo permite.
 
 **Limitación comprobada en la documentación del proveedor:** el plan gratuito
 de API-Football en 2026 permite temporadas 2022–2024. Las consultas de estadísticas
 de 2025/2026 pueden ser rechazadas. La cuenta gratuita, por sí sola, no garantiza
 acceso a estos años. No se contrata ningún plan desde este proyecto ni se cambian
-los años de análisis silenciosamente. Antes de finalizar, hay que confirmar
-acceso a las temporadas requeridas o acordar con el profesor una alternativa.
+los años de análisis silenciosamente. Los perfiles sin temporada permiten buscar
+fechas sin suponer acceso a estadísticas recientes. Conforme al aviso de Jorge,
+si la extracción es parcial se describe únicamente lo contrastado y se comprueba
+su cobertura por selección; no se exige completar artificialmente el 100 %.
+
+Las tablas se pueden volver a generar sin hacer peticiones:
+
+```powershell
+python bloque4.py --exportar
+```
 
 La alternativa football-data.org permite consultas con token, pero su tarifa
 actual reserva los datos de plantillas de jugadores para niveles superiores.
