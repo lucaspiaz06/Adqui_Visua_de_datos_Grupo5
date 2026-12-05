@@ -1,0 +1,652 @@
+{
+  "{\"addressdetails\": 1, \"countrycodes\": \"mx\", \"format\": \"jsonv2\", \"limit\": 5, \"q\": \"Estadio Azteca, Mexico City\"}": {
+    "fecha_utc": "2026-12-05T16:17:54.990860+00:00",
+    "datos": [
+      {
+        "place_id": 311257981,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 4758704,
+        "lat": "19.3029794",
+        "lon": "-99.1504700",
+        "category": "leisure",
+        "type": "stadium",
+        "place_rank": 30,
+        "importance": 0.573376641892947,
+        "addresstype": "leisure",
+        "name": "Estadio Banorte (Estadio Azteca)",
+        "display_name": "Estadio Banorte (Estadio Azteca), Circuito Estadio Banorte, Ex-ejido de Santa Úrsula Coapa, Santa Úrsula Coapa, Ciudad de México, Coyoacán, Ciudad de México, 04600, México",
+        "address": {
+          "leisure": "Estadio Banorte (Estadio Azteca)",
+          "road": "Circuito Estadio Banorte",
+          "neighbourhood": "Ex-ejido de Santa Úrsula Coapa",
+          "quarter": "Santa Úrsula Coapa",
+          "city": "Ciudad de México",
+          "borough": "Coyoacán",
+          "state": "Ciudad de México",
+          "ISO3166-2-lvl4": "MX-CMX",
+          "postcode": "04600",
+          "country": "México",
+          "country_code": "mx"
+        },
+        "boundingbox": [
+          "19.3017423",
+          "19.3041295",
+          "-99.1515870",
+          "-99.1493636"
+        ]
+      }
+    ]
+  },
+  "{\"addressdetails\": 1, \"countrycodes\": \"mx\", \"format\": \"jsonv2\", \"limit\": 5, \"q\": \"Estadio Akron, Zapopan\"}": {
+    "fecha_utc": "2026-12-05T16:17:59.841032+00:00",
+    "datos": [
+      {
+        "place_id": 311935490,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 133439454,
+        "lat": "20.6818469",
+        "lon": "-103.4626718",
+        "category": "leisure",
+        "type": "stadium",
+        "place_rank": 30,
+        "importance": 0.44840996347224144,
+        "addresstype": "leisure",
+        "name": "Estadio Akron",
+        "display_name": "Estadio Akron, 2800, Circuito JVC, San Juan de Ocotán, Zapopan, Región Centro, Jalisco, 45019, México",
+        "address": {
+          "leisure": "Estadio Akron",
+          "house_number": "2800",
+          "road": "Circuito JVC",
+          "town": "San Juan de Ocotán",
+          "county": "Zapopan",
+          "state_district": "Región Centro",
+          "state": "Jalisco",
+          "ISO3166-2-lvl4": "MX-JAL",
+          "postcode": "45019",
+          "country": "México",
+          "country_code": "mx"
+        },
+        "boundingbox": [
+          "20.6805372",
+          "20.6829818",
+          "-103.4638065",
+          "-103.4615305"
+        ]
+      }
+    ]
+  },
+  "{\"addressdetails\": 1, \"countrycodes\": \"ca\", \"format\": \"jsonv2\", \"limit\": 5, \"q\": \"BMO Field, Toronto\"}": {
+    "fecha_utc": "2026-12-05T16:18:09.154839+00:00",
+    "datos": [
+      {
+        "place_id": 353080100,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 663457707,
+        "lat": "43.6333414",
+        "lon": "-79.4185614",
+        "category": "leisure",
+        "type": "stadium",
+        "place_rank": 30,
+        "importance": 0.535384103689976,
+        "addresstype": "leisure",
+        "name": "BMO Field",
+        "display_name": "BMO Field, 170, Princes' Boulevard, Fort York-Liberty Village, Spadina—Fort York, Toronto, Ontario, M6K 3C3, Canada",
+        "address": {
+          "leisure": "BMO Field",
+          "house_number": "170",
+          "road": "Princes' Boulevard",
+          "neighbourhood": "Fort York-Liberty Village",
+          "ward": "Spadina—Fort York",
+          "city": "Toronto",
+          "state": "Ontario",
+          "ISO3166-2-lvl4": "CA-ON",
+          "postcode": "M6K 3C3",
+          "country": "Canada",
+          "country_code": "ca"
+        },
+        "boundingbox": [
+          "43.6322261",
+          "43.6341782",
+          "-79.4199702",
+          "-79.4170955"
+        ]
+      }
+    ]
+  },
+  "{\"addressdetails\": 1, \"countrycodes\": \"us\", \"format\": \"jsonv2\", \"limit\": 5, \"q\": \"SoFi Stadium, Inglewood\"}": {
+    "fecha_utc": "2026-12-05T16:18:13.674363+00:00",
+    "datos": [
+      {
+        "place_id": 317826902,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 860635712,
+        "lat": "33.9534074",
+        "lon": "-118.3390098",
+        "category": "leisure",
+        "type": "stadium",
+        "place_rank": 30,
+        "importance": 0.535568272917491,
+        "addresstype": "leisure",
+        "name": "SoFi Stadium",
+        "display_name": "SoFi Stadium, 1001, Champions Way, Hollywood Park, Morningside Park, Inglewood, Los Angeles County, California, 90301, United States",
+        "address": {
+          "leisure": "SoFi Stadium",
+          "house_number": "1001",
+          "road": "Champions Way",
+          "commercial": "Hollywood Park",
+          "quarter": "Morningside Park",
+          "city": "Inglewood",
+          "county": "Los Angeles County",
+          "state": "California",
+          "ISO3166-2-lvl4": "US-CA",
+          "postcode": "90301",
+          "country": "United States",
+          "country_code": "us"
+        },
+        "boundingbox": [
+          "33.9520770",
+          "33.9547256",
+          "-118.3403565",
+          "-118.3376525"
+        ]
+      }
+    ]
+  },
+  "{\"addressdetails\": 1, \"countrycodes\": \"us\", \"format\": \"jsonv2\", \"limit\": 5, \"q\": \"Gillette Stadium, Foxborough\"}": {
+    "fecha_utc": "2026-12-05T16:18:18.784506+00:00",
+    "datos": [
+      {
+        "place_id": 362128081,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "relation",
+        "osm_id": 18511570,
+        "lat": "42.0908879",
+        "lon": "-71.2641731",
+        "category": "leisure",
+        "type": "stadium",
+        "place_rank": 30,
+        "importance": 0.5587318696441356,
+        "addresstype": "leisure",
+        "name": "Gillette Stadium",
+        "display_name": "Gillette Stadium, 1, Patriot Place, Foxborough, Norfolk County, Massachusetts, 02035, United States",
+        "address": {
+          "leisure": "Gillette Stadium",
+          "house_number": "1",
+          "road": "Patriot Place",
+          "town": "Foxborough",
+          "county": "Norfolk County",
+          "state": "Massachusetts",
+          "ISO3166-2-lvl4": "US-MA",
+          "postcode": "02035",
+          "country": "United States",
+          "country_code": "us"
+        },
+        "boundingbox": [
+          "42.0895542",
+          "42.0922092",
+          "-71.2660309",
+          "-71.2624951"
+        ]
+      }
+    ]
+  },
+  "{\"addressdetails\": 1, \"countrycodes\": \"us\", \"format\": \"jsonv2\", \"limit\": 5, \"q\": \"MetLife Stadium, East Rutherford\"}": {
+    "fecha_utc": "2026-12-05T16:18:23.459585+00:00",
+    "datos": [
+      {
+        "place_id": 357013688,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 24221553,
+        "lat": "40.8135071",
+        "lon": "-74.0743442",
+        "category": "leisure",
+        "type": "stadium",
+        "place_rank": 30,
+        "importance": 0.5577431181269733,
+        "addresstype": "leisure",
+        "name": "MetLife Stadium",
+        "display_name": "MetLife Stadium, 1, MetLife Stadium Drive, East Rutherford, Bergen County, New Jersey, 07073, United States",
+        "address": {
+          "leisure": "MetLife Stadium",
+          "house_number": "1",
+          "road": "MetLife Stadium Drive",
+          "village": "East Rutherford",
+          "county": "Bergen County",
+          "state": "New Jersey",
+          "ISO3166-2-lvl4": "US-NJ",
+          "postcode": "07073",
+          "country": "United States",
+          "country_code": "us"
+        },
+        "boundingbox": [
+          "40.8122591",
+          "40.8147874",
+          "-74.0757696",
+          "-74.0729229"
+        ]
+      }
+    ]
+  },
+  "{\"addressdetails\": 1, \"countrycodes\": \"us\", \"format\": \"jsonv2\", \"limit\": 5, \"q\": \"Lincoln Financial Field, Philadelphia\"}": {
+    "fecha_utc": "2026-12-05T16:18:27.814879+00:00",
+    "datos": [
+      {
+        "place_id": 344637418,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 32891768,
+        "lat": "39.9009099",
+        "lon": "-75.1674892",
+        "category": "leisure",
+        "type": "stadium",
+        "place_rank": 30,
+        "importance": 0.5423579499902312,
+        "addresstype": "leisure",
+        "name": "Lincoln Financial Field",
+        "display_name": "Lincoln Financial Field, 1, South Darien Street, South Philadelphia, Philadelphia, Philadelphia County, Pennsylvania, 19147, United States",
+        "address": {
+          "leisure": "Lincoln Financial Field",
+          "house_number": "1",
+          "road": "South Darien Street",
+          "suburb": "South Philadelphia",
+          "city": "Philadelphia",
+          "county": "Philadelphia County",
+          "state": "Pennsylvania",
+          "ISO3166-2-lvl4": "US-PA",
+          "postcode": "19147",
+          "country": "United States",
+          "country_code": "us"
+        },
+        "boundingbox": [
+          "39.8995462",
+          "39.9021250",
+          "-75.1689411",
+          "-75.1659885"
+        ]
+      }
+    ]
+  },
+  "{\"addressdetails\": 1, \"countrycodes\": \"us\", \"format\": \"jsonv2\", \"limit\": 5, \"q\": \"Lumen Field, Seattle\"}": {
+    "fecha_utc": "2026-12-05T16:18:34.219026+00:00",
+    "datos": [
+      {
+        "place_id": 324460981,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "relation",
+        "osm_id": 5838734,
+        "lat": "47.5953459",
+        "lon": "-122.3316443",
+        "category": "leisure",
+        "type": "stadium",
+        "place_rank": 30,
+        "importance": 0.5229513412793129,
+        "addresstype": "leisure",
+        "name": "Lumen Field",
+        "display_name": "Lumen Field, 800, Occidental Avenue South, Yesler Terrace, Seattle, King County, Washington, 98134, United States",
+        "address": {
+          "leisure": "Lumen Field",
+          "house_number": "800",
+          "road": "Occidental Avenue South",
+          "suburb": "Yesler Terrace",
+          "city": "Seattle",
+          "county": "King County",
+          "state": "Washington",
+          "ISO3166-2-lvl4": "US-WA",
+          "postcode": "98134",
+          "country": "United States",
+          "country_code": "us"
+        },
+        "boundingbox": [
+          "47.5939768",
+          "47.5967008",
+          "-122.3331625",
+          "-122.3301161"
+        ]
+      }
+    ]
+  },
+  "{\"addressdetails\": 1, \"countrycodes\": \"us\", \"format\": \"jsonv2\", \"limit\": 5, \"q\": \"Mercedes-Benz Stadium, Atlanta\"}": {
+    "fecha_utc": "2026-12-05T16:18:38.756835+00:00",
+    "datos": [
+      {
+        "place_id": 343031093,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 536744534,
+        "lat": "33.7554123",
+        "lon": "-84.4008493",
+        "category": "leisure",
+        "type": "stadium",
+        "place_rank": 30,
+        "importance": 0.5330563074194438,
+        "addresstype": "leisure",
+        "name": "Mercedes-Benz Stadium",
+        "display_name": "Mercedes-Benz Stadium, 1414, Andrew Young International Boulevard, Atlanta, Fulton County, Georgia, 30313, United States",
+        "address": {
+          "leisure": "Mercedes-Benz Stadium",
+          "house_number": "1414",
+          "road": "Andrew Young International Boulevard",
+          "city": "Atlanta",
+          "county": "Fulton County",
+          "state": "Georgia",
+          "ISO3166-2-lvl4": "US-GA",
+          "postcode": "30313",
+          "country": "United States",
+          "country_code": "us"
+        },
+        "boundingbox": [
+          "33.7542597",
+          "33.7565711",
+          "-84.4024758",
+          "-84.3992266"
+        ]
+      }
+    ]
+  },
+  "{\"addressdetails\": 1, \"countrycodes\": \"us\", \"format\": \"jsonv2\", \"limit\": 5, \"q\": \"Levi's Stadium, Santa Clara\"}": {
+    "fecha_utc": "2026-12-05T16:18:44.134234+00:00",
+    "datos": [
+      {
+        "place_id": 319998894,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 296503400,
+        "lat": "37.4029867",
+        "lon": "-121.9696489",
+        "category": "leisure",
+        "type": "stadium",
+        "place_rank": 30,
+        "importance": 0.5387626910597624,
+        "addresstype": "leisure",
+        "name": "Levi’s Stadium",
+        "display_name": "Levi’s Stadium, 4900, Marie P. DeBartolo Way, Agnew, Santa Clara, Santa Clara County, California, 95054, United States",
+        "address": {
+          "leisure": "Levi’s Stadium",
+          "house_number": "4900",
+          "road": "Marie P. DeBartolo Way",
+          "hamlet": "Agnew",
+          "city": "Santa Clara",
+          "county": "Santa Clara County",
+          "state": "California",
+          "ISO3166-2-lvl4": "US-CA",
+          "postcode": "95054",
+          "country": "United States",
+          "country_code": "us"
+        },
+        "boundingbox": [
+          "37.4010758",
+          "37.4049096",
+          "-121.9720937",
+          "-121.9680193"
+        ]
+      }
+    ]
+  },
+  "{\"addressdetails\": 1, \"countrycodes\": \"us\", \"format\": \"jsonv2\", \"limit\": 5, \"q\": \"NRG Stadium, Houston\"}": {
+    "fecha_utc": "2026-12-05T16:18:48.723481+00:00",
+    "datos": [
+      {
+        "place_id": 301947808,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 119422708,
+        "lat": "29.6848581",
+        "lon": "-95.4108015",
+        "category": "leisure",
+        "type": "stadium",
+        "place_rank": 30,
+        "importance": 0.5322100156129131,
+        "addresstype": "leisure",
+        "name": "Reliant Stadium",
+        "display_name": "Reliant Stadium, 1, Kirby Drive, Houston, Harris County, Texas, 77054, United States",
+        "address": {
+          "leisure": "Reliant Stadium",
+          "house_number": "1",
+          "road": "Kirby Drive",
+          "city": "Houston",
+          "county": "Harris County",
+          "state": "Texas",
+          "ISO3166-2-lvl4": "US-TX",
+          "postcode": "77054",
+          "country": "United States",
+          "country_code": "us"
+        },
+        "boundingbox": [
+          "29.6834908",
+          "29.6862232",
+          "-95.4120153",
+          "-95.4095837"
+        ]
+      }
+    ]
+  },
+  "{\"addressdetails\": 1, \"countrycodes\": \"us\", \"format\": \"jsonv2\", \"limit\": 5, \"q\": \"Arrowhead Stadium, Kansas City\"}": {
+    "fecha_utc": "2026-12-05T16:18:53.715969+00:00",
+    "datos": [
+      {
+        "place_id": 337469025,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 65960012,
+        "lat": "39.0489358",
+        "lon": "-94.4839993",
+        "category": "leisure",
+        "type": "stadium",
+        "place_rank": 30,
+        "importance": 0.5301651135066662,
+        "addresstype": "leisure",
+        "name": "Arrowhead Stadium",
+        "display_name": "Arrowhead Stadium, 1, Arrowhead Drive, Kansas City, Jackson County, Missouri, 64129, United States",
+        "address": {
+          "leisure": "Arrowhead Stadium",
+          "house_number": "1",
+          "road": "Arrowhead Drive",
+          "city": "Kansas City",
+          "county": "Jackson County",
+          "state": "Missouri",
+          "ISO3166-2-lvl4": "US-MO",
+          "postcode": "64129",
+          "country": "United States",
+          "country_code": "us"
+        },
+        "boundingbox": [
+          "39.0478002",
+          "39.0500559",
+          "-94.4854904",
+          "-94.4825647"
+        ]
+      }
+    ]
+  },
+  "{\"addressdetails\": 1, \"countrycodes\": \"us\", \"format\": \"jsonv2\", \"limit\": 5, \"q\": \"Hard Rock Stadium, Miami Gardens\"}": {
+    "fecha_utc": "2026-12-05T16:18:58.497707+00:00",
+    "datos": [
+      {
+        "place_id": 303070201,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 171419981,
+        "lat": "25.9579032",
+        "lon": "-80.2388497",
+        "category": "leisure",
+        "type": "stadium",
+        "place_rank": 30,
+        "importance": 0.5520494631591057,
+        "addresstype": "leisure",
+        "name": "Hard Rock Stadium",
+        "display_name": "Hard Rock Stadium, 347, Don Shula Drive, Lake Lucerne, Miami Gardens, Miami-Dade County, Florida, 33056, United States",
+        "address": {
+          "leisure": "Hard Rock Stadium",
+          "house_number": "347",
+          "road": "Don Shula Drive",
+          "hamlet": "Lake Lucerne",
+          "town": "Miami Gardens",
+          "county": "Miami-Dade County",
+          "state": "Florida",
+          "ISO3166-2-lvl4": "US-FL",
+          "postcode": "33056",
+          "country": "United States",
+          "country_code": "us"
+        },
+        "boundingbox": [
+          "25.9563253",
+          "25.9595067",
+          "-80.2406505",
+          "-80.2370264"
+        ]
+      }
+    ]
+  },
+  "{\"addressdetails\": 1, \"countrycodes\": \"us\", \"format\": \"jsonv2\", \"limit\": 5, \"q\": \"AT&T Stadium, Arlington\"}": {
+    "fecha_utc": "2026-12-05T16:19:03.500930+00:00",
+    "datos": [
+      {
+        "place_id": 333620107,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 47086748,
+        "lat": "32.7478503",
+        "lon": "-97.0928337",
+        "category": "leisure",
+        "type": "stadium",
+        "place_rank": 30,
+        "importance": 0.5508663017000324,
+        "addresstype": "leisure",
+        "name": "AT&T Stadium",
+        "display_name": "AT&T Stadium, 1, AT&T Way, Arlington, Tarrant County, Texas, 76011, United States",
+        "address": {
+          "leisure": "AT&T Stadium",
+          "house_number": "1",
+          "road": "AT&T Way",
+          "city": "Arlington",
+          "county": "Tarrant County",
+          "state": "Texas",
+          "ISO3166-2-lvl4": "US-TX",
+          "postcode": "76011",
+          "country": "United States",
+          "country_code": "us"
+        },
+        "boundingbox": [
+          "32.7466420",
+          "32.7490530",
+          "-97.0946288",
+          "-97.0910453"
+        ]
+      }
+    ]
+  },
+  "{\"addressdetails\": 1, \"countrycodes\": \"mx\", \"format\": \"jsonv2\", \"limit\": 5, \"q\": \"Estadio BBVA, Guadalupe\"}": {
+    "fecha_utc": "2026-12-05T16:19:08.038404+00:00",
+    "datos": [
+      {
+        "place_id": 315689057,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 346397099,
+        "lat": "25.6691106",
+        "lon": "-100.2444506",
+        "category": "leisure",
+        "type": "stadium",
+        "place_rank": 30,
+        "importance": 0.4393959249852274,
+        "addresstype": "leisure",
+        "name": "Estadio BBVA",
+        "display_name": "Estadio BBVA, Avenida Pablo Livas, La Quinta, Guadalupe, Nuevo León, 67176, México",
+        "address": {
+          "leisure": "Estadio BBVA",
+          "road": "Avenida Pablo Livas",
+          "residential": "La Quinta",
+          "city": "Guadalupe",
+          "county": "Guadalupe",
+          "state": "Nuevo León",
+          "ISO3166-2-lvl4": "MX-NLE",
+          "postcode": "67176",
+          "country": "México",
+          "country_code": "mx"
+        },
+        "boundingbox": [
+          "25.6680184",
+          "25.6702415",
+          "-100.2455674",
+          "-100.2433442"
+        ]
+      },
+      {
+        "place_id": 419437364,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 13919987381,
+        "lat": "25.6658330",
+        "lon": "-100.2451887",
+        "category": "highway",
+        "type": "bus_stop",
+        "place_rank": 30,
+        "importance": 6.936675059124159e-05,
+        "addresstype": "highway",
+        "name": "Avenida Pablo Livas",
+        "display_name": "Avenida Pablo Livas, Guadalupe, Nuevo León, 67176, México",
+        "address": {
+          "highway": "Avenida Pablo Livas",
+          "road": "Avenida Pablo Livas",
+          "city": "Guadalupe",
+          "county": "Guadalupe",
+          "state": "Nuevo León",
+          "ISO3166-2-lvl4": "MX-NLE",
+          "postcode": "67176",
+          "country": "México",
+          "country_code": "mx"
+        },
+        "boundingbox": [
+          "25.6657830",
+          "25.6658830",
+          "-100.2452387",
+          "-100.2451387"
+        ]
+      }
+    ]
+  },
+  "{\"addressdetails\": 1, \"countrycodes\": \"ca\", \"format\": \"jsonv2\", \"limit\": 5, \"q\": \"BC Place, Vancouver\"}": {
+    "fecha_utc": "2026-12-05T16:19:13.553510+00:00",
+    "datos": [
+      {
+        "place_id": 377101097,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 24705904,
+        "lat": "49.2766905",
+        "lon": "-123.1120062",
+        "category": "leisure",
+        "type": "stadium",
+        "place_rank": 30,
+        "importance": 0.5375249821397043,
+        "addresstype": "leisure",
+        "name": "BC Place",
+        "display_name": "BC Place, 777, Pacific Boulevard, Downtown, Vancouver, Metro Vancouver Regional District, British Columbia, V6B 6G2, Canada",
+        "address": {
+          "leisure": "BC Place",
+          "house_number": "777",
+          "road": "Pacific Boulevard",
+          "suburb": "Downtown",
+          "city": "Vancouver",
+          "county": "Metro Vancouver Regional District",
+          "state": "British Columbia",
+          "ISO3166-2-lvl4": "CA-BC",
+          "postcode": "V6B 6G2",
+          "country": "Canada",
+          "country_code": "ca"
+        },
+        "boundingbox": [
+          "49.2756598",
+          "49.2777509",
+          "-123.1136429",
+          "-123.1103706"
+        ]
+      }
+    ]
+  }
+}
