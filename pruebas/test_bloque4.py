@@ -91,6 +91,44 @@ class PruebasBloque4(unittest.TestCase):
                     api.consultar("players", {"league": 1, "season": 2026})
             self.assertEqual(list(Path(tmp).glob("*.json")), [])
 
+    def test_paginacion_parcial_documentada(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            api = b4.ClienteFootball("CLAVE_DE_PRUEBA", Path(tmp))
+            respuesta = Mock(status_code=200)
+            respuesta.json.return_value = {"errors": [], "paging": {"total": 8}, "response": [1]}
+            with patch.object(api.sesion, "get", return_value=respuesta), patch.object(b4.time, "sleep"):
+                self.assertEqual(list(api.paginas("players/profiles", {}, max_paginas=3)), [1, 1, 1])
+            self.assertEqual(api.consultas, 3)
+            self.assertFalse(api.paginacion[0]["completa"])
+            self.assertEqual(api.paginacion[0]["paginas_totales"], 8)
+
+    def test_perfil_sin_temporada_y_fecha_de_otra_temporada(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            cache = Path(tmp)
+            perfil = {"id": 7, "name": "Persona Unica", "firstname": "Persona", "lastname": "Unica", "birth": {"date": "2000-01-03"}}
+            b4.guardar_json(cache / "perfil.json", {"recurso": "players/profiles", "parametros": {"page": 1},
+                "datos": {"response": [{"player": perfil}]}})
+            b4.guardar_json(cache / "antiguo.json", {"recurso": "players", "parametros": {"league": 140, "season": 2024},
+                "datos": {"response": [{"player": perfil, "statistics": [{"team": {"name": "Club A", "id": 1}, "league": {"id": 140}}]}]}})
+            personas, clubes = b4.catalogo_api(cache, 2026, 2025)
+            self.assertEqual(set(personas.id_api), {7})
+            self.assertTrue(personas.liga_api.isna().all())
+            jugadores = pd.DataFrame([{"nombre_jugador": "Persona Unica", "seleccion_nacional": "A", "club_jugador": "Club A"}])
+            resultado = b4.enriquecer(jugadores, personas, clubes, cache)
+            self.assertEqual(str(resultado.iloc[0].fecha_nacimiento.date()), "2000-01-03")
+            self.assertEqual(resultado.iloc[0].liga, b4.SIN_CLASIFICAR)
+
+    def test_cobertura_y_cotas_historicas(self):
+        ejemplo = pd.DataFrame({"nombre_jugador": ["A", "B", "C"], "seleccion_nacional": ["A", "A", "B"],
+            "fecha_nacimiento": [pd.Timestamp("2000-01-03"), pd.NaT, pd.NaT],
+            "liga": [b4.LIGAS[140], b4.OTRAS, b4.SIN_CLASIFICAR]})
+        cobertura = b4.cobertura_selecciones(ejemplo).set_index("seleccion_nacional")
+        self.assertEqual(cobertura.loc["A", "cobertura_fechas"], 50)
+        self.assertEqual(cobertura.loc["B", "cobertura_fechas"], 0)
+        figura = b4.grafico_historico(ejemplo)
+        self.assertAlmostEqual(figura.data[0].y[-1], 50)
+        self.assertAlmostEqual(figura.data[0].error_y.array[-1], 100/6)
+
     def test_osm_reutiliza_cache_sin_consultas(self):
         with tempfile.TemporaryDirectory() as tmp:
             with patch.object(b4.requests, "get", side_effect=AssertionError("No repetir búsquedas OSM")):

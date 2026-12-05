@@ -3,14 +3,18 @@
 El enunciado exige un repositorio remoto compartido y evidencia real de trabajo
 de los dos integrantes. Un ZIP de archivos, por sí solo, no cubre esa exigencia.
 
-Se ha preparado una estructura local para un repositorio privado nuevo. La URL
-remota está pendiente de crear mediante la cuenta autorizada de GitHub. No se
-incluye ningún enlace ficticio ni se atribuyen commits de asistencia a alumnos.
+Repositorio privado creado y publicado:
+https://github.com/lucaspiaz06/Adqui_Visua_de_datos_Grupo5
+
+Propietario: `lucaspiaz06`. Se ha enviado invitación con permiso de escritura a
+`CarlosMonteroH`; debe aceptarla desde su cuenta. Se han subido los commits,
+ramas de desarrollo y merges reales de esta preparación. Los commits iniciales
+de asistencia conservan como autor `Codex`; no prueban aportaciones personales
+de Carlos o Lucas.
 
 ## Trabajo que deben integrar los integrantes
 
-1. El propietario crea el repositorio privado `Adqui_Visua_de_datos_Grupo5` y
-   añade al otro integrante como colaborador.
+1. Carlos acepta la invitación al repositorio privado.
 2. Carlos y Lucas trabajan con sus respectivas cuentas en ramas separadas.
    Por ejemplo: `revision/apis-jugadores` y `revision/mapa-documentacion`.
 3. Cada uno revisa y modifica su parte, realiza commits explicativos y abre
@@ -21,7 +25,7 @@ incluye ningún enlace ficticio ni se atribuyen commits de asistencia a alumnos.
 
 ## Antes de entregar el bloque 4
 
-- Acceso a las temporadas requeridas en la API, o alternativa aceptada por Jorge.
+- Consultas reales a la API, con las limitaciones de cobertura admitidas en V5.
 - Extracción real y revisión de las correspondencias de jugadores y clubes.
 - Gráficos de nacimientos y ligas con su cobertura y conclusiones.
 - Mapa con las 16 sedes y selector de rondas comprobado.

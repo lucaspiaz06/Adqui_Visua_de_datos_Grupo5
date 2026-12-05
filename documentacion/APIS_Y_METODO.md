@@ -6,14 +6,19 @@ Fuente: enunciado v5 descargado de Moodle el 5 de diciembre de 2026, páginas 4 
 11–15. El cierre de Moodle está ampliado al **10 de diciembre de 2026, 23:59**.
 Se pide un script ejecutable y el enlace del repositorio compartido, con ramas,
 commits, integración y documentación del proyecto completo.
+El aviso de Jorge admite `.py` o `.ipynb` y resultados parciales: se debe valorar
+su representatividad. No es necesario inventar ni completar el 100 % de registros.
 
 ## Fútbol
 
 - Base: `https://v3.football.api-sports.io/`.
 - Autenticación: cabecera `x-apisports-key`, nunca en una URL ni en Git.
-- `GET /leagues?id=...&season=...`: comprobar existencia de liga y temporada.
+- `GET /players/profiles?page=...`: perfiles y fechas sin filtro de temporada,
+  hasta 250 perfiles por página. Reduce consultas frente a pedir cada jugador.
 - `GET /players?league=...&season=...&page=...`: datos personales y estadísticas.
-  Se recorre `paging.total`; no se toma solo la primera página.
+  Se lee `paging.total`; no se toma solo la primera página. Por defecto se limita
+  a tres páginas por consulta, restricción publicada para el plan gratuito.
+  El JSON de estado distingue extracción completa y páginas pendientes.
 - `GET /teams?league=...&season=...`: nombres e identificadores de los clubes.
 - Mundial: identificador de liga 1. Ligas: 140 (España), 39 (Inglaterra),
   78 (Alemania), 135 (Italia), 61 (Francia).
@@ -22,6 +27,8 @@ commits, integración y documentación del proyecto completo.
 - Hasta 90 consultas nuevas por ejecución, separadas por al menos 6,2 segundos.
   El plan gratuito impone 100 por día y puede incluir otros límites. Las cuotas
   se comparten con las consultas que se hagan desde el panel del proveedor.
+- Una competición no cubierta no cancela las respuestas válidas de las demás.
+  Al alcanzar cuota se conserva lo obtenido y se generan resultados parciales.
 
 Documentación oficial:
 
@@ -35,6 +42,9 @@ Documentación oficial:
 indica acceso gratuito a los años `año actual - 4` hasta `año actual - 2`, que
 en 2026 son 2022, 2023 y 2024. No se ha comprobado una extracción autenticada
 de 2026 y 2025. No debe afirmarse que el registro gratuito resuelve esa limitación.
+Los perfiles sin temporada se utilizan para fechas. Una fecha contrastada en un
+perfil de una temporada anterior sigue siendo válida para la misma persona,
+pero su antiguo club o liga no se reutiliza como clasificación de 2026.
 
 ### Correspondencias de jugadores y clubes
 
@@ -72,6 +82,10 @@ tienen cero minutos. No se imputan fechas. Se cuentan meses en su orden natural
 y se comparan primer y último trimestre, indicando cobertura y denominador.
 Una mayor representación de un mes no demuestra por sí sola que nacer en ese
 mes provoque éxito deportivo; faltan población de comparación y controles.
+Las primeras páginas de la API no constituyen una muestra aleatoria. Se publica
+la cobertura por selección y no se extrapola a los ausentes; una muestra grande
+puede seguir sesgada. No hay un porcentaje de cobertura que por sí solo garantice
+representatividad.
 
 ### Cinco grandes ligas
 
@@ -82,6 +96,9 @@ aumento de plazas con una mayor concentración en las grandes ligas.
 Con clasificaciones pendientes se muestra un intervalo posible para 2026,
 sin presentar el límite inferior como porcentaje final. No se atribuye
 causalmente una diferencia a la ampliación a 48 selecciones.
+El gráfico histórico muestra un intervalo de posibilidades para 2026. Si todo el
+intervalo queda por debajo o por encima del valor de 2022, la dirección del cambio
+es robusta a los datos que faltan; si lo contiene, la dirección queda indeterminada.
 
 ## OpenStreetMap
 
