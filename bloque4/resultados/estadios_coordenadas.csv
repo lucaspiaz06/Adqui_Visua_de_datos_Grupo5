@@ -1,0 +1,17 @@
+estadio,ciudad_partido,pais_partido,latitud,longitud,osm_tipo,osm_id,nombre_osm,estado
+Mexico City Stadium (Estadio Azteca),Mexico City,MEX,19.3029794,-99.15047,way,4758704,"Estadio Banorte (Estadio Azteca), Circuito Estadio Banorte, Ex-ejido de Santa Úrsula Coapa, Santa Úrsula Coapa, Ciudad de México, Coyoacán, Ciudad de México, 04600, México",Localizado
+Guadalajara Stadium (Estadio Akron),Zapopan,MEX,20.6818469,-103.4626718,way,133439454,"Estadio Akron, 2800, Circuito JVC, San Juan de Ocotán, Zapopan, Región Centro, Jalisco, 45019, México",Localizado
+Toronto Stadium (BMO Field),Toronto,CAN,43.6333414,-79.4185614,way,663457707,"BMO Field, 170, Princes' Boulevard, Fort York-Liberty Village, Spadina—Fort York, Toronto, Ontario, M6K 3C3, Canada",Localizado
+Los Angeles Stadium (SoFi Stadium),Inglewood,usa,33.9534074,-118.3390098,way,860635712,"SoFi Stadium, 1001, Champions Way, Hollywood Park, Morningside Park, Inglewood, Los Angeles County, California, 90301, United States",Localizado
+Boston Stadium (Gillette Stadium),Foxborough,USA,42.0908879,-71.2641731,relation,18511570,"Gillette Stadium, 1, Patriot Place, Foxborough, Norfolk County, Massachusetts, 02035, United States",Localizado
+New York New Jersey Stadium (MetLife Stadium),East Rutherford,USA,40.8135071,-74.0743442,way,24221553,"MetLife Stadium, 1, MetLife Stadium Drive, East Rutherford, Bergen County, New Jersey, 07073, United States",Localizado
+Philadelphia Stadium (Lincoln Financial Field),Philadelphia,USA,39.9009099,-75.1674892,way,32891768,"Lincoln Financial Field, 1, South Darien Street, South Philadelphia, Philadelphia, Philadelphia County, Pennsylvania, 19147, United States",Localizado
+Seattle Stadium (Lumen Field),Seattle,USA,47.5953459,-122.3316443,relation,5838734,"Lumen Field, 800, Occidental Avenue South, Yesler Terrace, Seattle, King County, Washington, 98134, United States",Localizado
+Atlanta Stadium (Mercedes-Benz Stadium),Atlanta,USA,33.7554123,-84.4008493,way,536744534,"Mercedes-Benz Stadium, 1414, Andrew Young International Boulevard, Atlanta, Fulton County, Georgia, 30313, United States",Localizado
+San Francisco Bay Area Stadium (Levi's Stadium),Santa Clara,USA,37.4029867,-121.9696489,way,296503400,"Levi’s Stadium, 4900, Marie P. DeBartolo Way, Agnew, Santa Clara, Santa Clara County, California, 95054, United States",Localizado
+Houston Stadium (NRG Stadium),Houston,USA,29.6848581,-95.4108015,way,119422708,"Reliant Stadium, 1, Kirby Drive, Houston, Harris County, Texas, 77054, United States",Localizado
+Kansas City Stadium (Arrowhead Stadium),Kansas City,USA,39.0489358,-94.4839993,way,65960012,"Arrowhead Stadium, 1, Arrowhead Drive, Kansas City, Jackson County, Missouri, 64129, United States",Localizado
+Miami Stadium (Hard Rock Stadium),Miami Gardens,USA,25.9579032,-80.2388497,way,171419981,"Hard Rock Stadium, 347, Don Shula Drive, Lake Lucerne, Miami Gardens, Miami-Dade County, Florida, 33056, United States",Localizado
+Dallas Stadium (AT&T Stadium),Arlington,USA,32.7478503,-97.0928337,way,47086748,"AT&T Stadium, 1, AT&T Way, Arlington, Tarrant County, Texas, 76011, United States",Localizado
+Monterrey Stadium (Estadio BBVA),Guadalupe,MEX,25.6691106,-100.2444506,way,346397099,"Estadio BBVA, Avenida Pablo Livas, La Quinta, Guadalupe, Nuevo León, 67176, México",Localizado
+Vancouver Stadium (BC Place),Vancouver,CAN,49.2766905,-123.1120062,way,24705904,"BC Place, 777, Pacific Boulevard, Downtown, Vancouver, Metro Vancouver Regional District, British Columbia, V6B 6G2, Canada",Localizado
