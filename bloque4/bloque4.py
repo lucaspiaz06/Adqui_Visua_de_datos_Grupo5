@@ -18,6 +18,7 @@ import os
 import re
 import time
 import unicodedata
+import zipfile
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -207,17 +208,44 @@ def descargar_futbol(cache, temporada_mundial, temporada_ligas, max_consultas, m
             tareas.append(("teams", {"league": liga, "season": temporada}, False))
         tareas.append(("players", {"league": liga, "season": temporada}, True))
     incidencias = []
+    perfiles_disponibles = False
     try:
         for recurso, parametros, paginado in tareas:
             try:
                 if paginado:
                     for _ in api.paginas(recurso, parametros, max_paginas):
                         pass
+                    if recurso == "players/profiles":
+                        perfiles_disponibles = True
                 else:
                     api.consultar(recurso, parametros)
             except ErrorFootball as error:
                 incidencias.append({"recurso": recurso, "parametros": parametros, "motivo": str(error)})
                 print(f"Sin completar {recurso} {parametros}: {error}")
+        if perfiles_disponibles:
+            jugadores, _ = datos_mundial(BASE / "datos")
+            personas, _ = catalogo_api(cache, temporada_mundial, temporada_ligas)
+            identificados = set(personas.loc[personas.fecha_nacimiento.notna(), "clave_nombre"])
+            # Alternar selecciones evita gastar toda la cuota en la primera del
+            # Excel. La semilla fija permite repetir el mismo orden de consultas.
+            pendientes = jugadores.sample(frac=1, random_state=2026).copy()
+            pendientes["turno"] = pendientes.groupby("seleccion_nacional").cumcount()
+            pendientes = pendientes.sort_values(["turno", "seleccion_nacional"])
+            apellidos = set()
+            for jugador in pendientes.to_dict("records"):
+                nombre = normalizar(jugador["nombre_jugador"])
+                apellido = nombre.split()[-1] if nombre else ""
+                if nombre in identificados or len(apellido) < 4 or apellido in apellidos:
+                    continue
+                apellidos.add(apellido)
+                try:
+                    # Una búsqueda puede devolver varios mundialistas homónimos;
+                    # la identificación se revisa después, nunca por apellido solo.
+                    for _ in api.paginas("players/profiles", {"search": apellido}, max_paginas):
+                        pass
+                except ErrorFootball as error:
+                    incidencias.append({"recurso": "players/profiles", "parametros": {"search": apellido}, "motivo": str(error)})
+                    break
     except LimiteConsultas as error:
         incidencias.append({"motivo": str(error)})
         print(str(error))
@@ -467,6 +495,25 @@ def exportar_resultados():
     return tabla
 
 
+def preparar_datos(max_consultas=90, max_paginas=3):
+    """El propietario ejecuta las peticiones sin compartir su credencial."""
+    if not obtener_clave():
+        configurar_clave()
+    descargar_futbol(BASE / "cache/futbol", 2026, 2025, max_consultas, max_paginas)
+    exportar_resultados()
+    destino = BASE / "datos_api_grupo5.zip"
+    archivos = sorted((BASE / "cache/futbol").glob("*.json")) + sorted((BASE / "resultados").glob("*.csv"))
+    clave = obtener_clave().encode()
+    # Lista permitida: solo respuestas y tablas, nunca .env ni carpetas completas.
+    for archivo in archivos:
+        if clave and clave in archivo.read_bytes():
+            raise ValueError("Una respuesta incluye la credencial. No se crea el ZIP; revisa ese archivo localmente.")
+    with zipfile.ZipFile(destino, "w", zipfile.ZIP_DEFLATED) as paquete:
+        for archivo in archivos:
+            paquete.write(archivo, archivo.relative_to(BASE))
+    print(f"Archivo de datos preparado: {destino.name}. Contiene respuestas y tablas; no contiene la clave.")
+
+
 def dashboard():
     import streamlit as st
     st.set_page_config(page_title="Mundial 2026 · Grupo 5", layout="wide")
@@ -584,19 +631,20 @@ def main():
     argumentos.add_argument("--futbol", action="store_true", help="Descargar perfiles y ligas de API-Football")
     argumentos.add_argument("--configurar-clave", action="store_true", help="Introducir la clave localmente sin mostrarla")
     argumentos.add_argument("--exportar", action="store_true", help="Guardar tablas usando la caché, sin consultar APIs")
+    argumentos.add_argument("--preparar-datos", action="store_true", help="Consultar localmente y preparar un ZIP sin la clave")
     argumentos.add_argument("--max-consultas", type=int, default=90)
     argumentos.add_argument("--max-paginas", type=int, default=3, help="Páginas por consulta; el plan gratuito puede limitar a tres")
     opciones = argumentos.parse_args()
+    if not 1 <= opciones.max_consultas <= 100 or opciones.max_paginas < 1:
+        argumentos.error("--max-consultas debe estar entre 1 y 100 y --max-paginas debe ser al menos 1.")
     if opciones.configurar_clave:
         configurar_clave()
     elif opciones.estadios:
         resultado = geocodificar_estadios(opciones.estadios, BASE / "cache", BASE / "resultados/estadios_coordenadas.csv")
         print(f"Localizados {resultado['latitud'].notna().sum()} de {len(resultado)} estadios.")
+    elif opciones.preparar_datos:
+        preparar_datos(opciones.max_consultas, opciones.max_paginas)
     elif opciones.futbol:
-        if not 1 <= opciones.max_consultas <= 100:
-            argumentos.error("--max-consultas debe estar entre 1 y 100.")
-        if opciones.max_paginas < 1:
-            argumentos.error("--max-paginas debe ser al menos 1.")
         descargar_futbol(BASE / "cache/futbol", 2026, 2025,
                         opciones.max_consultas, opciones.max_paginas)
         exportar_resultados()

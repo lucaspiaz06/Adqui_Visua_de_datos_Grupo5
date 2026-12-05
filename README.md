@@ -66,6 +66,16 @@ python bloque4.py --configurar-clave
 La entrada es oculta y se guarda en `.env`, excluido de Git. También se admite la
 variable de entorno `API_FOOTBALL_KEY`. No escribir la clave en el código ni en el chat.
 
+Para realizar toda la consulta en vuestro equipo y preparar un archivo de datos
+que se pueda revisar sin compartir la clave, desde la raíz del proyecto:
+
+```powershell
+python bloque4/bloque4.py --preparar-datos
+```
+
+Si falta la clave, se pide con entrada oculta. Al finalizar aparece
+`bloque4/datos_api_grupo5.zip`, con los JSON y las tablas, sin `.env`.
+
 ```powershell
 python bloque4.py --futbol --max-consultas 90
 ```
@@ -80,6 +90,9 @@ es por ejecución y no sustituye la cuota real que imponga el proveedor. Se leen
 hasta tres páginas por consulta para respetar la restricción del plan gratuito;
 `estado_extraccion.json` indica cuántas faltan. Una consulta no permitida no impide
 analizar otras respuestas válidas. Aumentar `--max-paginas` solo si el plan lo permite.
+Con la cuota restante se buscan apellidos de jugadores aún sin correspondencia,
+alternando selecciones. Una búsqueda puede aportar varios perfiles. No se asigna
+una identidad por apellido solamente; la unión se revisa con el nombre completo.
 
 **Limitación comprobada en la documentación del proveedor:** el plan gratuito
 de API-Football en 2026 permite temporadas 2022–2024. Las consultas de estadísticas

@@ -29,6 +29,13 @@ su representatividad. No es necesario inventar ni completar el 100 % de registro
   se comparten con las consultas que se hagan desde el panel del proveedor.
 - Una competición no cubierta no cancela las respuestas válidas de las demás.
   Al alcanzar cuota se conserva lo obtenido y se generan resultados parciales.
+- Con la cuota restante se buscan apellidos de jugadores pendientes, alternando
+  selecciones con orden reproducible. Una búsqueda puede devolver varios perfiles.
+  El apellido no basta para asignar fechas: la unión exige identidad contrastada.
+
+Para extraer sin compartir la clave, `--preparar-datos` solicita la credencial
+localmente y genera un ZIP de respuestas JSON y tablas CSV. Su lista de archivos
+admitidos excluye `.env`; se comprueba que la clave no aparece en los contenidos.
 
 Documentación oficial:
 

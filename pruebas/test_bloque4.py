@@ -4,6 +4,7 @@ import importlib.util
 import json
 import tempfile
 import unittest
+import zipfile
 from pathlib import Path
 from unittest.mock import Mock, patch
 
@@ -128,6 +129,38 @@ class PruebasBloque4(unittest.TestCase):
         figura = b4.grafico_historico(ejemplo)
         self.assertAlmostEqual(figura.data[0].y[-1], 50)
         self.assertAlmostEqual(figura.data[0].error_y.array[-1], 100/6)
+
+    def test_una_temporada_rechazada_no_cancela_otras_ligas(self):
+        api = Mock(consultas=0, paginacion=[])
+        def paginas(recurso, parametros, max_paginas):
+            if recurso == "players" and parametros["league"] == 1:
+                raise b4.ErrorFootball("Temporada no incluida")
+            return iter([])
+        api.paginas.side_effect = paginas
+        vacios = pd.DataFrame(columns=["nombre_jugador", "seleccion_nacional", "club_jugador"])
+        with tempfile.TemporaryDirectory() as tmp, patch.object(b4, "ClienteFootball", return_value=api), \
+             patch.object(b4, "obtener_clave", return_value="CLAVE_DE_PRUEBA"), \
+             patch.object(b4, "datos_mundial", return_value=(vacios, None)):
+            b4.descargar_futbol(Path(tmp), 2026, 2025, 90)
+            estado = b4.leer_json(Path(tmp) / "estado_extraccion.json", {})
+        self.assertEqual(len(estado["incidencias"]), 1)
+        self.assertEqual(api.consultar.call_count, 5)
+        self.assertEqual({c.args[1]["league"] for c in api.consultar.call_args_list}, set(b4.LIGAS))
+
+    def test_paquete_local_excluye_credencial(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            carpeta = Path(tmp)
+            (carpeta / ".env").write_text("API_FOOTBALL_KEY=CLAVE_SOLO_DE_PRUEBA")
+            b4.guardar_json(carpeta / "cache/futbol/respuesta.json", {"response": []})
+            (carpeta / "resultados").mkdir()
+            (carpeta / "resultados/tabla.csv").write_text("nombre,valor\nejemplo,1\n")
+            with patch.object(b4, "BASE", carpeta), patch.object(b4, "obtener_clave", return_value="CLAVE_SOLO_DE_PRUEBA"), \
+                 patch.object(b4, "descargar_futbol"), patch.object(b4, "exportar_resultados"):
+                b4.preparar_datos()
+            with zipfile.ZipFile(carpeta / "datos_api_grupo5.zip") as paquete:
+                self.assertEqual(set(paquete.namelist()), {"cache/futbol/respuesta.json", "resultados/tabla.csv"})
+                for nombre in paquete.namelist():
+                    self.assertNotIn(b"CLAVE_SOLO_DE_PRUEBA", paquete.read(nombre))
 
     def test_osm_reutiliza_cache_sin_consultas(self):
         with tempfile.TemporaryDirectory() as tmp:
