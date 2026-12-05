@@ -1,0 +1,4515 @@
+{
+  "fecha_utc": "2026-12-05T18:56:46.193300+00:00",
+  "recurso": "players",
+  "parametros": {
+    "team": 2,
+    "season": 2024,
+    "page": 1
+  },
+  "datos": {
+    "get": "players",
+    "parameters": {
+      "team": "2",
+      "season": "2024",
+      "page": 1
+    },
+    "errors": [],
+    "results": 20,
+    "paging": {
+      "current": 1,
+      "total": 3
+    },
+    "response": [
+      {
+        "player": {
+          "id": 33,
+          "name": "L. Hernández",
+          "firstname": "Lucas François Bernard",
+          "lastname": "Hernández",
+          "age": 29,
+          "birth": {
+            "date": "1996-02-14",
+            "place": "Marseille",
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": "184",
+          "weight": "79",
+          "injured": false,
+          "photo": "https://media.api-sports.io/football/players/33.png"
+        },
+        "statistics": [
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 10,
+              "name": "Friendlies",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/10.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 1,
+              "lineups": 1,
+              "minutes": 61,
+              "number": null,
+              "position": "Defender",
+              "rating": "7.200000",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 0,
+              "out": 1,
+              "bench": 1
+            },
+            "shots": {
+              "total": null,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": null,
+              "saves": null
+            },
+            "passes": {
+              "total": 44,
+              "key": 1,
+              "accuracy": null
+            },
+            "tackles": {
+              "total": 2,
+              "blocks": null,
+              "interceptions": null
+            },
+            "duels": {
+              "total": 6,
+              "won": 5
+            },
+            "dribbles": {
+              "attempts": 3,
+              "success": 2,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 1,
+              "committed": null
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 5,
+              "name": "UEFA Nations League",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/5.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 1,
+              "lineups": 1,
+              "minutes": 114,
+              "number": 21,
+              "position": "Defender",
+              "rating": "6.85",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 0,
+              "out": 0,
+              "bench": 0
+            },
+            "shots": {
+              "total": null,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 48,
+              "key": null,
+              "accuracy": 85
+            },
+            "tackles": {
+              "total": 3,
+              "blocks": null,
+              "interceptions": 1
+            },
+            "duels": {
+              "total": 7,
+              "won": 5
+            },
+            "dribbles": {
+              "attempts": null,
+              "success": null,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 1,
+              "committed": 1
+            },
+            "cards": {
+              "yellow": 1,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 32,
+              "name": "World Cup - Qualification Europe",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/32.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 1,
+              "lineups": 1,
+              "minutes": 90,
+              "number": 21,
+              "position": "Defender",
+              "rating": "6.6",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 0,
+              "out": 0,
+              "bench": 5
+            },
+            "shots": {
+              "total": null,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 70,
+              "key": null,
+              "accuracy": 95
+            },
+            "tackles": {
+              "total": null,
+              "blocks": null,
+              "interceptions": null
+            },
+            "duels": {
+              "total": 6,
+              "won": 3
+            },
+            "dribbles": {
+              "attempts": 1,
+              "success": 1,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 2,
+              "committed": 1
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          }
+        ]
+      },
+      {
+        "player": {
+          "id": 56,
+          "name": "A. Griezmann",
+          "firstname": "Antoine",
+          "lastname": "Griezmann",
+          "age": 34,
+          "birth": {
+            "date": "1991-03-21",
+            "place": "Mâcon",
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": "176",
+          "weight": "73",
+          "injured": false,
+          "photo": "https://media.api-sports.io/football/players/56.png"
+        },
+        "statistics": [
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 10,
+              "name": "Friendlies",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/10.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 2,
+              "lineups": 2,
+              "minutes": 168,
+              "number": null,
+              "position": "Attacker",
+              "rating": "7.700000",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 0,
+              "out": 2,
+              "bench": 0
+            },
+            "shots": {
+              "total": 2,
+              "on": 1
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 24,
+              "key": 4,
+              "accuracy": null
+            },
+            "tackles": {
+              "total": 4,
+              "blocks": null,
+              "interceptions": null
+            },
+            "duels": {
+              "total": 9,
+              "won": 6
+            },
+            "dribbles": {
+              "attempts": 3,
+              "success": 2,
+              "past": null
+            },
+            "fouls": {
+              "drawn": null,
+              "committed": null
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 4,
+              "name": "Euro Championship",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/4.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 6,
+              "lineups": 4,
+              "minutes": 393,
+              "number": 7,
+              "position": "Midfielder",
+              "rating": "6.98",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 2,
+              "out": 2,
+              "bench": 2
+            },
+            "shots": {
+              "total": 7,
+              "on": 4
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 166,
+              "key": 9,
+              "accuracy": null
+            },
+            "tackles": {
+              "total": 5,
+              "blocks": null,
+              "interceptions": 1
+            },
+            "duels": {
+              "total": 26,
+              "won": 14
+            },
+            "dribbles": {
+              "attempts": 2,
+              "success": 2,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 6,
+              "committed": 2
+            },
+            "cards": {
+              "yellow": 1,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 5,
+              "name": "UEFA Nations League",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/5.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 2,
+              "lineups": 1,
+              "minutes": 88,
+              "number": 7,
+              "position": "Midfielder",
+              "rating": "6.85",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 1,
+              "out": 1,
+              "bench": 1
+            },
+            "shots": {
+              "total": 2,
+              "on": 1
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 43,
+              "key": 2,
+              "accuracy": 86
+            },
+            "tackles": {
+              "total": 2,
+              "blocks": null,
+              "interceptions": null
+            },
+            "duels": {
+              "total": 7,
+              "won": 3
+            },
+            "dribbles": {
+              "attempts": null,
+              "success": null,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 1,
+              "committed": 1
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          }
+        ]
+      },
+      {
+        "player": {
+          "id": 116,
+          "name": "K. Thuram",
+          "firstname": "Khéphren",
+          "lastname": "Thuram-Ulien",
+          "age": 24,
+          "birth": {
+            "date": "2001-03-26",
+            "place": "Reggio Emilia",
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": "192",
+          "weight": "80",
+          "injured": false,
+          "photo": "https://media.api-sports.io/football/players/116.png"
+        },
+        "statistics": [
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 10,
+              "name": "Friendlies",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/10.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 0,
+              "lineups": 0,
+              "minutes": 0,
+              "number": null,
+              "position": "Midfielder",
+              "rating": null,
+              "captain": false
+            },
+            "substitutes": {
+              "in": 0,
+              "out": 0,
+              "bench": 0
+            },
+            "shots": {
+              "total": null,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": null,
+              "assists": null,
+              "saves": null
+            },
+            "passes": {
+              "total": null,
+              "key": null,
+              "accuracy": null
+            },
+            "tackles": {
+              "total": null,
+              "blocks": null,
+              "interceptions": null
+            },
+            "duels": {
+              "total": null,
+              "won": null
+            },
+            "dribbles": {
+              "attempts": null,
+              "success": null,
+              "past": null
+            },
+            "fouls": {
+              "drawn": null,
+              "committed": null
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": null,
+              "missed": null,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 32,
+              "name": "World Cup - Qualification Europe",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/32.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 3,
+              "lineups": 2,
+              "minutes": 195,
+              "number": 6,
+              "position": "Midfielder",
+              "rating": "7.6",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 1,
+              "out": 0,
+              "bench": 4
+            },
+            "shots": {
+              "total": 4,
+              "on": 3
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 189,
+              "key": 2,
+              "accuracy": 88
+            },
+            "tackles": {
+              "total": 5,
+              "blocks": null,
+              "interceptions": 1
+            },
+            "duels": {
+              "total": 31,
+              "won": 23
+            },
+            "dribbles": {
+              "attempts": 2,
+              "success": 2,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 3,
+              "committed": 5
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          }
+        ]
+      },
+      {
+        "player": {
+          "id": 133,
+          "name": "C. Lenglet",
+          "firstname": "Clément Nicolas Laurent",
+          "lastname": "Lenglet",
+          "age": 31,
+          "birth": {
+            "date": "1995-06-17",
+            "place": "Beauvais",
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": "186",
+          "weight": "81",
+          "injured": false,
+          "photo": "https://media.api-sports.io/football/players/133.png"
+        },
+        "statistics": [
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 5,
+              "name": "UEFA Nations League",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/5.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 1,
+              "lineups": null,
+              "minutes": null,
+              "number": null,
+              "position": "Defender",
+              "rating": null,
+              "captain": false
+            },
+            "substitutes": {
+              "in": null,
+              "out": null,
+              "bench": null
+            },
+            "shots": {
+              "total": null,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": null,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": null,
+              "key": null,
+              "accuracy": null
+            },
+            "tackles": {
+              "total": null,
+              "blocks": null,
+              "interceptions": null
+            },
+            "duels": {
+              "total": null,
+              "won": null
+            },
+            "dribbles": {
+              "attempts": null,
+              "success": null,
+              "past": null
+            },
+            "fouls": {
+              "drawn": null,
+              "committed": null
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": null,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": null,
+              "missed": null,
+              "saved": null
+            }
+          }
+        ]
+      },
+      {
+        "player": {
+          "id": 138,
+          "name": "J. Todibo",
+          "firstname": "Jean-Clair Dimitri Roger",
+          "lastname": "Todibo",
+          "age": 26,
+          "birth": {
+            "date": "1999-12-30",
+            "place": "Cayenne",
+            "country": "French Guiana"
+          },
+          "nationality": "France",
+          "height": "192",
+          "weight": "88",
+          "injured": false,
+          "photo": "https://media.api-sports.io/football/players/138.png"
+        },
+        "statistics": [
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 10,
+              "name": "Friendlies",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/10.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 0,
+              "lineups": 0,
+              "minutes": 0,
+              "number": null,
+              "position": "Defender",
+              "rating": null,
+              "captain": false
+            },
+            "substitutes": {
+              "in": 0,
+              "out": 0,
+              "bench": 0
+            },
+            "shots": {
+              "total": null,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": null,
+              "assists": null,
+              "saves": null
+            },
+            "passes": {
+              "total": null,
+              "key": null,
+              "accuracy": null
+            },
+            "tackles": {
+              "total": null,
+              "blocks": null,
+              "interceptions": null
+            },
+            "duels": {
+              "total": null,
+              "won": null
+            },
+            "dribbles": {
+              "attempts": null,
+              "success": null,
+              "past": null
+            },
+            "fouls": {
+              "drawn": null,
+              "committed": null
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": null,
+              "missed": null,
+              "saved": null
+            }
+          }
+        ]
+      },
+      {
+        "player": {
+          "id": 153,
+          "name": "O. Dembélé",
+          "firstname": "Masour Ousmane",
+          "lastname": "Dembélé",
+          "age": 28,
+          "birth": {
+            "date": "1997-05-15",
+            "place": "Vernon",
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": "178",
+          "weight": "67",
+          "injured": false,
+          "photo": "https://media.api-sports.io/football/players/153.png"
+        },
+        "statistics": [
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 10,
+              "name": "Friendlies",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/10.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 2,
+              "lineups": 2,
+              "minutes": 157,
+              "number": null,
+              "position": "Attacker",
+              "rating": "7.050000",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 0,
+              "out": 2,
+              "bench": 2
+            },
+            "shots": {
+              "total": 2,
+              "on": 1
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 46,
+              "key": 4,
+              "accuracy": null
+            },
+            "tackles": {
+              "total": 5,
+              "blocks": null,
+              "interceptions": 1
+            },
+            "duels": {
+              "total": 35,
+              "won": 18
+            },
+            "dribbles": {
+              "attempts": 19,
+              "success": 7,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 5,
+              "committed": 1
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 4,
+              "name": "Euro Championship",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/4.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 5,
+              "lineups": 4,
+              "minutes": 364,
+              "number": 11,
+              "position": "Midfielder",
+              "rating": "7.64",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 1,
+              "out": 4,
+              "bench": 2
+            },
+            "shots": {
+              "total": 5,
+              "on": 1
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 138,
+              "key": 14,
+              "accuracy": null
+            },
+            "tackles": {
+              "total": 8,
+              "blocks": null,
+              "interceptions": 1
+            },
+            "duels": {
+              "total": 53,
+              "won": 33
+            },
+            "dribbles": {
+              "attempts": 26,
+              "success": 15,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 7,
+              "committed": 7
+            },
+            "cards": {
+              "yellow": 1,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": 1,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 5,
+              "name": "UEFA Nations League",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/5.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 6,
+              "lineups": 5,
+              "minutes": 540,
+              "number": 11,
+              "position": "Attacker",
+              "rating": "7.44",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 1,
+              "out": 4,
+              "bench": 1
+            },
+            "shots": {
+              "total": 17,
+              "on": 8
+            },
+            "goals": {
+              "total": 2,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 256,
+              "key": 19,
+              "accuracy": 82
+            },
+            "tackles": {
+              "total": 6,
+              "blocks": null,
+              "interceptions": 3
+            },
+            "duels": {
+              "total": 54,
+              "won": 22
+            },
+            "dribbles": {
+              "attempts": 19,
+              "success": 7,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 7,
+              "committed": 5
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 32,
+              "name": "World Cup - Qualification Europe",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/32.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 1,
+              "lineups": 0,
+              "minutes": 36,
+              "number": 7,
+              "position": "Attacker",
+              "rating": "6.2",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 1,
+              "out": 0,
+              "bench": 1
+            },
+            "shots": {
+              "total": 2,
+              "on": 1
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 9,
+              "key": null,
+              "accuracy": 77
+            },
+            "tackles": {
+              "total": null,
+              "blocks": null,
+              "interceptions": null
+            },
+            "duels": {
+              "total": 2,
+              "won": null
+            },
+            "dribbles": {
+              "attempts": 2,
+              "success": null,
+              "past": null
+            },
+            "fouls": {
+              "drawn": null,
+              "committed": null
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          }
+        ]
+      },
+      {
+        "player": {
+          "id": 253,
+          "name": "A. Areola",
+          "firstname": "Alphonse Francis",
+          "lastname": "Areola",
+          "age": 32,
+          "birth": {
+            "date": "1993-02-27",
+            "place": "Paris",
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": "195",
+          "weight": "94",
+          "injured": false,
+          "photo": "https://media.api-sports.io/football/players/253.png"
+        },
+        "statistics": [
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 10,
+              "name": "Friendlies",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/10.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 0,
+              "lineups": 0,
+              "minutes": 0,
+              "number": null,
+              "position": "Goalkeeper",
+              "rating": null,
+              "captain": false
+            },
+            "substitutes": {
+              "in": 0,
+              "out": 0,
+              "bench": 4
+            },
+            "shots": {
+              "total": null,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": null,
+              "saves": null
+            },
+            "passes": {
+              "total": null,
+              "key": null,
+              "accuracy": null
+            },
+            "tackles": {
+              "total": null,
+              "blocks": null,
+              "interceptions": null
+            },
+            "duels": {
+              "total": null,
+              "won": null
+            },
+            "dribbles": {
+              "attempts": null,
+              "success": null,
+              "past": null
+            },
+            "fouls": {
+              "drawn": null,
+              "committed": null
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": 0
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 4,
+              "name": "Euro Championship",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/4.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 0,
+              "lineups": 0,
+              "minutes": null,
+              "number": 23,
+              "position": "Goalkeeper",
+              "rating": null,
+              "captain": false
+            },
+            "substitutes": {
+              "in": 0,
+              "out": 0,
+              "bench": 6
+            },
+            "shots": {
+              "total": null,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": null,
+              "key": null,
+              "accuracy": null
+            },
+            "tackles": {
+              "total": null,
+              "blocks": null,
+              "interceptions": null
+            },
+            "duels": {
+              "total": null,
+              "won": null
+            },
+            "dribbles": {
+              "attempts": null,
+              "success": null,
+              "past": null
+            },
+            "fouls": {
+              "drawn": null,
+              "committed": null
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 5,
+              "name": "UEFA Nations League",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/5.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 0,
+              "lineups": 0,
+              "minutes": null,
+              "number": 23,
+              "position": "Goalkeeper",
+              "rating": null,
+              "captain": false
+            },
+            "substitutes": {
+              "in": 0,
+              "out": 0,
+              "bench": 4
+            },
+            "shots": {
+              "total": null,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": null,
+              "key": null,
+              "accuracy": null
+            },
+            "tackles": {
+              "total": null,
+              "blocks": null,
+              "interceptions": null
+            },
+            "duels": {
+              "total": null,
+              "won": null
+            },
+            "dribbles": {
+              "attempts": null,
+              "success": null,
+              "past": null
+            },
+            "fouls": {
+              "drawn": null,
+              "committed": null
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          }
+        ]
+      },
+      {
+        "player": {
+          "id": 269,
+          "name": "C. Nkunku",
+          "firstname": "Christopher Alan",
+          "lastname": "Nkunku",
+          "age": 28,
+          "birth": {
+            "date": "1997-11-14",
+            "place": "Lagny-sur-Marne",
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": "178",
+          "weight": "68",
+          "injured": false,
+          "photo": "https://media.api-sports.io/football/players/269.png"
+        },
+        "statistics": [
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 5,
+              "name": "UEFA Nations League",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/5.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 4,
+              "lineups": 2,
+              "minutes": 202,
+              "number": 10,
+              "position": "Midfielder",
+              "rating": "6.83",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 2,
+              "out": 1,
+              "bench": 2
+            },
+            "shots": {
+              "total": 4,
+              "on": 3
+            },
+            "goals": {
+              "total": 1,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 101,
+              "key": 2,
+              "accuracy": 94
+            },
+            "tackles": {
+              "total": 1,
+              "blocks": null,
+              "interceptions": null
+            },
+            "duels": {
+              "total": 17,
+              "won": 4
+            },
+            "dribbles": {
+              "attempts": 2,
+              "success": 1,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 2,
+              "committed": 3
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 32,
+              "name": "World Cup - Qualification Europe",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/32.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 4,
+              "lineups": 2,
+              "minutes": 148,
+              "number": 18,
+              "position": "Attacker",
+              "rating": "7.13",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 2,
+              "out": 2,
+              "bench": 2
+            },
+            "shots": {
+              "total": 7,
+              "on": 3
+            },
+            "goals": {
+              "total": 1,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 102,
+              "key": 2,
+              "accuracy": 89
+            },
+            "tackles": {
+              "total": null,
+              "blocks": null,
+              "interceptions": 2
+            },
+            "duels": {
+              "total": 18,
+              "won": 11
+            },
+            "dribbles": {
+              "attempts": 3,
+              "success": 2,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 4,
+              "committed": 2
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          }
+        ]
+      },
+      {
+        "player": {
+          "id": 272,
+          "name": "A. Rabiot",
+          "firstname": "Adrien Thibault Marie",
+          "lastname": "Rabiot-Provost",
+          "age": 30,
+          "birth": {
+            "date": "1995-04-03",
+            "place": "Saint-Maurice",
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": "188",
+          "weight": "72",
+          "injured": false,
+          "photo": "https://media.api-sports.io/football/players/272.png"
+        },
+        "statistics": [
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 10,
+              "name": "Friendlies",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/10.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 1,
+              "lineups": 1,
+              "minutes": 90,
+              "number": null,
+              "position": "Midfielder",
+              "rating": "7.300000",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 0,
+              "out": 0,
+              "bench": 3
+            },
+            "shots": {
+              "total": 2,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": null,
+              "saves": null
+            },
+            "passes": {
+              "total": 40,
+              "key": null,
+              "accuracy": null
+            },
+            "tackles": {
+              "total": 4,
+              "blocks": 1,
+              "interceptions": 3
+            },
+            "duels": {
+              "total": 8,
+              "won": 6
+            },
+            "dribbles": {
+              "attempts": null,
+              "success": null,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 1,
+              "committed": 1
+            },
+            "cards": {
+              "yellow": 1,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 4,
+              "name": "Euro Championship",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/4.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 5,
+              "lineups": 5,
+              "minutes": 374,
+              "number": 14,
+              "position": "Midfielder",
+              "rating": "7.2",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 0,
+              "out": 3,
+              "bench": 0
+            },
+            "shots": {
+              "total": 3,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 230,
+              "key": 10,
+              "accuracy": 42
+            },
+            "tackles": {
+              "total": 9,
+              "blocks": null,
+              "interceptions": 1
+            },
+            "duels": {
+              "total": 36,
+              "won": 21
+            },
+            "dribbles": {
+              "attempts": 7,
+              "success": 5,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 5,
+              "committed": 5
+            },
+            "cards": {
+              "yellow": 2,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 5,
+              "name": "UEFA Nations League",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/5.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 4,
+              "lineups": 3,
+              "minutes": 359,
+              "number": 14,
+              "position": "Midfielder",
+              "rating": "7.4",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 1,
+              "out": 1,
+              "bench": 2
+            },
+            "shots": {
+              "total": 3,
+              "on": 2
+            },
+            "goals": {
+              "total": 2,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 188,
+              "key": null,
+              "accuracy": 83
+            },
+            "tackles": {
+              "total": 7,
+              "blocks": 1,
+              "interceptions": 5
+            },
+            "duels": {
+              "total": 50,
+              "won": 34
+            },
+            "dribbles": {
+              "attempts": 7,
+              "success": 5,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 9,
+              "committed": 4
+            },
+            "cards": {
+              "yellow": 1,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": 1,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 32,
+              "name": "World Cup - Qualification Europe",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/32.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 3,
+              "lineups": 1,
+              "minutes": 104,
+              "number": 14,
+              "position": "Midfielder",
+              "rating": "7.2",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 2,
+              "out": 1,
+              "bench": 3
+            },
+            "shots": {
+              "total": 3,
+              "on": 1
+            },
+            "goals": {
+              "total": 1,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 74,
+              "key": 4,
+              "accuracy": 86
+            },
+            "tackles": {
+              "total": 4,
+              "blocks": null,
+              "interceptions": 1
+            },
+            "duels": {
+              "total": 26,
+              "won": 14
+            },
+            "dribbles": {
+              "attempts": 2,
+              "success": 2,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 3,
+              "committed": 2
+            },
+            "cards": {
+              "yellow": 1,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          }
+        ]
+      },
+      {
+        "player": {
+          "id": 277,
+          "name": "M. Diaby",
+          "firstname": "Moussa",
+          "lastname": "Diaby",
+          "age": 26,
+          "birth": {
+            "date": "1999-07-07",
+            "place": "Paris",
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": "170",
+          "weight": "68",
+          "injured": false,
+          "photo": "https://media.api-sports.io/football/players/277.png"
+        },
+        "statistics": [
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 10,
+              "name": "Friendlies",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/10.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 1,
+              "lineups": 0,
+              "minutes": 7,
+              "number": null,
+              "position": "Attacker",
+              "rating": null,
+              "captain": false
+            },
+            "substitutes": {
+              "in": 1,
+              "out": 0,
+              "bench": 2
+            },
+            "shots": {
+              "total": null,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": null,
+              "saves": null
+            },
+            "passes": {
+              "total": null,
+              "key": null,
+              "accuracy": null
+            },
+            "tackles": {
+              "total": null,
+              "blocks": null,
+              "interceptions": null
+            },
+            "duels": {
+              "total": null,
+              "won": null
+            },
+            "dribbles": {
+              "attempts": null,
+              "success": null,
+              "past": null
+            },
+            "fouls": {
+              "drawn": null,
+              "committed": null
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          }
+        ]
+      },
+      {
+        "player": {
+          "id": 278,
+          "name": "Kylian Mbappé",
+          "firstname": "Kylian",
+          "lastname": "Mbappé Lottin",
+          "age": 27,
+          "birth": {
+            "date": "1998-12-20",
+            "place": "Paris",
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": "178",
+          "weight": "75",
+          "injured": false,
+          "photo": "https://media.api-sports.io/football/players/278.png"
+        },
+        "statistics": [
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 10,
+              "name": "Friendlies",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/10.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 4,
+              "lineups": 3,
+              "minutes": 286,
+              "number": null,
+              "position": "Attacker",
+              "rating": "6.550000",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 1,
+              "out": 0,
+              "bench": 1
+            },
+            "shots": {
+              "total": 4,
+              "on": 2
+            },
+            "goals": {
+              "total": 1,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 41,
+              "key": 1,
+              "accuracy": null
+            },
+            "tackles": {
+              "total": null,
+              "blocks": null,
+              "interceptions": null
+            },
+            "duels": {
+              "total": 14,
+              "won": 7
+            },
+            "dribbles": {
+              "attempts": 12,
+              "success": 6,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 1,
+              "committed": null
+            },
+            "cards": {
+              "yellow": 1,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 4,
+              "name": "Euro Championship",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/4.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 5,
+              "lineups": 5,
+              "minutes": 464,
+              "number": 10,
+              "position": "Attacker",
+              "rating": "7.38",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 0,
+              "out": 2,
+              "bench": 1
+            },
+            "shots": {
+              "total": 17,
+              "on": 9
+            },
+            "goals": {
+              "total": 1,
+              "conceded": 0,
+              "assists": 1,
+              "saves": null
+            },
+            "passes": {
+              "total": 172,
+              "key": 3,
+              "accuracy": null
+            },
+            "tackles": {
+              "total": 1,
+              "blocks": 1,
+              "interceptions": null
+            },
+            "duels": {
+              "total": 49,
+              "won": 26
+            },
+            "dribbles": {
+              "attempts": 32,
+              "success": 17,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 6,
+              "committed": 1
+            },
+            "cards": {
+              "yellow": 1,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 1,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 5,
+              "name": "UEFA Nations League",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/5.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 5,
+              "lineups": 4,
+              "minutes": 509,
+              "number": 10,
+              "position": "Attacker",
+              "rating": "7.77",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 1,
+              "out": 0,
+              "bench": 1
+            },
+            "shots": {
+              "total": 27,
+              "on": 16
+            },
+            "goals": {
+              "total": 2,
+              "conceded": 0,
+              "assists": 2,
+              "saves": null
+            },
+            "passes": {
+              "total": 226,
+              "key": 12,
+              "accuracy": 84
+            },
+            "tackles": {
+              "total": 1,
+              "blocks": null,
+              "interceptions": null
+            },
+            "duels": {
+              "total": 54,
+              "won": 22
+            },
+            "dribbles": {
+              "attempts": 29,
+              "success": 13,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 8,
+              "committed": 3
+            },
+            "cards": {
+              "yellow": 1,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": 1,
+              "commited": null,
+              "scored": 1,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 32,
+              "name": "World Cup - Qualification Europe",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/32.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 4,
+              "lineups": 4,
+              "minutes": 353,
+              "number": 10,
+              "position": "Attacker",
+              "rating": "8.38",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 0,
+              "out": 1,
+              "bench": 0
+            },
+            "shots": {
+              "total": 20,
+              "on": 12
+            },
+            "goals": {
+              "total": 5,
+              "conceded": 0,
+              "assists": 3,
+              "saves": null
+            },
+            "passes": {
+              "total": 159,
+              "key": 11,
+              "accuracy": 86
+            },
+            "tackles": {
+              "total": 2,
+              "blocks": null,
+              "interceptions": 2
+            },
+            "duels": {
+              "total": 41,
+              "won": 17
+            },
+            "dribbles": {
+              "attempts": 26,
+              "success": 12,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 3,
+              "committed": 2
+            },
+            "cards": {
+              "yellow": 1,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 2,
+              "missed": 0,
+              "saved": null
+            }
+          }
+        ]
+      },
+      {
+        "player": {
+          "id": 508,
+          "name": "K. Coman",
+          "firstname": "Kingsley Junior",
+          "lastname": "Coman",
+          "age": 29,
+          "birth": {
+            "date": "1996-06-13",
+            "place": "Paris",
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": "181",
+          "weight": "76",
+          "injured": false,
+          "photo": "https://media.api-sports.io/football/players/508.png"
+        },
+        "statistics": [
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 10,
+              "name": "Friendlies",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/10.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 1,
+              "lineups": 0,
+              "minutes": 16,
+              "number": null,
+              "position": "Attacker",
+              "rating": "6.900000",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 1,
+              "out": 0,
+              "bench": 2
+            },
+            "shots": {
+              "total": null,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 13,
+              "key": 1,
+              "accuracy": null
+            },
+            "tackles": {
+              "total": null,
+              "blocks": null,
+              "interceptions": null
+            },
+            "duels": {
+              "total": 4,
+              "won": 1
+            },
+            "dribbles": {
+              "attempts": 1,
+              "success": 1,
+              "past": null
+            },
+            "fouls": {
+              "drawn": null,
+              "committed": null
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 4,
+              "name": "Euro Championship",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/4.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 1,
+              "lineups": 0,
+              "minutes": 15,
+              "number": 20,
+              "position": "Attacker",
+              "rating": "6.3",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 1,
+              "out": 0,
+              "bench": 6
+            },
+            "shots": {
+              "total": null,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 10,
+              "key": null,
+              "accuracy": null
+            },
+            "tackles": {
+              "total": null,
+              "blocks": null,
+              "interceptions": null
+            },
+            "duels": {
+              "total": 1,
+              "won": null
+            },
+            "dribbles": {
+              "attempts": null,
+              "success": null,
+              "past": null
+            },
+            "fouls": {
+              "drawn": null,
+              "committed": null
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 5,
+              "name": "UEFA Nations League",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/5.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 1,
+              "lineups": 0,
+              "minutes": 20,
+              "number": 11,
+              "position": "Attacker",
+              "rating": "7.7",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 1,
+              "out": 0,
+              "bench": 2
+            },
+            "shots": {
+              "total": 1,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 14,
+              "key": 4,
+              "accuracy": 92
+            },
+            "tackles": {
+              "total": 1,
+              "blocks": null,
+              "interceptions": null
+            },
+            "duels": {
+              "total": 4,
+              "won": 2
+            },
+            "dribbles": {
+              "attempts": 2,
+              "success": 1,
+              "past": null
+            },
+            "fouls": {
+              "drawn": null,
+              "committed": 1
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 32,
+              "name": "World Cup - Qualification Europe",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/32.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 3,
+              "lineups": 1,
+              "minutes": 122,
+              "number": 7,
+              "position": "Attacker",
+              "rating": "6.87",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 2,
+              "out": 1,
+              "bench": 2
+            },
+            "shots": {
+              "total": 1,
+              "on": 1
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 59,
+              "key": 1,
+              "accuracy": 88
+            },
+            "tackles": {
+              "total": 1,
+              "blocks": null,
+              "interceptions": null
+            },
+            "duels": {
+              "total": 21,
+              "won": 11
+            },
+            "dribbles": {
+              "attempts": 9,
+              "success": 4,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 5,
+              "committed": null
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          }
+        ]
+      },
+      {
+        "player": {
+          "id": 653,
+          "name": "F. Mendy",
+          "firstname": "Ferland Sinna",
+          "lastname": "Mendy",
+          "age": 30,
+          "birth": {
+            "date": "1995-06-08",
+            "place": "Meulan-En-Yvelines",
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": "180",
+          "weight": "73",
+          "injured": false,
+          "photo": "https://media.api-sports.io/football/players/653.png"
+        },
+        "statistics": [
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 5,
+              "name": "UEFA Nations League",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/5.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 0,
+              "lineups": 0,
+              "minutes": 0,
+              "number": null,
+              "position": "Defender",
+              "rating": null,
+              "captain": false
+            },
+            "substitutes": {
+              "in": 0,
+              "out": 0,
+              "bench": 0
+            },
+            "shots": {
+              "total": null,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": null,
+              "assists": null,
+              "saves": null
+            },
+            "passes": {
+              "total": null,
+              "key": null,
+              "accuracy": null
+            },
+            "tackles": {
+              "total": null,
+              "blocks": null,
+              "interceptions": null
+            },
+            "duels": {
+              "total": null,
+              "won": null
+            },
+            "dribbles": {
+              "attempts": null,
+              "success": null,
+              "past": null
+            },
+            "fouls": {
+              "drawn": null,
+              "committed": null
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": null,
+              "missed": null,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 10,
+              "name": "Friendlies",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/10.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 1,
+              "lineups": 0,
+              "minutes": 44,
+              "number": null,
+              "position": "Defender",
+              "rating": "6.700000",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 1,
+              "out": 0,
+              "bench": 2
+            },
+            "shots": {
+              "total": null,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 24,
+              "key": null,
+              "accuracy": null
+            },
+            "tackles": {
+              "total": 1,
+              "blocks": null,
+              "interceptions": null
+            },
+            "duels": {
+              "total": 2,
+              "won": 1
+            },
+            "dribbles": {
+              "attempts": null,
+              "success": null,
+              "past": null
+            },
+            "fouls": {
+              "drawn": null,
+              "committed": null
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 4,
+              "name": "Euro Championship",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/4.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 0,
+              "lineups": 0,
+              "minutes": null,
+              "number": 3,
+              "position": "Defender",
+              "rating": null,
+              "captain": false
+            },
+            "substitutes": {
+              "in": 0,
+              "out": 0,
+              "bench": 6
+            },
+            "shots": {
+              "total": null,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": null,
+              "key": null,
+              "accuracy": null
+            },
+            "tackles": {
+              "total": null,
+              "blocks": null,
+              "interceptions": null
+            },
+            "duels": {
+              "total": null,
+              "won": null
+            },
+            "dribbles": {
+              "attempts": null,
+              "success": null,
+              "past": null
+            },
+            "fouls": {
+              "drawn": null,
+              "committed": null
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          }
+        ]
+      },
+      {
+        "player": {
+          "id": 1145,
+          "name": "I. Konaté",
+          "firstname": "Ibrahima",
+          "lastname": "Konaté",
+          "age": 26,
+          "birth": {
+            "date": "1999-05-25",
+            "place": "Paris",
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": "194",
+          "weight": "95",
+          "injured": false,
+          "photo": "https://media.api-sports.io/football/players/1145.png"
+        },
+        "statistics": [
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 10,
+              "name": "Friendlies",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/10.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 3,
+              "lineups": 2,
+              "minutes": 208,
+              "number": null,
+              "position": "Defender",
+              "rating": "6.900000",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 1,
+              "out": 0,
+              "bench": 2
+            },
+            "shots": {
+              "total": null,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 27,
+              "key": null,
+              "accuracy": null
+            },
+            "tackles": {
+              "total": null,
+              "blocks": 1,
+              "interceptions": null
+            },
+            "duels": {
+              "total": null,
+              "won": null
+            },
+            "dribbles": {
+              "attempts": null,
+              "success": null,
+              "past": null
+            },
+            "fouls": {
+              "drawn": null,
+              "committed": null
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 4,
+              "name": "Euro Championship",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/4.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 0,
+              "lineups": 0,
+              "minutes": null,
+              "number": 24,
+              "position": "Defender",
+              "rating": null,
+              "captain": false
+            },
+            "substitutes": {
+              "in": 0,
+              "out": 0,
+              "bench": 6
+            },
+            "shots": {
+              "total": null,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": null,
+              "key": null,
+              "accuracy": null
+            },
+            "tackles": {
+              "total": null,
+              "blocks": null,
+              "interceptions": null
+            },
+            "duels": {
+              "total": null,
+              "won": null
+            },
+            "dribbles": {
+              "attempts": null,
+              "success": null,
+              "past": null
+            },
+            "fouls": {
+              "drawn": null,
+              "committed": null
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 5,
+              "name": "UEFA Nations League",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/5.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 6,
+              "lineups": 6,
+              "minutes": 591,
+              "number": 15,
+              "position": "Defender",
+              "rating": "6.79",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 0,
+              "out": 1,
+              "bench": 3
+            },
+            "shots": {
+              "total": 4,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 436,
+              "key": 1,
+              "accuracy": 92
+            },
+            "tackles": {
+              "total": 9,
+              "blocks": 5,
+              "interceptions": 5
+            },
+            "duels": {
+              "total": 34,
+              "won": 25
+            },
+            "dribbles": {
+              "attempts": 1,
+              "success": 1,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 4,
+              "committed": 5
+            },
+            "cards": {
+              "yellow": 1,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": 1,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 32,
+              "name": "World Cup - Qualification Europe",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/32.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 3,
+              "lineups": 3,
+              "minutes": 270,
+              "number": 15,
+              "position": "Defender",
+              "rating": "7.47",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 0,
+              "out": 0,
+              "bench": 2
+            },
+            "shots": {
+              "total": null,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 193,
+              "key": 1,
+              "accuracy": 91
+            },
+            "tackles": {
+              "total": 3,
+              "blocks": 2,
+              "interceptions": 2
+            },
+            "duels": {
+              "total": 18,
+              "won": 13
+            },
+            "dribbles": {
+              "attempts": null,
+              "success": null,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 2,
+              "committed": 3
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          }
+        ]
+      },
+      {
+        "player": {
+          "id": 1149,
+          "name": "D. Upamecano",
+          "firstname": "Dayotchanculle Oswald",
+          "lastname": "Upamecano",
+          "age": 27,
+          "birth": {
+            "date": "1998-10-27",
+            "place": "Evreux",
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": "186",
+          "weight": "90",
+          "injured": false,
+          "photo": "https://media.api-sports.io/football/players/1149.png"
+        },
+        "statistics": [
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 10,
+              "name": "Friendlies",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/10.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 3,
+              "lineups": 3,
+              "minutes": 198,
+              "number": null,
+              "position": "Defender",
+              "rating": "6.700000",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 0,
+              "out": 2,
+              "bench": 1
+            },
+            "shots": {
+              "total": 1,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 134,
+              "key": null,
+              "accuracy": 63
+            },
+            "tackles": {
+              "total": 3,
+              "blocks": 1,
+              "interceptions": null
+            },
+            "duels": {
+              "total": 10,
+              "won": 5
+            },
+            "dribbles": {
+              "attempts": null,
+              "success": null,
+              "past": null
+            },
+            "fouls": {
+              "drawn": null,
+              "committed": 3
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 4,
+              "name": "Euro Championship",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/4.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 6,
+              "lineups": 6,
+              "minutes": 570,
+              "number": 4,
+              "position": "Defender",
+              "rating": "7.23",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 0,
+              "out": 0,
+              "bench": 0
+            },
+            "shots": {
+              "total": 3,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 369,
+              "key": 3,
+              "accuracy": 56
+            },
+            "tackles": {
+              "total": 9,
+              "blocks": 1,
+              "interceptions": 6
+            },
+            "duels": {
+              "total": 36,
+              "won": 25
+            },
+            "dribbles": {
+              "attempts": 1,
+              "success": null,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 3,
+              "committed": 4
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": 1,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 5,
+              "name": "UEFA Nations League",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/5.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 4,
+              "lineups": 3,
+              "minutes": 345,
+              "number": 4,
+              "position": "Defender",
+              "rating": "7.45",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 1,
+              "out": 0,
+              "bench": 3
+            },
+            "shots": {
+              "total": 1,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 297,
+              "key": 2,
+              "accuracy": 94
+            },
+            "tackles": {
+              "total": 6,
+              "blocks": null,
+              "interceptions": 5
+            },
+            "duels": {
+              "total": 27,
+              "won": 15
+            },
+            "dribbles": {
+              "attempts": 2,
+              "success": 2,
+              "past": null
+            },
+            "fouls": {
+              "drawn": null,
+              "committed": 2
+            },
+            "cards": {
+              "yellow": 1,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 32,
+              "name": "World Cup - Qualification Europe",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/32.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 5,
+              "lineups": 5,
+              "minutes": 450,
+              "number": 4,
+              "position": "Defender",
+              "rating": "7.3",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 0,
+              "out": 0,
+              "bench": 1
+            },
+            "shots": {
+              "total": 1,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 409,
+              "key": 1,
+              "accuracy": 93
+            },
+            "tackles": {
+              "total": 6,
+              "blocks": 2,
+              "interceptions": 8
+            },
+            "duels": {
+              "total": 32,
+              "won": 14
+            },
+            "dribbles": {
+              "attempts": 2,
+              "success": 1,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 3,
+              "committed": 2
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          }
+        ]
+      },
+      {
+        "player": {
+          "id": 1257,
+          "name": "J. Koundé",
+          "firstname": "Jules Olivier",
+          "lastname": "Koundé",
+          "age": 27,
+          "birth": {
+            "date": "1998-11-12",
+            "place": "Paris",
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": "181",
+          "weight": "84",
+          "injured": false,
+          "photo": "https://media.api-sports.io/football/players/1257.png"
+        },
+        "statistics": [
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 10,
+              "name": "Friendlies",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/10.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 4,
+              "lineups": 3,
+              "minutes": 294,
+              "number": null,
+              "position": "Defender",
+              "rating": "6.950000",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 1,
+              "out": 2,
+              "bench": 1
+            },
+            "shots": {
+              "total": 1,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 113,
+              "key": 2,
+              "accuracy": 48
+            },
+            "tackles": {
+              "total": 4,
+              "blocks": null,
+              "interceptions": 1
+            },
+            "duels": {
+              "total": 12,
+              "won": 10
+            },
+            "dribbles": {
+              "attempts": 1,
+              "success": null,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 1,
+              "committed": null
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 4,
+              "name": "Euro Championship",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/4.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 6,
+              "lineups": 6,
+              "minutes": 570,
+              "number": 5,
+              "position": "Defender",
+              "rating": "7.57",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 0,
+              "out": 0,
+              "bench": 0
+            },
+            "shots": {
+              "total": null,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 311,
+              "key": 11,
+              "accuracy": 45
+            },
+            "tackles": {
+              "total": 18,
+              "blocks": null,
+              "interceptions": 2
+            },
+            "duels": {
+              "total": 53,
+              "won": 32
+            },
+            "dribbles": {
+              "attempts": 5,
+              "success": 4,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 3,
+              "committed": 4
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 5,
+              "name": "UEFA Nations League",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/5.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 8,
+              "lineups": 7,
+              "minutes": 664,
+              "number": 5,
+              "position": "Defender",
+              "rating": "7.19",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 1,
+              "out": 1,
+              "bench": 1
+            },
+            "shots": {
+              "total": 3,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 464,
+              "key": 9,
+              "accuracy": 88
+            },
+            "tackles": {
+              "total": 12,
+              "blocks": 2,
+              "interceptions": 10
+            },
+            "duels": {
+              "total": 71,
+              "won": 42
+            },
+            "dribbles": {
+              "attempts": 6,
+              "success": 1,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 7,
+              "committed": 8
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 32,
+              "name": "World Cup - Qualification Europe",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/32.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 4,
+              "lineups": 4,
+              "minutes": 331,
+              "number": 5,
+              "position": "Defender",
+              "rating": "7.33",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 0,
+              "out": 3,
+              "bench": 2
+            },
+            "shots": {
+              "total": 3,
+              "on": 1
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 273,
+              "key": 4,
+              "accuracy": 93
+            },
+            "tackles": {
+              "total": 3,
+              "blocks": null,
+              "interceptions": 3
+            },
+            "duels": {
+              "total": 17,
+              "won": 12
+            },
+            "dribbles": {
+              "attempts": 4,
+              "success": 2,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 1,
+              "committed": null
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          }
+        ]
+      },
+      {
+        "player": {
+          "id": 1271,
+          "name": "A. Tchouaméni",
+          "firstname": "Aurélien Djani",
+          "lastname": "Tchouaméni",
+          "age": 25,
+          "birth": {
+            "date": "2000-01-27",
+            "place": "Rouen",
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": "187",
+          "weight": "81",
+          "injured": false,
+          "photo": "https://media.api-sports.io/football/players/1271.png"
+        },
+        "statistics": [
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 10,
+              "name": "Friendlies",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/10.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 2,
+              "lineups": 2,
+              "minutes": 164,
+              "number": null,
+              "position": "Midfielder",
+              "rating": "7.000000",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 0,
+              "out": 1,
+              "bench": 2
+            },
+            "shots": {
+              "total": 1,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": null,
+              "saves": null
+            },
+            "passes": {
+              "total": 48,
+              "key": null,
+              "accuracy": 45
+            },
+            "tackles": {
+              "total": 3,
+              "blocks": null,
+              "interceptions": 4
+            },
+            "duels": {
+              "total": 10,
+              "won": 5
+            },
+            "dribbles": {
+              "attempts": 3,
+              "success": 1,
+              "past": null
+            },
+            "fouls": {
+              "drawn": null,
+              "committed": null
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 4,
+              "name": "Euro Championship",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/4.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 5,
+              "lineups": 5,
+              "minutes": 471,
+              "number": 8,
+              "position": "Midfielder",
+              "rating": "7.38",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 0,
+              "out": 1,
+              "bench": 1
+            },
+            "shots": {
+              "total": 7,
+              "on": 2
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 375,
+              "key": 6,
+              "accuracy": 70
+            },
+            "tackles": {
+              "total": 9,
+              "blocks": 1,
+              "interceptions": 5
+            },
+            "duels": {
+              "total": 33,
+              "won": 17
+            },
+            "dribbles": {
+              "attempts": null,
+              "success": null,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 4,
+              "committed": 6
+            },
+            "cards": {
+              "yellow": 2,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 5,
+              "name": "UEFA Nations League",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/5.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 5,
+              "lineups": 5,
+              "minutes": 444,
+              "number": 8,
+              "position": "Midfielder",
+              "rating": "7.54",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 0,
+              "out": 2,
+              "bench": 0
+            },
+            "shots": {
+              "total": 5,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 1,
+              "saves": null
+            },
+            "passes": {
+              "total": 362,
+              "key": 6,
+              "accuracy": 91
+            },
+            "tackles": {
+              "total": 17,
+              "blocks": 1,
+              "interceptions": 5
+            },
+            "duels": {
+              "total": 59,
+              "won": 40
+            },
+            "dribbles": {
+              "attempts": 1,
+              "success": 1,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 9,
+              "committed": 11
+            },
+            "cards": {
+              "yellow": 2,
+              "yellowred": 1,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 32,
+              "name": "World Cup - Qualification Europe",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/32.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 2,
+              "lineups": 2,
+              "minutes": 158,
+              "number": 8,
+              "position": "Midfielder",
+              "rating": "8.1",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 0,
+              "out": 0,
+              "bench": 0
+            },
+            "shots": {
+              "total": 1,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": 0,
+              "assists": 1,
+              "saves": null
+            },
+            "passes": {
+              "total": 135,
+              "key": 6,
+              "accuracy": 94
+            },
+            "tackles": {
+              "total": 7,
+              "blocks": null,
+              "interceptions": 1
+            },
+            "duels": {
+              "total": 14,
+              "won": 9
+            },
+            "dribbles": {
+              "attempts": 1,
+              "success": null,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 2,
+              "committed": 2
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 1
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          }
+        ]
+      },
+      {
+        "player": {
+          "id": 1454,
+          "name": "M. Guendouzi",
+          "firstname": "Mattéo Elias Kenzo",
+          "lastname": "Guendouzi Olié",
+          "age": 26,
+          "birth": {
+            "date": "1999-04-14",
+            "place": "Poissy",
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": "185",
+          "weight": "68",
+          "injured": false,
+          "photo": "https://media.api-sports.io/football/players/1454.png"
+        },
+        "statistics": [
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 10,
+              "name": "Friendlies",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/10.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 1,
+              "lineups": null,
+              "minutes": null,
+              "number": null,
+              "position": "Midfielder",
+              "rating": null,
+              "captain": false
+            },
+            "substitutes": {
+              "in": null,
+              "out": null,
+              "bench": null
+            },
+            "shots": {
+              "total": null,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": null,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": null,
+              "key": null,
+              "accuracy": null
+            },
+            "tackles": {
+              "total": null,
+              "blocks": null,
+              "interceptions": null
+            },
+            "duels": {
+              "total": null,
+              "won": null
+            },
+            "dribbles": {
+              "attempts": null,
+              "success": null,
+              "past": null
+            },
+            "fouls": {
+              "drawn": null,
+              "committed": null
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": null,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": null,
+              "missed": null,
+              "saved": null
+            }
+          },
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 5,
+              "name": "UEFA Nations League",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/5.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 6,
+              "lineups": 4,
+              "minutes": 341,
+              "number": 8,
+              "position": "Midfielder",
+              "rating": "7.3",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 2,
+              "out": 3,
+              "bench": 5
+            },
+            "shots": {
+              "total": 3,
+              "on": 2
+            },
+            "goals": {
+              "total": 1,
+              "conceded": 0,
+              "assists": 1,
+              "saves": null
+            },
+            "passes": {
+              "total": 164,
+              "key": 6,
+              "accuracy": 90
+            },
+            "tackles": {
+              "total": 4,
+              "blocks": null,
+              "interceptions": 3
+            },
+            "duels": {
+              "total": 26,
+              "won": 15
+            },
+            "dribbles": {
+              "attempts": 2,
+              "success": null,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 9,
+              "committed": 4
+            },
+            "cards": {
+              "yellow": 1,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          }
+        ]
+      },
+      {
+        "player": {
+          "id": 1904,
+          "name": "B. Kamara",
+          "firstname": "Boubacar Bernard",
+          "lastname": "Kamara",
+          "age": 26,
+          "birth": {
+            "date": "1999-11-23",
+            "place": "Marseille",
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": "184",
+          "weight": "68",
+          "injured": false,
+          "photo": "https://media.api-sports.io/football/players/1904.png"
+        },
+        "statistics": [
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 10,
+              "name": "Friendlies",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/10.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 0,
+              "lineups": 0,
+              "minutes": 0,
+              "number": null,
+              "position": "Midfielder",
+              "rating": null,
+              "captain": false
+            },
+            "substitutes": {
+              "in": 0,
+              "out": 0,
+              "bench": 0
+            },
+            "shots": {
+              "total": null,
+              "on": null
+            },
+            "goals": {
+              "total": 0,
+              "conceded": null,
+              "assists": null,
+              "saves": null
+            },
+            "passes": {
+              "total": null,
+              "key": null,
+              "accuracy": null
+            },
+            "tackles": {
+              "total": null,
+              "blocks": null,
+              "interceptions": null
+            },
+            "duels": {
+              "total": null,
+              "won": null
+            },
+            "dribbles": {
+              "attempts": null,
+              "success": null,
+              "past": null
+            },
+            "fouls": {
+              "drawn": null,
+              "committed": null
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": null,
+              "missed": null,
+              "saved": null
+            }
+          }
+        ]
+      },
+      {
+        "player": {
+          "id": 1922,
+          "name": "F. Thauvin",
+          "firstname": "Florian Tristán Mariano",
+          "lastname": "Thauvin",
+          "age": 32,
+          "birth": {
+            "date": "1993-01-26",
+            "place": "Orleans",
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": "179",
+          "weight": "70",
+          "injured": false,
+          "photo": "https://media.api-sports.io/football/players/1922.png"
+        },
+        "statistics": [
+          {
+            "team": {
+              "id": 2,
+              "name": "France",
+              "logo": "https://media.api-sports.io/football/teams/2.png"
+            },
+            "league": {
+              "id": 32,
+              "name": "World Cup - Qualification Europe",
+              "country": "World",
+              "logo": "https://media.api-sports.io/football/leagues/32.png",
+              "flag": null,
+              "season": 2024
+            },
+            "games": {
+              "appearences": 3,
+              "lineups": 1,
+              "minutes": 105,
+              "number": 20,
+              "position": "Midfielder",
+              "rating": "7.33",
+              "captain": false
+            },
+            "substitutes": {
+              "in": 2,
+              "out": 1,
+              "bench": 2
+            },
+            "shots": {
+              "total": 6,
+              "on": 2
+            },
+            "goals": {
+              "total": 1,
+              "conceded": 0,
+              "assists": 0,
+              "saves": null
+            },
+            "passes": {
+              "total": 63,
+              "key": 1,
+              "accuracy": 85
+            },
+            "tackles": {
+              "total": null,
+              "blocks": null,
+              "interceptions": null
+            },
+            "duels": {
+              "total": 8,
+              "won": 4
+            },
+            "dribbles": {
+              "attempts": 2,
+              "success": 1,
+              "past": null
+            },
+            "fouls": {
+              "drawn": 2,
+              "committed": 1
+            },
+            "cards": {
+              "yellow": 0,
+              "yellowred": 0,
+              "red": 0
+            },
+            "penalty": {
+              "won": null,
+              "commited": null,
+              "scored": 0,
+              "missed": 0,
+              "saved": null
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

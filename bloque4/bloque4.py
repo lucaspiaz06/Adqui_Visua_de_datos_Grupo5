@@ -7,7 +7,7 @@ Extracción de fútbol: python bloque4.py --futbol
 
 Las consultas se guardan en JSON para no repetirlas. La clave API_FOOTBALL_KEY
 se obtiene del entorno o del archivo .env, que nunca debe subirse a Git.
-Documentación y límites: véase ../documentacion/APIS_Y_METODO.md.
+Documentación y límites: APIS_Y_METODO.md, en la carpeta documentacion.
 """
 
 import argparse
@@ -24,6 +24,7 @@ from pathlib import Path
 
 import pandas as pd
 import plotly.express as px
+import plotly.graph_objects as go
 import requests
 
 BASE = Path(__file__).resolve().parent
@@ -39,19 +40,46 @@ UA = "ADyV-Grupo5-Mundial2026/1.0 (academic stadium geocoding)"
 
 def normalizar(texto):
     """Homogeneiza acentos, signos y espacios; no aproxima nombres distintos."""
-    texto = unicodedata.normalize("NFKD", str(texto)).encode("ascii", "ignore").decode()
-    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", texto.lower())).strip()
+    texto = str(texto)
+    # Algunas respuestas contienen texto UTF-8 interpretado como Latin-1.
+    # Se repara solo cuando la conversión es válida; no se adivinan letras.
+    for _ in range(2):
+        if not any(c in texto for c in ["Ã", "Â", "â"]):
+            break
+        try:
+            texto = texto.encode("latin1").decode("utf-8")
+        except (UnicodeEncodeError, UnicodeDecodeError):
+            break
+    texto = texto.replace("'", "").replace("’", "")
+    # Algunos nombres del Excel unen un apellido en mayúsculas al nombre:
+    # GUIMARAESBruno -> GUIMARAES Bruno. También se separa MacAllister.
+    texto = re.sub(r"(?<=[A-ZÀ-ÖØ-Þ]{2})(?=[A-ZÀ-ÖØ-Þ][a-zà-öø-ÿ])", " ", texto)
+    texto = re.sub(r"(?<=[a-zà-öø-ÿ])(?=[A-ZÀ-ÖØ-Þ])", " ", texto)
+    texto = unicodedata.normalize("NFKD", texto).encode("ascii", "ignore").decode()
+    texto = re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", texto.lower())).strip()
+    return re.sub(r"\bjr\b", "junior", texto)
 
 
 def clave_club(texto):
     # FC, CF, etc. no distinguen al club. El resto del nombre se conserva.
-    return " ".join(p for p in normalizar(texto).split()
+    texto = re.sub(r"\b(c f|f c|a c|s c|c d)\b", lambda m: m[0].replace(" ", ""), normalizar(texto))
+    return " ".join(p for p in texto.split()
                     if p not in {"fc", "cf", "ac", "sc", "afc", "cd", "fk", "sk"})
+
+
+def clave_pais(texto):
+    """Equivalencias lingüísticas, no una lista fija de selecciones del gráfico."""
+    clave = normalizar(texto)
+    return {"united states": "usa", "united states of america": "usa", "czech republic": "czechia",
+            "ivory coast": "cote d ivoire", "dr congo": "congo dr", "iran": "ir iran",
+            "cape verde": "cabo verde", "turkey": "turkiye", "korea republic": "south korea"}.get(clave, clave)
 
 
 def guardar_json(ruta, contenido):
     ruta.parent.mkdir(parents=True, exist_ok=True)
-    ruta.write_text(json.dumps(contenido, ensure_ascii=False, indent=2), encoding="utf-8")
+    temporal = ruta.with_suffix(".tmp")
+    temporal.write_text(json.dumps(contenido, ensure_ascii=False, indent=2), encoding="utf-8")
+    temporal.replace(ruta)
 
 
 def leer_json(ruta, defecto):
@@ -137,6 +165,22 @@ class ClienteFootball:
         self.sesion = requests.Session()
         self.paginacion = []
 
+    def estado(self):
+        """La consulta de estado no consume cuota ni guarda datos de la cuenta."""
+        if not self.clave:
+            raise ValueError("Configura API_FOOTBALL_KEY o ejecuta --configurar-clave.")
+        time.sleep(max(0, 6.2 - (time.monotonic() - self.ultima)))
+        respuesta = self.sesion.get("https://v3.football.api-sports.io/status",
+            headers={"x-apisports-key": self.clave}, timeout=40)
+        self.ultima = time.monotonic()
+        respuesta.raise_for_status()
+        datos = respuesta.json()
+        if datos.get("errors") or not datos.get("response"):
+            raise ValueError("No se ha podido validar la clave ni consultar la cuota de API-Football.")
+        cuenta = datos["response"]
+        return {"plan": cuenta.get("subscription", {}).get("plan", ""),
+                "usadas": int(cuenta["requests"]["current"]), "limite": int(cuenta["requests"]["limit_day"])}
+
     def consultar(self, recurso, parametros):
         identificador = json.dumps([recurso, parametros], sort_keys=True)
         nombre = hashlib.sha256(identificador.encode()).hexdigest() + ".json"
@@ -174,6 +218,8 @@ class ClienteFootball:
             raise ErrorFootball("API-Football ha rechazado la consulta: " + errores)
         guardar_json(ruta, {"fecha_utc": datetime.now(timezone.utc).isoformat(),
                            "recurso": recurso, "parametros": parametros, "datos": datos})
+        print(f"Consulta {self.consultas}/{self.max_consultas} · {recurso}: "
+              f"{len(datos.get('response', []))} registros recibidos.", flush=True)
         return datos
 
     def paginas(self, recurso, parametros, max_paginas=None):
@@ -193,84 +239,83 @@ class ClienteFootball:
 
 
 def descargar_futbol(cache, temporada_mundial, temporada_ligas, max_consultas, max_paginas=3):
-    """La V5 permite cobertura parcial: se conserva y documenta cada resultado.
+    """Reproduce el plan de consultas reales y conserva cada respuesta original.
 
-    Profiles no depende de la temporada y aporta fechas de nacimiento. Para
-    ligas se mantiene la temporada pedida; no se usan clubes de 2024 como si
-    fueran los de 2026. El plan gratuito puede limitar a tres páginas.
+    consultas_api.csv contiene recurso y parámetros, incluidas las páginas.
+    Agrupa catálogos de cientos de clubes y perfiles de hasta 250 jugadores.
+    La cobertura de cada consulta se publica en la auditoría; no se supone que
+    tres páginas constituyan la totalidad de la base de datos del proveedor.
     """
+    plan = pd.read_csv(BASE / "datos/consultas_api.csv")
+    permitidos = {"teams", "teams/countries", "leagues", "players", "players/profiles"}
+    consultas = [(fila["recurso"], json.loads(fila["parametros"])) for fila in plan.to_dict("records")]
+    if any(recurso not in permitidos for recurso, _ in consultas):
+        raise ValueError("El plan contiene un recurso API no previsto.")
     api = ClienteFootball(obtener_clave(), cache, max_consultas)
-    tareas = [("players/profiles", {}, True)]
-    for liga, temporada in [(1, temporada_mundial)] + [(i, temporada_ligas) for i in LIGAS]:
-        # Descargar el catálogo antes de las estadísticas: una limitación de
-        # jugadores no debe impedir aprovechar un catálogo de clubes válido.
-        if liga in LIGAS:
-            tareas.append(("teams", {"league": liga, "season": temporada}, False))
-        tareas.append(("players", {"league": liga, "season": temporada}, True))
-    incidencias = []
-    perfiles_disponibles = False
+    # Una reproducción con todos los JSON incluidos no necesita ni clave ni red.
+    # Solo se valida la cuenta cuando realmente faltan respuestas por descargar.
+    faltan = any(not (cache / (hashlib.sha256(json.dumps([r, p], sort_keys=True).encode()).hexdigest()
+                 + ".json")).exists() for r, p in consultas)
+    estado = {"plan": "No consultado: caché completa", "usadas": None, "limite": None}
+    if faltan:
+        estado = api.estado()
+        api.max_consultas = min(max_consultas, max(0, estado["limite"] - estado["usadas"]))
+        if estado["plan"].lower() == "free":
+            max_paginas = min(max_paginas, 3)
+    incidencias, resueltas, omitidas = [], 0, 0
     try:
-        for recurso, parametros, paginado in tareas:
+        for recurso, parametros in consultas:
+            if int(parametros.get("page", 1)) > max_paginas:
+                omitidas += 1
+                continue
             try:
-                if paginado:
-                    for _ in api.paginas(recurso, parametros, max_paginas):
-                        pass
-                    if recurso == "players/profiles":
-                        perfiles_disponibles = True
-                else:
-                    api.consultar(recurso, parametros)
+                # consultar comprueba primero la caché; si ya está guardada,
+                # la respuesta se puede leer aunque la cuota nueva sea cero.
+                api.consultar(recurso, parametros)
+                resueltas += 1
             except ErrorFootball as error:
                 incidencias.append({"recurso": recurso, "parametros": parametros, "motivo": str(error)})
-                print(f"Sin completar {recurso} {parametros}: {error}")
-        if perfiles_disponibles:
-            jugadores, _ = datos_mundial(BASE / "datos")
-            personas, _ = catalogo_api(cache, temporada_mundial, temporada_ligas)
-            identificados = set(personas.loc[personas.fecha_nacimiento.notna(), "clave_nombre"])
-            # Alternar selecciones evita gastar toda la cuota en la primera del
-            # Excel. La semilla fija permite repetir el mismo orden de consultas.
-            pendientes = jugadores.sample(frac=1, random_state=2026).copy()
-            pendientes["turno"] = pendientes.groupby("seleccion_nacional").cumcount()
-            pendientes = pendientes.sort_values(["turno", "seleccion_nacional"])
-            apellidos = set()
-            for jugador in pendientes.to_dict("records"):
-                nombre = normalizar(jugador["nombre_jugador"])
-                apellido = nombre.split()[-1] if nombre else ""
-                if nombre in identificados or len(apellido) < 4 or apellido in apellidos:
-                    continue
-                apellidos.add(apellido)
-                try:
-                    # Una búsqueda puede devolver varios mundialistas homónimos;
-                    # la identificación se revisa después, nunca por apellido solo.
-                    for _ in api.paginas("players/profiles", {"search": apellido}, max_paginas):
-                        pass
-                except ErrorFootball as error:
-                    incidencias.append({"recurso": "players/profiles", "parametros": {"search": apellido}, "motivo": str(error)})
-                    break
+                print(str(error), flush=True)
     except LimiteConsultas as error:
         incidencias.append({"motivo": str(error)})
-        print(str(error))
+        print(str(error), flush=True)
     finally:
         guardar_json(cache / "estado_extraccion.json", {"fecha_utc": datetime.now(timezone.utc).isoformat(),
-            "consultas_nuevas": api.consultas, "paginacion": api.paginacion, "incidencias": incidencias})
-    print(f"Extracción terminada. Consultas nuevas: {api.consultas}. Se analizarán solo los datos disponibles.")
+            "temporada_mundial": temporada_mundial, "temporada_ligas": temporada_ligas,
+            "cuota_inicial": estado, "consultas_nuevas": api.consultas,
+            "consultas_plan": len(plan), "consultas_resueltas": resueltas,
+            "paginas_omitidas": omitidas, "incidencias": incidencias})
+    print(f"Consultas resueltas, incluida la caché: {resueltas}/{len(plan)}. "
+          f"Peticiones nuevas: {api.consultas}. Se conserva toda la información válida.")
 
 
 def catalogo_api(cache, temporada_mundial, temporada_ligas):
     """Fechas inmutables de perfiles; ligas únicamente de la temporada pedida."""
-    personas, clubes = [], []
+    personas, equipos, competiciones = [], {}, {}
     for ruta in sorted(cache.glob("*.json")):
         registro = leer_json(ruta, {})
         recurso, parametros = registro.get("recurso"), registro.get("parametros", {})
         liga, temporada = parametros.get("league"), parametros.get("season")
         temporada_correcta = ((liga == 1 and temporada == temporada_mundial)
                                or (liga in LIGAS and temporada == temporada_ligas))
-        if recurso == "teams" and not temporada_correcta:
-            continue
         for fila in registro.get("datos", {}).get("response", []):
             if recurso == "teams":
                 equipo = fila["team"]
-                clubes.append({"id_club": equipo["id"], "club_api": equipo["name"],
-                               "liga": LIGAS[liga], "clave_club": clave_club(equipo["name"])})
+                if equipo.get("national"):
+                    continue
+                equipos[equipo["id"]] = {"id_club": equipo["id"], "club_api": equipo["name"],
+                    "pais_api": equipo.get("country", ""), "clave_club": clave_club(equipo["name"]),
+                    "fuente_equipo": ruta.name}
+                if liga in LIGAS and temporada == temporada_ligas:
+                    competiciones.setdefault(equipo["id"], []).append((LIGAS[liga], ruta.name))
+            if recurso == "leagues" and parametros.get("team"):
+                # Este recurso devuelve las temporadas en las que ese equipo
+                # participa en cada competición. No se confunde con un catálogo
+                # de temporadas globales ni se consulta una estadística de pago.
+                temporadas = {s["year"] for s in fila.get("seasons", [])}
+                if temporada_ligas in temporadas and fila["league"]["type"] == "League":
+                    competiciones.setdefault(int(parametros["team"]), []).append(
+                        (LIGAS.get(fila["league"]["id"], OTRAS), ruta.name))
             if recurso in ["players", "players/profiles"]:
                 p = fila.get("player", fila)
                 nombres = {p.get("name", ""), " ".join(filter(None, [p.get("firstname"), p.get("lastname")]))}
@@ -284,10 +329,29 @@ def catalogo_api(cache, temporada_mundial, temporada_ligas):
                             "id_club": estadistica.get("team", {}).get("id"),
                             "liga_api": estadistica.get("league", {}).get("id") if temporada_correcta else None,
                             "consulta_liga": liga,
-                            "fuente_fecha": ruta.name})
+                            "fuente_fecha": ruta.name, "nacionalidad_api": p.get("nationality", "")})
+    clubes = []
+    # Para clubes de asociaciones ajenas a las cinco ligas, el país permite
+    # descartar esas ligas. Se excluyen jurisdicciones con clubes transfronterizos.
+    excepciones = {"england", "france", "germany", "italy", "spain", "wales", "monaco",
+                   "andorra", "san marino", "liechtenstein", "guernsey", "jersey"}
+    for identificador, equipo in equipos.items():
+        opciones = competiciones.get(identificador, [])
+        grandes = {nombre for nombre, _ in opciones if nombre in LIGAS.values()}
+        equipo.update(liga=SIN_CLASIFICAR, fuente_liga="", metodo_liga="Pendiente")
+        if len(grandes) == 1:
+            equipo.update(liga=next(iter(grandes)), fuente_liga="; ".join(sorted({r for _, r in opciones})),
+                          metodo_liga=f"Participación API en la temporada {temporada_ligas}/{str(temporada_ligas+1)[-2:]}")
+        elif not grandes and opciones:
+            equipo.update(liga=OTRAS, fuente_liga="; ".join(sorted({r for _, r in opciones})),
+                          metodo_liga="Competición de liga API fuera de las cinco")
+        elif not opciones and equipo["pais_api"] and normalizar(equipo["pais_api"]) not in excepciones:
+            equipo.update(liga=OTRAS, fuente_liga=equipo["fuente_equipo"],
+                          metodo_liga="Deducción por país del club API, con excepciones transfronterizas")
+        clubes.append(equipo)
     return pd.DataFrame(personas, columns=["id_api", "nombre_api", "clave_nombre", "fecha_nacimiento",
-        "club_api", "id_club", "liga_api", "consulta_liga", "fuente_fecha"]), pd.DataFrame(clubes,
-        columns=["id_club", "club_api", "liga", "clave_club"]).drop_duplicates()
+        "club_api", "id_club", "liga_api", "consulta_liga", "fuente_fecha", "nacionalidad_api"]), pd.DataFrame(clubes,
+        columns=["id_club", "club_api", "pais_api", "clave_club", "fuente_equipo", "liga", "fuente_liga", "metodo_liga"])
 
 
 def enriquecer(jugadores, personas, clubes, carpeta):
@@ -299,19 +363,26 @@ def enriquecer(jugadores, personas, clubes, carpeta):
     """
     equivalencias = carpeta / "equivalencias_jugadores.csv"
     confirmadas = pd.read_csv(equivalencias) if equivalencias.exists() else pd.DataFrame()
+    ruta_equipos = carpeta / "equivalencias_equipos.csv"
+    equivalencias_equipos = pd.read_csv(ruta_equipos) if ruta_equipos.exists() else pd.DataFrame()
     resultados = []
     por_nombre = {k: g for k, g in personas.groupby("clave_nombre")}
     for fila in jugadores.to_dict("records"):
         candidatos = por_nombre.get(normalizar(fila["nombre_jugador"]), personas.iloc[:0])
+        metodo_fecha = "Nombre completo normalizado"
+        # Los nombres incompletos o que mezclan apodo y nombre legal requieren
+        # una equivalencia revisada. Coincidir en dos palabras no basta: por
+        # ejemplo, Borja Iglesias también aparece en "Borja Valero Iglesias".
         if not confirmadas.empty:
             manual = confirmadas[(confirmadas["nombre_jugador"] == fila["nombre_jugador"])
                 & (confirmadas["seleccion_nacional"] == fila["seleccion_nacional"])
                 & (confirmadas["club_jugador"] == fila["club_jugador"])]
             if len(manual) == 1:
                 candidatos = personas[personas["id_api"] == int(manual.iloc[0]["id_api"])]
+                metodo_fecha = "Equivalencia revisada por nombre, selección y club"
         ids = candidatos["id_api"].dropna().unique()
         fechas = pd.to_datetime(candidatos["fecha_nacimiento"], errors="coerce").dropna().unique()
-        fila.update(id_api=None, fecha_nacimiento=pd.NaT, estado_fecha="Sin correspondencia", fuente_fecha="")
+        fila.update(id_api=None, fecha_nacimiento=pd.NaT, estado_fecha="Sin correspondencia", fuente_fecha="", metodo_fecha=metodo_fecha)
         if len(ids) == 1 and len(fechas) == 1:
             fecha = pd.Timestamp(fechas[0])
             if pd.Timestamp("1900-01-01") <= fecha <= pd.Timestamp.today():
@@ -320,6 +391,7 @@ def enriquecer(jugadores, personas, clubes, carpeta):
         elif len(ids) > 1 or len(fechas) > 1:
             fila["estado_fecha"] = "Ambigua: revisar"
         fila["liga"] = SIN_CLASIFICAR
+        fila.update(id_club=None, club_api="", pais_club_api="", fuente_liga="", metodo_liga="Pendiente")
         # Una estadística de club que coincide con el club del Excel permite
         # confirmar la liga. Las estadísticas de la selección no se confunden
         # con las del club y un traspaso no duplica jugadores.
@@ -328,11 +400,38 @@ def enriquecer(jugadores, personas, clubes, carpeta):
             ligas = coincidencias["liga_api"].dropna().unique()
             if len(ligas) == 1:
                 fila["liga"] = LIGAS.get(int(ligas[0]), OTRAS)
+                fila["metodo_liga"] = "Estadística API con coincidencia del club y temporada"
         coincidencias_club = clubes[clubes["clave_club"] == clave_club(fila["club_jugador"])]
-        if coincidencias_club["liga"].nunique() == 1:
+        if not equivalencias_equipos.empty:
+            alias = equivalencias_equipos[equivalencias_equipos["club_jugador"] == fila["club_jugador"]]
+            if len(alias) > 1:
+                raise ValueError("Hay más de una equivalencia para el club " + fila["club_jugador"])
+            if len(alias) == 1:
+                coincidencias_club = clubes[clubes["id_club"] == int(alias.iloc[0]["id_club"])]
+                # Si se agotó la cuota antes de descargar ese catálogo, la
+                # equivalencia queda pendiente hasta que su respuesta esté disponible.
+        if coincidencias_club["liga"].nunique() == 1 and ("id_club" not in coincidencias_club
+                or coincidencias_club["id_club"].nunique() == 1):
             fila["liga"] = coincidencias_club["liga"].iloc[0]
+            if "fuente_liga" in coincidencias_club:
+                club = coincidencias_club.iloc[0]
+                fila.update(id_club=club["id_club"], club_api=club["club_api"], pais_club_api=club["pais_api"],
+                            fuente_liga=club["fuente_liga"], metodo_liga=club["metodo_liga"])
+        elif not coincidencias_club.empty and coincidencias_club["liga"].eq(OTRAS).all():
+            # La identidad sigue pendiente, pero la categoría es la misma para
+            # todos los clubes homónimos. No se inventa un identificador de club.
+            fila.update(liga=OTRAS, id_club=None,
+                club_api=" / ".join(sorted(coincidencias_club["club_api"].unique())),
+                pais_club_api=" / ".join(sorted(coincidencias_club["pais_api"].unique())),
+                fuente_liga="; ".join(sorted(coincidencias_club["fuente_liga"].unique())),
+                metodo_liga="Todos los clubes homónimos API están fuera de las cinco; identidad pendiente")
         resultados.append(fila)
     tabla = pd.DataFrame(resultados)
+    repetidos = tabla["id_api"].notna() & tabla["id_api"].duplicated(keep=False)
+    if repetidos.any():
+        tabla.loc[repetidos, "id_api"] = None
+        tabla.loc[repetidos, "fecha_nacimiento"] = pd.NaT
+        tabla.loc[repetidos, "estado_fecha"] = "Ambigua: ID compartido por varias filas del Excel"
     # Las equivalencias de clubes deben apoyarse en consultas a la API; un club
     # no encontrado nunca pasa automáticamente a 'Otras ligas'.
     ruta = carpeta / "equivalencias_clubes.csv"
@@ -462,18 +561,83 @@ def cobertura_selecciones(tabla):
 
 
 def grafico_historico(tabla):
-    """El intervalo incluye todas las asignaciones posibles de los desconocidos."""
+    """Se representan límites de cobertura, sin inventar una estimación central."""
     hist = comparacion_historica(tabla)
-    hist["maximo"] = 100 * (hist["cinco_ligas"] + hist["sin_clasificar"]) / hist["total"]
-    hist["centro"] = (hist["porcentaje"] + hist["maximo"]) / 2
-    hist["margen"] = (hist["maximo"] - hist["porcentaje"]) / 2
-    fig = px.scatter(hist, x="Mundial", y="centro", error_y="margen",
-        hover_data={"centro": False, "margen": False, "porcentaje": ":.1f", "maximo": ":.1f"},
-        labels={"centro": "% de convocados en las cinco ligas", "porcentaje": "Mínimo confirmado (%)", "maximo": "Máximo posible (%)"},
-        range_y=[0, 100], title="Representación de las cinco ligas: valores e intervalo de cobertura")
-    fig.update_traces(marker={"size": 12, "color": COLORES[0]}, error_y={"width": 12})
-    fig.update_xaxes(type="category")
+    anteriores = hist.iloc[:2]
+    actual = hist.iloc[-1]
+    minimo = float(actual["porcentaje"])
+    maximo = 100 * (actual["cinco_ligas"] + actual["sin_clasificar"]) / actual["total"]
+    fig = go.Figure(go.Scatter(x=anteriores["Mundial"], y=anteriores["porcentaje"], mode="markers+text",
+        text=[f"{v:.1f}%" for v in anteriores["porcentaje"]], textposition="top center",
+        marker={"size": 12, "color": COLORES[0]}, name="Datos del enunciado",
+        hovertemplate="%{x}: %{y:.1f}%<extra></extra>"))
+    if actual["sin_clasificar"]:
+        fig.add_trace(go.Scatter(x=["2026", "2026"], y=[minimo, maximo], mode="lines+markers+text",
+            text=[f"Mín. {minimo:.1f}%", f"Máx. {maximo:.1f}%"], textposition=["top left", "bottom right"],
+            marker={"size": 11, "symbol": "circle-open", "color": COLORES[2]},
+            line={"width": 4, "color": COLORES[2]}, name="2026 · intervalo posible",
+            hovertemplate="Límite 2026: %{y:.1f}%<extra>No es una estimación puntual</extra>"))
+    else:
+        fig.add_trace(go.Scatter(x=["2026"], y=[minimo], mode="markers+text",
+            text=[f"{minimo:.1f}%"], textposition="top center", marker={"size": 12, "color": COLORES[0]},
+            name="2026 · clasificación completa", hovertemplate="2026: %{y:.1f}%<extra></extra>"))
+    fig.update_layout(title="Representación en las cinco ligas: porcentajes sobre todos los convocados",
+        xaxis_title="Mundial", yaxis_title="Convocados en las cinco ligas (%)", yaxis_range=[0, 100])
+    fig.update_xaxes(type="category", categoryorder="array", categoryarray=["2018", "2022", "2026"])
     return fig
+
+
+def conclusion_nacimientos(tabla):
+    resumen = resumen_nacimientos(tabla)
+    n = int(resumen["jugadores"].sum())
+    if not n:
+        return "Pendiente de extracción: aún no hay fechas de nacimiento contrastadas con la API."
+    primero = int(resumen.iloc[:3]["jugadores"].sum())
+    ultimo = int(resumen.iloc[9:]["jugadores"].sum())
+    maximo = int(resumen["jugadores"].max())
+    meses = ", ".join(resumen.loc[resumen["jugadores"].eq(maximo), "mes"])
+    return (f"En los {n} casos identificados ({n/len(tabla):.1%} de los convocados), la frecuencia máxima "
+            f"se observa en {meses}: {maximo} jugadores por mes. Primer trimestre: {primero} ({primero/n:.1%}); "
+            f"último trimestre: {ultimo} ({ultimo/n:.1%}). Diferencia: {(primero-ultimo)/n*100:+.1f} puntos porcentuales. "
+            "Estos valores describen los casos identificados y no demuestran una relación causal con el éxito deportivo.")
+
+
+def conclusion_ligas(tabla):
+    n = len(tabla)
+    resueltos = int(tabla["liga"].ne(SIN_CLASIFICAR).sum())
+    if not resueltos:
+        return "Pendiente de extracción: aún no hay ligas contrastadas con la API."
+    cinco = tabla.loc[tabla["liga"].isin(LIGAS.values()), "liga"].value_counts()
+    cantidad = int(cinco.sum())
+    texto = (f"Se han clasificado {resueltos} de {n} convocados ({resueltos/n:.1%}). "
+             f"De ellos, {cantidad} pertenecen a las cinco ligas y {resueltos-cantidad} a otras ligas.")
+    if cantidad:
+        maximo = int(cinco.max())
+        lideres = ", ".join(sorted(cinco[cinco.eq(maximo)].index))
+        texto += (f" Entre los casos contrastados, la mayor representación corresponde a {lideres}, "
+                  f"con {maximo} jugadores por liga ({maximo/resueltos:.1%} de todos los clasificados).")
+    return texto
+
+
+def conclusion_historica(tabla):
+    hist = comparacion_historica(tabla)
+    actual = hist.iloc[-1]
+    minimo = actual["porcentaje"]
+    maximo = 100 * (actual["cinco_ligas"] + actual["sin_clasificar"]) / actual["total"]
+    referencia = hist.iloc[1]["porcentaje"]
+    texto = (f"En 2018, las cinco ligas reunían el {hist.iloc[0]['porcentaje']:.1f}% de los convocados; "
+             f"en 2022, el {referencia:.1f}%. ")
+    if not actual["sin_clasificar"]:
+        texto += f"En 2026 representan el {minimo:.1f}%, un cambio de {minimo-referencia:+.1f} puntos respecto a 2022."
+    else:
+        texto += f"En 2026, la cobertura deja un intervalo entre {minimo:.1f}% y {maximo:.1f}%. "
+        if maximo < referencia:
+            texto += "Incluso asignando todos los pendientes a las cinco ligas, su representación sería menor que en 2022."
+        elif minimo > referencia:
+            texto += "Los casos confirmados ya superan la representación de 2022."
+        else:
+            texto += "Los datos disponibles permiten tanto un aumento como una disminución respecto a 2022; la dirección del cambio queda indeterminada."
+    return texto + " Una diferencia entre torneos no aísla el efecto de ampliar a 48 selecciones frente a otros cambios del fútbol."
 
 
 def exportar_resultados():
@@ -490,6 +654,26 @@ def exportar_resultados():
     if tabla["fecha_nacimiento"].notna().any():
         resumen_nacimientos(tabla).to_csv(salida / "nacimientos_por_mes.csv", index=False)
     pd.crosstab(tabla["seleccion_nacional"], tabla["liga"]).to_csv(salida / "ligas_por_seleccion.csv")
+    # Una fila por respuesta permite comprobar la procedencia y la paginación.
+    auditoria = []
+    for archivo in sorted((BASE / "cache/futbol").glob("*.json")):
+        registro = leer_json(archivo, {})
+        if "recurso" not in registro:
+            continue
+        datos = registro["datos"]
+        auditoria.append({"archivo": archivo.name, "fecha_utc": registro["fecha_utc"],
+            "recurso": registro["recurso"],
+            "parametros": json.dumps(registro["parametros"], sort_keys=True, ensure_ascii=False),
+            "registros": len(datos.get("response", [])),
+            "pagina": datos.get("paging", {}).get("current", 1),
+            "paginas_totales_consulta": datos.get("paging", {}).get("total", 1)})
+    pd.DataFrame(auditoria).to_csv(salida / "auditoria_api.csv", index=False)
+    (salida / "conclusiones.md").write_text("# Bloque 4 · Grupo 5\n\n" + "\n\n".join([
+        conclusion_nacimientos(tabla), conclusion_ligas(tabla), conclusion_historica(tabla),
+        "Fuente de población y clubes: Excel oficiales de Moodle. Fechas y ligas: respuestas API guardadas. "
+        "La cobertura se detalla por selección en cobertura_selecciones.csv; las primeras páginas de la API no son una muestra aleatoria. "
+        "La categoría Otras ligas incluye deducciones por país del club API, documentadas en metodo_liga."
+    ]) + "\n", encoding="utf-8")
     print(f"Resultados guardados. Fechas: {tabla.fecha_nacimiento.notna().sum()}/{len(tabla)}; "
           f"ligas: {tabla.liga.ne(SIN_CLASIFICAR).sum()}/{len(tabla)}.")
     return tabla
@@ -528,7 +712,7 @@ def dashboard():
     enriquecidos = enriquecer(jugadores, personas, clubes, BASE / "datos")
     tab_fechas, tab_ligas, tab_mapa = st.tabs(["1. Fechas de nacimiento", "2. Cinco grandes ligas", "3. Mapa de estadios"])
     with tab_fechas:
-        st.header("Distribución de nacimientos")
+        st.header("Distribución de nacimientos identificados")
         n = int(enriquecidos["fecha_nacimiento"].notna().sum())
         st.metric("Fechas contrastadas con la API", f"{n} / {len(jugadores)}")
         if not n:
@@ -540,9 +724,7 @@ def dashboard():
             fig.update_yaxes(rangemode="tozero")
             fig.update_traces(textposition="outside", cliponaxis=False)
             st.plotly_chart(fig, width="stretch")
-            q1 = int(resumen.iloc[:3]["jugadores"].sum()); q4 = int(resumen.iloc[9:]["jugadores"].sum())
-            st.write(f"Primer trimestre: {q1} jugadores ({q1/n:.1%}); último trimestre: {q4} ({q4/n:.1%}). "
-                     f"Diferencia: {(q1-q4)/n*100:.1f} puntos porcentuales.")
+            st.write(conclusion_nacimientos(enriquecidos))
             if n < len(jugadores):
                 st.warning(f"Faltan {len(jugadores)-n} fechas. Los porcentajes describen solo los casos identificados, no toda la plantilla del Mundial.")
                 st.write("La muestra disponible no es aleatoria. La cobertura por selección permite comprobar "
@@ -550,10 +732,13 @@ def dashboard():
             st.caption("Se incluyen todos los convocados, aunque no hayan jugado. La distribución por meses describe representación; "
                        "para demostrar un efecto sobre el éxito haría falta una población de comparación y controlar otros factores.")
         with st.expander("Cobertura de fechas y ligas por selección"):
-            st.dataframe(cobertura_selecciones(enriquecidos), hide_index=True)
+            st.dataframe(cobertura_selecciones(enriquecidos).rename(columns={
+                "seleccion_nacional": "Selección", "convocados": "Convocados", "fechas": "Fechas identificadas",
+                "ligas": "Ligas clasificadas", "cobertura_fechas": "Fechas conocidas (%)",
+                "cobertura_ligas": "Ligas clasificadas (%)"}).round(1), hide_index=True)
     with tab_ligas:
         st.header("Procedencia de los jugadores por liga")
-        st.metric("Ligas contrastadas", f"{enriquecidos.liga.ne(SIN_CLASIFICAR).sum()} / {len(jugadores)}")
+        st.metric("Ligas clasificadas en el Mundial", f"{enriquecidos.liga.ne(SIN_CLASIFICAR).sum()} / {len(jugadores)}")
         seleccion = st.selectbox("Selección", ["Todas"] + sorted(jugadores["seleccion_nacional"].unique()))
         vista = enriquecidos if seleccion == "Todas" else enriquecidos[enriquecidos["seleccion_nacional"] == seleccion]
         categorias = list(LIGAS.values()) + [OTRAS, SIN_CLASIFICAR]
@@ -563,8 +748,11 @@ def dashboard():
                      labels={"liga": "Liga", "jugadores": "Jugadores"})
         fig.update_yaxes(rangemode="tozero"); fig.update_layout(showlegend=False)
         st.plotly_chart(fig, width="stretch")
+        st.write(conclusion_ligas(vista))
         st.caption("Los recuentos son casos contrastados. 'Sin clasificar' no significa 'Otras ligas'. "
-                   "Se utiliza el club del Excel y la temporada europea 2025/26; no se sustituye por un club actual después de un traspaso.")
+                   "Se utiliza el club del Excel y la participación API en 2025/26. 'Otras ligas' también incluye una deducción "
+                   "por el país API del club cuando queda fuera de las cinco asociaciones y de los casos transfronterizos excluidos. "
+                   "El método y la fuente de cada fila están en la tabla de resultados.")
         st.subheader("Distribución de las 48 selecciones")
         distribucion = pd.crosstab(enriquecidos["seleccion_nacional"], enriquecidos["liga"]).reindex(columns=categorias, fill_value=0)
         porcentajes = distribucion.div(distribucion.sum(axis=1), axis=0).mul(100)
@@ -578,21 +766,10 @@ def dashboard():
         st.subheader("Comparación con 2018 y 2022")
         st.dataframe(hist.rename(columns={"porcentaje": "porcentaje_minimo_confirmado"}), hide_index=True)
         st.plotly_chart(grafico_historico(enriquecidos), width="stretch")
-        if hist.iloc[-1]["sin_clasificar"] == 0:
-            delta = hist.iloc[-1]["porcentaje"] - hist.iloc[1]["porcentaje"]
-            st.write(f"La representación cambia {delta:+.1f} puntos porcentuales respecto a 2022.")
-        else:
-            conocidos = hist.iloc[-1]["cinco_ligas"]; pendientes = hist.iloc[-1]["sin_clasificar"]
-            st.warning(f"Hay {int(pendientes)} jugadores sin clasificar. "
-                       f"La proporción final está entre {conocidos/len(jugadores):.1%} y {(conocidos+pendientes)/len(jugadores):.1%}.")
-            referencia = 417 / 831
-            if (conocidos + pendientes) / len(jugadores) < referencia:
-                st.write("Incluso asignando todos los pendientes a las cinco ligas, su representación sería menor que en 2022.")
-            elif conocidos / len(jugadores) > referencia:
-                st.write("Los casos ya confirmados superan la representación de 2022, incluso si todos los pendientes pertenecieran a otras ligas.")
-            else:
-                st.write("La cobertura disponible permite tanto un aumento como una disminución respecto a 2022. "
-                         "Con estos datos no se puede establecer la dirección del cambio.")
+        if hist.iloc[-1]["sin_clasificar"]:
+            st.warning(f"Hay {int(hist.iloc[-1]['sin_clasificar'])} jugadores sin clasificar. "
+                       "El segmento de 2026 representa límites de cobertura; no una estimación del porcentaje.")
+        st.write(conclusion_historica(enriquecidos))
         st.caption("2018: 385/736; 2022: 417/831, según el enunciado. Se comparan proporciones de convocados, no solo cantidades. "
                    "Una diferencia entre torneos no demuestra por sí sola un efecto causal de ampliar las selecciones.")
     with tab_mapa:

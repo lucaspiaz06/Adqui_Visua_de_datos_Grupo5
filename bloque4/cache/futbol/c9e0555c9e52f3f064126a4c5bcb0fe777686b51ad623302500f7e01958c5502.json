@@ -1,0 +1,763 @@
+{
+  "fecha_utc": "2026-12-05T18:38:46.017087+00:00",
+  "recurso": "players/profiles",
+  "parametros": {
+    "search": "ayar",
+    "page": 1
+  },
+  "datos": {
+    "get": "players/profiles",
+    "parameters": {
+      "search": "ayar",
+      "page": 1
+    },
+    "errors": [],
+    "results": 37,
+    "paging": {
+      "current": 1,
+      "total": 1
+    },
+    "response": [
+      {
+        "player": {
+          "id": 21411,
+          "name": "H. Ayari",
+          "firstname": "Hamadi",
+          "lastname": "Ayari",
+          "age": 35,
+          "birth": {
+            "date": "1991-01-08",
+            "place": "La Tronche",
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": "178 cm",
+          "weight": "70 kg",
+          "number": 23,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/21411.png"
+        }
+      },
+      {
+        "player": {
+          "id": 24031,
+          "name": "Khaled Ayari",
+          "firstname": "Khaled",
+          "lastname": "Ayari",
+          "age": 36,
+          "birth": {
+            "date": "1990-01-17",
+            "place": "L'Ariana",
+            "country": "Tunisia"
+          },
+          "nationality": "Tunisia",
+          "height": "180 cm",
+          "weight": "79 kg",
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/24031.png"
+        }
+      },
+      {
+        "player": {
+          "id": 49638,
+          "name": "Aymen Ayari",
+          "firstname": "Aymen",
+          "lastname": "Ayari",
+          "age": 45,
+          "birth": {
+            "date": "1981-03-19",
+            "place": null,
+            "country": "Tunisia"
+          },
+          "nationality": "Tunisia",
+          "height": "186 cm",
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/49638.png"
+        }
+      },
+      {
+        "player": {
+          "id": 49945,
+          "name": "H. Ayaroğlu",
+          "firstname": "Hasan",
+          "lastname": "Ayaroğlu",
+          "age": 31,
+          "birth": {
+            "date": "1995-03-22",
+            "place": "Çankırı",
+            "country": "Türkiye"
+          },
+          "nationality": "Türkiye",
+          "height": "176 cm",
+          "weight": "67 kg",
+          "number": 70,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/49945.png"
+        }
+      },
+      {
+        "player": {
+          "id": 55371,
+          "name": "Reuben Ayarna",
+          "firstname": "Reuben",
+          "lastname": "Ayarna",
+          "age": 41,
+          "birth": {
+            "date": "1985-10-22",
+            "place": "Accra",
+            "country": "Ghana"
+          },
+          "nationality": "Ghana",
+          "height": "178 cm",
+          "weight": "75 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/55371.png"
+        }
+      },
+      {
+        "player": {
+          "id": 57632,
+          "name": "Diego León Ayarza",
+          "firstname": "Diego León",
+          "lastname": "Ayarza",
+          "age": 42,
+          "birth": {
+            "date": "1984-01-16",
+            "place": null,
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "170 cm",
+          "weight": "68 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/57632.png"
+        }
+      },
+      {
+        "player": {
+          "id": 57736,
+          "name": "A. Ayarza",
+          "firstname": "Abdiel Armando",
+          "lastname": "Ayarza Cocanegra",
+          "age": 34,
+          "birth": {
+            "date": "1992-09-12",
+            "place": "Colón",
+            "country": "Panama"
+          },
+          "nationality": "Panama",
+          "height": "185",
+          "weight": "63",
+          "number": 6,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/57736.png"
+        }
+      },
+      {
+        "player": {
+          "id": 101254,
+          "name": "A. Ayari",
+          "firstname": "Ali",
+          "lastname": "Ayari",
+          "age": 36,
+          "birth": {
+            "date": "1990-02-23",
+            "place": null,
+            "country": "Tunisia"
+          },
+          "nationality": "Tunisia",
+          "height": "184 cm",
+          "weight": null,
+          "number": null,
+          "position": "Goalkeeper",
+          "photo": "https://media.api-sports.io/football/players/101254.png"
+        }
+      },
+      {
+        "player": {
+          "id": 144300,
+          "name": "U. Ayar",
+          "firstname": "Umut Kerem",
+          "lastname": "Ayar",
+          "age": 25,
+          "birth": {
+            "date": "2001-08-12",
+            "place": "Sakarya",
+            "country": "Türkiye"
+          },
+          "nationality": "Türkiye",
+          "height": "180 cm",
+          "weight": null,
+          "number": 54,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/144300.png"
+        }
+      },
+      {
+        "player": {
+          "id": 177107,
+          "name": "Y. Ayari",
+          "firstname": "Younes",
+          "lastname": "Ayari",
+          "age": 33,
+          "birth": {
+            "date": "1993-07-02",
+            "place": null,
+            "country": "Belgium"
+          },
+          "nationality": "Belgium",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/177107.png"
+        }
+      },
+      {
+        "player": {
+          "id": 181688,
+          "name": "Asier Lazcano Ayarza",
+          "firstname": "Asier",
+          "lastname": "Lazcano Ayarza",
+          "age": 38,
+          "birth": {
+            "date": "1988-09-01",
+            "place": "Castro Urdiales",
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": "180 cm",
+          "weight": "73 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/181688.png"
+        }
+      },
+      {
+        "player": {
+          "id": 183449,
+          "name": "Ander Ayarza",
+          "firstname": "Ander",
+          "lastname": "Ayarza Cano",
+          "age": 27,
+          "birth": {
+            "date": "1999-03-27",
+            "place": null,
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/183449.png"
+        }
+      },
+      {
+        "player": {
+          "id": 200941,
+          "name": "Sinan Ayar",
+          "firstname": "Sinan",
+          "lastname": "Ayar",
+          "age": 39,
+          "birth": {
+            "date": "1987-08-18",
+            "place": "Samsun",
+            "country": "Turkey"
+          },
+          "nationality": "Turkey",
+          "height": "177 cm",
+          "weight": "68 kg",
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/200941.png"
+        }
+      },
+      {
+        "player": {
+          "id": 206200,
+          "name": "S. Ayari",
+          "firstname": "Seifeddine",
+          "lastname": "Ayari",
+          "age": 37,
+          "birth": {
+            "date": "1989-07-13",
+            "place": null,
+            "country": "Tunisia"
+          },
+          "nationality": "Tunisia",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/206200.png"
+        }
+      },
+      {
+        "player": {
+          "id": 265820,
+          "name": "Y. Ayari",
+          "firstname": "Yasin",
+          "lastname": "Abbas Ayari",
+          "age": 23,
+          "birth": {
+            "date": "2003-10-06",
+            "place": "Solna",
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": "172",
+          "weight": "69",
+          "number": 26,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/265820.png"
+        }
+      },
+      {
+        "player": {
+          "id": 303284,
+          "name": "Hassan Ayari",
+          "firstname": "Hassan",
+          "lastname": "Ayari",
+          "age": 23,
+          "birth": {
+            "date": "2002-12-08",
+            "place": "New York City, New York",
+            "country": "England"
+          },
+          "nationality": "Tunisia",
+          "height": "180 cm",
+          "weight": "74 kg",
+          "number": 11,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/303284.png"
+        }
+      },
+      {
+        "player": {
+          "id": 304565,
+          "name": "A. Ayari",
+          "firstname": "Marcel Amir",
+          "lastname": "Ayari El-Marakbji",
+          "age": 25,
+          "birth": {
+            "date": "2001-09-02",
+            "place": "Uppsala",
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/304565.png"
+        }
+      },
+      {
+        "player": {
+          "id": 309747,
+          "name": "Marcel Amir Ayari El-Marakbji",
+          "firstname": "Marcel Amir",
+          "lastname": "Ayari El-Marakbji",
+          "age": 25,
+          "birth": {
+            "date": "2001-09-02",
+            "place": null,
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/309747.png"
+        }
+      },
+      {
+        "player": {
+          "id": 310411,
+          "name": "Óliver Helguera Ayarza",
+          "firstname": "Óliver",
+          "lastname": "Helguera Ayarza",
+          "age": 22,
+          "birth": {
+            "date": "2003-12-14",
+            "place": null,
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": null,
+          "weight": null,
+          "number": 17,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/310411.png"
+        }
+      },
+      {
+        "player": {
+          "id": 338949,
+          "name": "T. Ayari",
+          "firstname": "Taha",
+          "lastname": "Ayari",
+          "age": 21,
+          "birth": {
+            "date": "2005-05-10",
+            "place": "Solna",
+            "country": "Sweden"
+          },
+          "nationality": "Sweden",
+          "height": "177",
+          "weight": "70",
+          "number": 45,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/338949.png"
+        }
+      },
+      {
+        "player": {
+          "id": 339042,
+          "name": "H. Ayari",
+          "firstname": "Haroun",
+          "lastname": "Ayari",
+          "age": 31,
+          "birth": {
+            "date": "1995-11-12",
+            "place": null,
+            "country": "Tunisia"
+          },
+          "nationality": "Tunisia",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/339042.png"
+        }
+      },
+      {
+        "player": {
+          "id": 350242,
+          "name": "Varad Ayare",
+          "firstname": "Varad",
+          "lastname": "Ayare",
+          "age": 25,
+          "birth": {
+            "date": "2001-12-01",
+            "place": null,
+            "country": "India"
+          },
+          "nationality": "India",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/350242.png"
+        }
+      },
+      {
+        "player": {
+          "id": 378235,
+          "name": "Xabier Ayarza Zuazo",
+          "firstname": "Xabier",
+          "lastname": "Ayarza Zuazo",
+          "age": 56,
+          "birth": {
+            "date": "1970-01-01",
+            "place": null,
+            "country": "Spain"
+          },
+          "nationality": "Spain",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/378235.png"
+        }
+      },
+      {
+        "player": {
+          "id": 403525,
+          "name": "M. Ayari",
+          "firstname": "Mohamed",
+          "lastname": "Ayari",
+          "age": 22,
+          "birth": {
+            "date": "2004-08-17",
+            "place": null,
+            "country": "Tunisia"
+          },
+          "nationality": "Tunisia",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/403525.png"
+        }
+      },
+      {
+        "player": {
+          "id": 440806,
+          "name": "E. Ayarcı",
+          "firstname": null,
+          "lastname": "Ayarcı",
+          "age": 18,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/440806.png"
+        }
+      },
+      {
+        "player": {
+          "id": 461291,
+          "name": "K. Ayari",
+          "firstname": "Khalil",
+          "lastname": "Ayari",
+          "age": 21,
+          "birth": {
+            "date": "2005-02-02",
+            "place": null,
+            "country": "Tunisia"
+          },
+          "nationality": "Tunisia",
+          "height": null,
+          "weight": null,
+          "number": 10,
+          "position": "Attacker",
+          "photo": "https://media.api-sports.io/football/players/461291.png"
+        }
+      },
+      {
+        "player": {
+          "id": 488289,
+          "name": "S. Ayari",
+          "firstname": "Salah",
+          "lastname": "Ayari",
+          "age": 21,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": "Tunisia"
+          },
+          "nationality": "Tunisia",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/488289.png"
+        }
+      },
+      {
+        "player": {
+          "id": 490136,
+          "name": "S. Ayart",
+          "firstname": "Soulaimane",
+          "lastname": "Ayart",
+          "age": 23,
+          "birth": {
+            "date": "2003-05-15",
+            "place": null,
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/490136.png"
+        }
+      },
+      {
+        "player": {
+          "id": 490140,
+          "name": "Youssef Ayart",
+          "firstname": "Youssef",
+          "lastname": "Ayart",
+          "age": 35,
+          "birth": {
+            "date": "1991-05-12",
+            "place": null,
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/490140.png"
+        }
+      },
+      {
+        "player": {
+          "id": 490980,
+          "name": "A. Ayari",
+          "firstname": null,
+          "lastname": null,
+          "age": 16,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 30,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/490980.png"
+        }
+      },
+      {
+        "player": {
+          "id": 533295,
+          "name": "K. Ayari",
+          "firstname": null,
+          "lastname": null,
+          "age": 20,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 7,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/533295.png"
+        }
+      },
+      {
+        "player": {
+          "id": 567691,
+          "name": "S. Ayari",
+          "firstname": null,
+          "lastname": null,
+          "age": 21,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 3,
+          "position": "Defender",
+          "photo": "https://media.api-sports.io/football/players/567691.png"
+        }
+      },
+      {
+        "player": {
+          "id": 568149,
+          "name": "A. Ayari",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 30,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/568149.png"
+        }
+      },
+      {
+        "player": {
+          "id": 590365,
+          "name": "Haroun Ayari",
+          "firstname": null,
+          "lastname": null,
+          "age": 29,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 14,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/590365.png"
+        }
+      },
+      {
+        "player": {
+          "id": 600074,
+          "name": "M. Ayara",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/600074.png"
+        }
+      },
+      {
+        "player": {
+          "id": 613780,
+          "name": "M. Ayara",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/613780.png"
+        }
+      },
+      {
+        "player": {
+          "id": 685907,
+          "name": "U. Ayar",
+          "firstname": null,
+          "lastname": null,
+          "age": null,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": null,
+          "photo": "https://media.api-sports.io/football/players/685907.png"
+        }
+      }
+    ]
+  }
+}

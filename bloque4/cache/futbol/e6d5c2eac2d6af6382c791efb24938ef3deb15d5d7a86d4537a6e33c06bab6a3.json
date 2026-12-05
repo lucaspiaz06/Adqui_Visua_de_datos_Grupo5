@@ -1,0 +1,3421 @@
+{
+  "fecha_utc": "2026-12-05T18:18:39.480502+00:00",
+  "recurso": "teams",
+  "parametros": {
+    "country": "South-Africa"
+  },
+  "datos": {
+    "get": "teams",
+    "parameters": {
+      "country": "South-Africa"
+    },
+    "errors": [],
+    "results": 170,
+    "paging": {
+      "current": 1,
+      "total": 1
+    },
+    "response": [
+      {
+        "team": {
+          "id": 1531,
+          "name": "South Africa",
+          "code": "RSA",
+          "country": "South-Africa",
+          "founded": 1991,
+          "national": true,
+          "logo": "https://media.api-sports.io/football/teams/1531.png"
+        },
+        "venue": {
+          "id": 22436,
+          "name": "FNB Stadium",
+          "address": "Soccer City Avenue",
+          "city": "Johannesburg",
+          "capacity": 94736,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/22436.png"
+        }
+      },
+      {
+        "team": {
+          "id": 1978,
+          "name": "South Africa W",
+          "code": null,
+          "country": "South-Africa",
+          "founded": 1991,
+          "national": true,
+          "logo": "https://media.api-sports.io/football/teams/1978.png"
+        },
+        "venue": {
+          "id": 22723,
+          "name": "UJ Soweto Campus",
+          "address": "Pimville Zone 1",
+          "city": "Pimville",
+          "capacity": 8000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/22723.png"
+        }
+      },
+      {
+        "team": {
+          "id": 2661,
+          "name": "Black Leopards",
+          "code": "BLA",
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2661.png"
+        },
+        "venue": {
+          "id": 1447,
+          "name": "Thohoyandou Stadium",
+          "address": null,
+          "city": "Thohoyandou",
+          "capacity": 40000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/1447.png"
+        }
+      },
+      {
+        "team": {
+          "id": 2662,
+          "name": "Cape Town ALL Stars",
+          "code": null,
+          "country": "South-Africa",
+          "founded": 2022,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2662.png"
+        },
+        "venue": {
+          "id": 11070,
+          "name": "Giant Stadium",
+          "address": "Soshanguve - NNME 1",
+          "city": "Pretoria",
+          "capacity": 18000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/11070.png"
+        }
+      },
+      {
+        "team": {
+          "id": 2663,
+          "name": "FC Cape Town",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2663.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 2664,
+          "name": "Jomo Cosmos",
+          "code": "JOM",
+          "country": "South-Africa",
+          "founded": 1983,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2664.png"
+        },
+        "venue": {
+          "id": 12151,
+          "name": "Tsakane Stadium",
+          "address": "108 Modjadji Street",
+          "city": "Brakpan",
+          "capacity": 5000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/12151.png"
+        }
+      },
+      {
+        "team": {
+          "id": 2665,
+          "name": "Mbombela United",
+          "code": "MBO",
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2665.png"
+        },
+        "venue": {
+          "id": 7261,
+          "name": "KaNyamazane Stadium",
+          "address": "179 Chris Hani Street",
+          "city": "KaNyamazane",
+          "capacity": 15000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/7261.png"
+        }
+      },
+      {
+        "team": {
+          "id": 2666,
+          "name": "Real Kings FC",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2666.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 2667,
+          "name": "Stellenbosch FC",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2667.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 2668,
+          "name": "Witbank Spurs",
+          "code": "WIT",
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2668.png"
+        },
+        "venue": {
+          "id": 7264,
+          "name": "Johann van Riebeeck Stadium (Puma Rugby Stadium)",
+          "address": "Jelico Street",
+          "city": "Witbank",
+          "capacity": 35000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/7264.png"
+        }
+      },
+      {
+        "team": {
+          "id": 2669,
+          "name": "Amazulu",
+          "code": "AMA",
+          "country": "South-Africa",
+          "founded": 1932,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2669.png"
+        },
+        "venue": {
+          "id": 21586,
+          "name": "Moses Mabhida Stadium",
+          "address": "Walter Gilbert Road",
+          "city": "Durban",
+          "capacity": 69957,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/21586.png"
+        }
+      },
+      {
+        "team": {
+          "id": 2670,
+          "name": "Magesi FC",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2670.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 2671,
+          "name": "Milano United",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2671.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 2672,
+          "name": "Mthatha Bucks",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2672.png"
+        },
+        "venue": {
+          "id": 7265,
+          "name": "Mthatha Stadium",
+          "address": "Errol Spring Avenue",
+          "city": "Mthatha",
+          "capacity": 6200,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/7265.png"
+        }
+      },
+      {
+        "team": {
+          "id": 2673,
+          "name": "Royal Eagles",
+          "code": "SIV",
+          "country": "South-Africa",
+          "founded": 2007,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2673.png"
+        },
+        "venue": {
+          "id": 7262,
+          "name": "Chatsworth Stadium",
+          "address": "Chatsworth Circus, Chatsworth",
+          "city": "Durban, KN",
+          "capacity": 35000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/7262.png"
+        }
+      },
+      {
+        "team": {
+          "id": 2674,
+          "name": "Santos FC",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2674.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 2675,
+          "name": "Thanda Royal Zulu FC",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2675.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 2676,
+          "name": "Univ. OF Pretoria FC",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2676.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 2677,
+          "name": "Super Eagles",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2677.png"
+        },
+        "venue": {
+          "id": 1449,
+          "name": "Goble Park Stadium",
+          "address": "Muller Street",
+          "city": "Bethlehem, FS",
+          "capacity": 20000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/1449.png"
+        }
+      },
+      {
+        "team": {
+          "id": 2678,
+          "name": "Ubuntu Cape Town FC",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2678.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 2679,
+          "name": "Uthongathi FC",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2679.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 2680,
+          "name": "Highlands Park FC",
+          "code": null,
+          "country": "South-Africa",
+          "founded": 1959,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2680.png"
+        },
+        "venue": {
+          "id": 1830,
+          "name": "Makhulong Stadium",
+          "address": "Star Street, Makhulong",
+          "city": "Tembisa",
+          "capacity": 20000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/1830.png"
+        }
+      },
+      {
+        "team": {
+          "id": 2681,
+          "name": "Richards BAY FC",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2681.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 2682,
+          "name": "Marumo Gallants",
+          "code": "MIL",
+          "country": "South-Africa",
+          "founded": 1986,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2682.png"
+        },
+        "venue": {
+          "id": 21589,
+          "name": "Free State Toyota Stadium",
+          "address": "Att Horak Avenue",
+          "city": "Bloemfontein, FS",
+          "capacity": 40911,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/21589.png"
+        }
+      },
+      {
+        "team": {
+          "id": 2683,
+          "name": "Ajax Cape Town",
+          "code": "AJA",
+          "country": "South-Africa",
+          "founded": 1999,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2683.png"
+        },
+        "venue": {
+          "id": 11069,
+          "name": "Parow Park Stadium",
+          "address": "Parow",
+          "city": "Cape Town, WC",
+          "capacity": 3000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/11069.png"
+        }
+      },
+      {
+        "team": {
+          "id": 2684,
+          "name": "Maccabi",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2684.png"
+        },
+        "venue": {
+          "id": 7255,
+          "name": "Volkswagen Dobsonville Stadium",
+          "address": "Montlahla and Majova Street, Dobsonville, Soweto",
+          "city": "Johannesburg, GA",
+          "capacity": 24000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/7255.png"
+        }
+      },
+      {
+        "team": {
+          "id": 2685,
+          "name": "Ts Sporting",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2685.png"
+        },
+        "venue": {
+          "id": 7263,
+          "name": "Kabokweni Stadium",
+          "address": null,
+          "city": "Kabokweni",
+          "capacity": 8000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/7263.png"
+        }
+      },
+      {
+        "team": {
+          "id": 2686,
+          "name": "Cape Umoya United FC",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2686.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 2687,
+          "name": "TS Galaxy FC",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2687.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 2688,
+          "name": "Baroka FC",
+          "code": "BAR",
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2688.png"
+        },
+        "venue": {
+          "id": 22436,
+          "name": "Peter Mokaba Stadium",
+          "address": "Webster Street",
+          "city": "Polokwane (Pietersburg)",
+          "capacity": 45264,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/22436.png"
+        }
+      },
+      {
+        "team": {
+          "id": 2689,
+          "name": "Free State Stars",
+          "code": "FRE",
+          "country": "South-Africa",
+          "founded": 1979,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2689.png"
+        },
+        "venue": {
+          "id": 1449,
+          "name": "Goble Park Stadium",
+          "address": "Muller Street",
+          "city": "Bethlehem, FS",
+          "capacity": 20000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/1449.png"
+        }
+      },
+      {
+        "team": {
+          "id": 2690,
+          "name": "Golden Arrows",
+          "code": "GOL",
+          "country": "South-Africa",
+          "founded": 1943,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2690.png"
+        },
+        "venue": {
+          "id": 7256,
+          "name": "Mpumalanga Stadium",
+          "address": "159 Shezi Main Road, Mpumalanga B",
+          "city": "Mpumalanga",
+          "capacity": 3000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/7256.png"
+        }
+      },
+      {
+        "team": {
+          "id": 2691,
+          "name": "Kaizer Chiefs",
+          "code": "KAI",
+          "country": "South-Africa",
+          "founded": 1970,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2691.png"
+        },
+        "venue": {
+          "id": 1443,
+          "name": "FNB Stadium (Soccer City)",
+          "address": "Nasrec Road",
+          "city": "Johannesburg, GA",
+          "capacity": 94736,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/1443.png"
+        }
+      },
+      {
+        "team": {
+          "id": 2692,
+          "name": "Maritzburg Utd",
+          "code": "MAR",
+          "country": "South-Africa",
+          "founded": 1979,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2692.png"
+        },
+        "venue": {
+          "id": 1452,
+          "name": "Harry Gwala Stadium",
+          "address": "Princess Margaret Drive, Pelham",
+          "city": "Pietermaritzburg, KN",
+          "capacity": 22000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/1452.png"
+        }
+      },
+      {
+        "team": {
+          "id": 2693,
+          "name": "Polokwane City",
+          "code": "POL",
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2693.png"
+        },
+        "venue": {
+          "id": 12149,
+          "name": "Old Peter Mokaba Stadium",
+          "address": "Stadium Link 5 Street",
+          "city": "Pietersburg",
+          "capacity": 15000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/12149.png"
+        }
+      },
+      {
+        "team": {
+          "id": 2694,
+          "name": "Supersport United",
+          "code": "SUP",
+          "country": "South-Africa",
+          "founded": 1994,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2694.png"
+        },
+        "venue": {
+          "id": 11256,
+          "name": "TUT Stadium",
+          "address": "Pretoria West",
+          "city": "Pretoria",
+          "capacity": 2500,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/11256.png"
+        }
+      },
+      {
+        "team": {
+          "id": 2695,
+          "name": "Bidvest Wits",
+          "code": "BID",
+          "country": "South-Africa",
+          "founded": 1921,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2695.png"
+        },
+        "venue": {
+          "id": 1455,
+          "name": "BidVest Stadium",
+          "address": "Yale Road, Elizabeth Sturrock Park, Wits",
+          "city": "Johannesburg, GA",
+          "capacity": 15000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/1455.png"
+        }
+      },
+      {
+        "team": {
+          "id": 2696,
+          "name": "Bloem Celtic",
+          "code": "BLO",
+          "country": "South-Africa",
+          "founded": 1969,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2696.png"
+        },
+        "venue": {
+          "id": 11064,
+          "name": "Dr. Petrus Molemela Stadium",
+          "address": "Moshoeshoe Street and Thakalekoala Street, Rocklands",
+          "city": "Bloemfontein, FS",
+          "capacity": 20000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/11064.png"
+        }
+      },
+      {
+        "team": {
+          "id": 2697,
+          "name": "Cape Town City",
+          "code": "BLA",
+          "country": "South-Africa",
+          "founded": 2007,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2697.png"
+        },
+        "venue": {
+          "id": 20575,
+          "name": "DHL Cape Town Stadium",
+          "address": "Vlei Road, Green Point",
+          "city": "Cape Town, WC",
+          "capacity": 69070,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/20575.png"
+        }
+      },
+      {
+        "team": {
+          "id": 2698,
+          "name": "Chippa United",
+          "code": "CHI",
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2698.png"
+        },
+        "venue": {
+          "id": 21587,
+          "name": "Buffalo City Stadium",
+          "address": "Recreation Road, Arcadia",
+          "city": "East London",
+          "capacity": 16000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/21587.png"
+        }
+      },
+      {
+        "team": {
+          "id": 2699,
+          "name": "Mamelodi Sundowns",
+          "code": "MAM",
+          "country": "South-Africa",
+          "founded": 1970,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2699.png"
+        },
+        "venue": {
+          "id": 12712,
+          "name": "Loftus Versfeld Stadium",
+          "address": "Kirkness Road",
+          "city": "Tshwane",
+          "capacity": 51762,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/12712.png"
+        }
+      },
+      {
+        "team": {
+          "id": 2700,
+          "name": "Orlando Pirates",
+          "code": "ORL",
+          "country": "South-Africa",
+          "founded": 1937,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2700.png"
+        },
+        "venue": {
+          "id": 1453,
+          "name": "Orlando Stadium",
+          "address": "Mooki Street and Valley Road, Orlando East, Soweto",
+          "city": "Johannesburg, GA",
+          "capacity": 40000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/1453.png"
+        }
+      },
+      {
+        "team": {
+          "id": 2701,
+          "name": "Platinum Stars",
+          "code": "PLA",
+          "country": "South-Africa",
+          "founded": 1998,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/2701.png"
+        },
+        "venue": {
+          "id": 1454,
+          "name": "Royal Bafokeng Stadium",
+          "address": "R565 (Sun City Road)",
+          "city": "Phokeng, NW",
+          "capacity": 44530,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/1454.png"
+        }
+      },
+      {
+        "team": {
+          "id": 4905,
+          "name": "Stellenbosch",
+          "code": "STE",
+          "country": "South-Africa",
+          "founded": 1980,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/4905.png"
+        },
+        "venue": {
+          "id": 12714,
+          "name": "Danie Craven Stadium",
+          "address": "Coetzenburg St.",
+          "city": "Stellenbosch",
+          "capacity": 16000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/12714.png"
+        }
+      },
+      {
+        "team": {
+          "id": 8074,
+          "name": "TS Galaxy",
+          "code": null,
+          "country": "South-Africa",
+          "founded": 2015,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/8074.png"
+        },
+        "venue": {
+          "id": 12715,
+          "name": "Mbombela Stadium",
+          "address": null,
+          "city": "Nelspruit",
+          "capacity": 43589,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/12715.png"
+        }
+      },
+      {
+        "team": {
+          "id": 10195,
+          "name": "South Africa U23",
+          "code": null,
+          "country": "South-Africa",
+          "founded": 1991,
+          "national": true,
+          "logo": "https://media.api-sports.io/football/teams/10195.png"
+        },
+        "venue": {
+          "id": 1443,
+          "name": "FNB Stadium (Soccer City)",
+          "address": "Nasrec Road",
+          "city": "Johannesburg, GA",
+          "capacity": 94736,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/1443.png"
+        }
+      },
+      {
+        "team": {
+          "id": 10303,
+          "name": "South Africa U20",
+          "code": "SOU",
+          "country": "South-Africa",
+          "founded": 1991,
+          "national": true,
+          "logo": "https://media.api-sports.io/football/teams/10303.png"
+        },
+        "venue": {
+          "id": 337,
+          "name": "Estadio El Teniente",
+          "address": "Avenida Capitán Ramón Freire",
+          "city": "Rancagua",
+          "capacity": 14450,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/337.png"
+        }
+      },
+      {
+        "team": {
+          "id": 10558,
+          "name": "Amavarara",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/10558.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 10559,
+          "name": "Cape Umoya United",
+          "code": null,
+          "country": "South-Africa",
+          "founded": 2018,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/10559.png"
+        },
+        "venue": {
+          "id": 11069,
+          "name": "Parow Park Stadium",
+          "address": "Parow",
+          "city": "Cape Town, WC",
+          "capacity": 3000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/11069.png"
+        }
+      },
+      {
+        "team": {
+          "id": 10560,
+          "name": "Happy Wanderers",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/10560.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 10561,
+          "name": "Hungry Lions",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/10561.png"
+        },
+        "venue": {
+          "id": 21588,
+          "name": "Suzuki Stadium",
+          "address": "20 Jacobus Smit Avenue, New Park",
+          "city": "Kimberley",
+          "capacity": 18000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/21588.png"
+        }
+      },
+      {
+        "team": {
+          "id": 10562,
+          "name": "JDR Stars",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/10562.png"
+        },
+        "venue": {
+          "id": 11070,
+          "name": "Giant Stadium",
+          "address": "Soshanguve - NNME 1",
+          "city": "Pretoria",
+          "capacity": 18000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/11070.png"
+        }
+      },
+      {
+        "team": {
+          "id": 10563,
+          "name": "Moroka Swallows",
+          "code": "MOR",
+          "country": "South-Africa",
+          "founded": 1947,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/10563.png"
+        },
+        "venue": {
+          "id": 20577,
+          "name": "Dobsonville Stadium",
+          "address": "Montlahla and Majova Street, Dobsonville, Soweto",
+          "city": "Johannesburg, GA",
+          "capacity": 24000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/20577.png"
+        }
+      },
+      {
+        "team": {
+          "id": 10564,
+          "name": "NWU Students",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/10564.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 10565,
+          "name": "Passion",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/10565.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 10566,
+          "name": "Royal AM",
+          "code": null,
+          "country": "South-Africa",
+          "founded": 2015,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/10566.png"
+        },
+        "venue": {
+          "id": 1452,
+          "name": "Harry Gwala Stadium",
+          "address": "Princess Margaret Drive, Pelham",
+          "city": "Pietermaritzburg, KN",
+          "capacity": 22000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/1452.png"
+        }
+      },
+      {
+        "team": {
+          "id": 10567,
+          "name": "Richards Bay",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/10567.png"
+        },
+        "venue": {
+          "id": 1445,
+          "name": "King Goodwill Zwelithini Stadium",
+          "address": "Mangosuthu Highway, Umlazi",
+          "city": "Durban, KN",
+          "capacity": 14500,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/1445.png"
+        }
+      },
+      {
+        "team": {
+          "id": 10568,
+          "name": "Steenberg United",
+          "code": null,
+          "country": "South-Africa",
+          "founded": 2003,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/10568.png"
+        },
+        "venue": {
+          "id": 11071,
+          "name": "Idas Valley Sports Ground",
+          "address": "28 Bloekom Avenue, Idasvallei",
+          "city": "Stellenbosch",
+          "capacity": 2500,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/11071.png"
+        }
+      },
+      {
+        "team": {
+          "id": 10569,
+          "name": "University of Pretoria",
+          "code": "PRE",
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/10569.png"
+        },
+        "venue": {
+          "id": 20218,
+          "name": "Tuks Stadium",
+          "address": "South Street, Hatfield",
+          "city": "Pretoria (Tshwane)",
+          "capacity": 15000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/20218.png"
+        }
+      },
+      {
+        "team": {
+          "id": 10570,
+          "name": "Uthongathi",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/10570.png"
+        },
+        "venue": {
+          "id": 7259,
+          "name": "Princess Magogo Stadium",
+          "address": "Nyala Road, KwaMashu",
+          "city": "Durban",
+          "capacity": 12000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/7259.png"
+        }
+      },
+      {
+        "team": {
+          "id": 10571,
+          "name": "VUT Students",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/10571.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 10572,
+          "name": "Zizwe United",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/10572.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 10573,
+          "name": "Boyne Tigers",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/10573.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 10574,
+          "name": "NC Pro's",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/10574.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 10575,
+          "name": "The Magic",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/10575.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 10576,
+          "name": "Tjakastad Junior Shepard",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/10576.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 10577,
+          "name": "Tornado",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/10577.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 10578,
+          "name": "Ubuntu Cape Town",
+          "code": null,
+          "country": "South-Africa",
+          "founded": 2006,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/10578.png"
+        },
+        "venue": {
+          "id": 7254,
+          "name": "Athlone Stadium",
+          "address": "Cross Boulevard, off Klipfontein Road, Athlone",
+          "city": "Cape Town, WC",
+          "capacity": 35000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/7254.png"
+        }
+      },
+      {
+        "team": {
+          "id": 10579,
+          "name": "Umvoti",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/10579.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 10580,
+          "name": "EC Bees",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/10580.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 10581,
+          "name": "Mariveni United",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/10581.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 10582,
+          "name": "Orbit College",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/10582.png"
+        },
+        "venue": {
+          "id": 21590,
+          "name": "Olympia Park",
+          "address": "Hedeira Road",
+          "city": "Rustenburg, NW",
+          "capacity": 32000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/21590.png"
+        }
+      },
+      {
+        "team": {
+          "id": 10583,
+          "name": "Phiva Young Stars",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/10583.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 10584,
+          "name": "Young Tigers",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/10584.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 15537,
+          "name": "Sekhukhune United",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/15537.png"
+        },
+        "venue": {
+          "id": 22436,
+          "name": "Peter Mokaba Stadium",
+          "address": "Webster Street",
+          "city": "Pietersburg",
+          "capacity": 45264,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/22436.png"
+        }
+      },
+      {
+        "team": {
+          "id": 15538,
+          "name": "Bizana Pondo Chiefs",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/15538.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 15539,
+          "name": "Pretoria Callies",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/15539.png"
+        },
+        "venue": {
+          "id": 11256,
+          "name": "TUT Stadium",
+          "address": "Pretoria West",
+          "city": "Pretoria",
+          "capacity": 2500,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/11256.png"
+        }
+      },
+      {
+        "team": {
+          "id": 15985,
+          "name": "AmaZulu U23",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/15985.png"
+        },
+        "venue": {
+          "id": 1445,
+          "name": "King Goodwill Zwelithini Stadium",
+          "address": "Mangosuthu Highway, Umlazi",
+          "city": "Durban, KN",
+          "capacity": 14500,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/1445.png"
+        }
+      },
+      {
+        "team": {
+          "id": 15986,
+          "name": "Baroka U23",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/15986.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 15987,
+          "name": "Black Leopards U23",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/15987.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 15988,
+          "name": "Bloemfontein Celtic U23",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/15988.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 15989,
+          "name": "Cape Town City U23",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/15989.png"
+        },
+        "venue": {
+          "id": 19171,
+          "name": "Malta Park",
+          "address": "Station Road, Observatory",
+          "city": "Cape Town, WC",
+          "capacity": 1000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/19171.png"
+        }
+      },
+      {
+        "team": {
+          "id": 15990,
+          "name": "Chippa United U23",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/15990.png"
+        },
+        "venue": {
+          "id": 19172,
+          "name": "Wolfson Stadium",
+          "address": "ERF1347 Stofile Street",
+          "city": "Ibhayi, Kwazakhele",
+          "capacity": 10000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/19172.png"
+        }
+      },
+      {
+        "team": {
+          "id": 15991,
+          "name": "Golden Arrows U23",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/15991.png"
+        },
+        "venue": {
+          "id": 1450,
+          "name": "Sugar Ray Xulu Stadium",
+          "address": "Wyebank Road, Clermont",
+          "city": "Durban",
+          "capacity": 8000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/1450.png"
+        }
+      },
+      {
+        "team": {
+          "id": 15992,
+          "name": "Kaizer Chiefs U23",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/15992.png"
+        },
+        "venue": {
+          "id": 1443,
+          "name": "FNB Stadium (Soccer City)",
+          "address": "Nasrec Road",
+          "city": "Johannesburg, GA",
+          "capacity": 94736,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/1443.png"
+        }
+      },
+      {
+        "team": {
+          "id": 15993,
+          "name": "Mamelodi Sundowns U23",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/15993.png"
+        },
+        "venue": {
+          "id": 1451,
+          "name": "Lucas Masterpieces Moripe Stadium",
+          "address": "Maunde Street and Hahla Street, Atteridgeville",
+          "city": "Pretoria, GT",
+          "capacity": 28900,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/1451.png"
+        }
+      },
+      {
+        "team": {
+          "id": 15994,
+          "name": "Durban City U23",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/15994.png"
+        },
+        "venue": {
+          "id": 1452,
+          "name": "Harry Gwala Stadium",
+          "address": "Princess Margaret Drive, Pelham",
+          "city": "Pietermaritzburg, KN",
+          "capacity": 22000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/1452.png"
+        }
+      },
+      {
+        "team": {
+          "id": 15995,
+          "name": "Orlando Pirates U23",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/15995.png"
+        },
+        "venue": {
+          "id": 19173,
+          "name": "Rand Stadium",
+          "address": "Turf Road and Rosettenville Road, Pioneer Park",
+          "city": "Johannesburg, GA",
+          "capacity": 25000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/19173.png"
+        }
+      },
+      {
+        "team": {
+          "id": 15996,
+          "name": "Stellenbosch U23",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/15996.png"
+        },
+        "venue": {
+          "id": 11071,
+          "name": "Idas Valley Sports Ground",
+          "address": "28 Bloekom Avenue, Idasvallei",
+          "city": "Stellenbosch",
+          "capacity": 2500,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/11071.png"
+        }
+      },
+      {
+        "team": {
+          "id": 15997,
+          "name": "SuperSport United U23",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/15997.png"
+        },
+        "venue": {
+          "id": 11256,
+          "name": "TUT Stadium",
+          "address": "Pretoria West",
+          "city": "Pretoria",
+          "capacity": 2500,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/11256.png"
+        }
+      },
+      {
+        "team": {
+          "id": 15998,
+          "name": "Swallows U23",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/15998.png"
+        },
+        "venue": {
+          "id": 7255,
+          "name": "Volkswagen Dobsonville Stadium",
+          "address": "Montlahla and Majova Street, Dobsonville, Soweto",
+          "city": "Johannesburg, GA",
+          "capacity": 24000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/7255.png"
+        }
+      },
+      {
+        "team": {
+          "id": 15999,
+          "name": "TS Galaxy U23",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/15999.png"
+        },
+        "venue": {
+          "id": 19174,
+          "name": "Solomon Mahlangu Stadium",
+          "address": "Solomon Mahlangu Road",
+          "city": "KwaMhlanga",
+          "capacity": 5000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/19174.png"
+        }
+      },
+      {
+        "team": {
+          "id": 16000,
+          "name": "TTM U23",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/16000.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 17356,
+          "name": "Platinum City Rovers",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/17356.png"
+        },
+        "venue": {
+          "id": 7260,
+          "name": "Profert Olën Park",
+          "address": "Stasie Road, Van Der Hoffpark",
+          "city": "Potchefstroom",
+          "capacity": 22000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/7260.png"
+        }
+      },
+      {
+        "team": {
+          "id": 17357,
+          "name": "Venda FC",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/17357.png"
+        },
+        "venue": {
+          "id": 1447,
+          "name": "Thohoyandou Stadium",
+          "address": null,
+          "city": "Thohoyandou",
+          "capacity": 40000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/1447.png"
+        }
+      },
+      {
+        "team": {
+          "id": 17620,
+          "name": "TTM",
+          "code": null,
+          "country": "South-Africa",
+          "founded": 2021,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/17620.png"
+        },
+        "venue": {
+          "id": 1447,
+          "name": "Thohoyandou Stadium",
+          "address": null,
+          "city": "Thohoyandou",
+          "capacity": 40000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/1447.png"
+        }
+      },
+      {
+        "team": {
+          "id": 17717,
+          "name": "Marumo Gallants U23",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/17717.png"
+        },
+        "venue": {
+          "id": 22528,
+          "name": "Old Peter Mokaba Stadium",
+          "address": "Stadium Link 5 Street",
+          "city": "Polokwane (Pietersburg)",
+          "capacity": 15000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/22528.png"
+        }
+      },
+      {
+        "team": {
+          "id": 17718,
+          "name": "Royal AM U23",
+          "code": null,
+          "country": "South-Africa",
+          "founded": 2015,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/17718.png"
+        },
+        "venue": {
+          "id": 7256,
+          "name": "Mpumalanga Stadium",
+          "address": "159 Shezi Main Road, Mpumalanga B",
+          "city": "Mpumalanga",
+          "capacity": 3000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/7256.png"
+        }
+      },
+      {
+        "team": {
+          "id": 17719,
+          "name": "Sekhukhune United U23",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/17719.png"
+        },
+        "venue": {
+          "id": 12151,
+          "name": "Tsakane Stadium",
+          "address": "108 Modjadji Street",
+          "city": "Brakpan",
+          "capacity": 5000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/12151.png"
+        }
+      },
+      {
+        "team": {
+          "id": 18397,
+          "name": "African All Stars",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/18397.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 18398,
+          "name": "Black Eagles",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/18398.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 18399,
+          "name": "Mathaithai",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/18399.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 18400,
+          "name": "Sinenkani",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/18400.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 18401,
+          "name": "Sivutsa",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/18401.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 18402,
+          "name": "Summerfield",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/18402.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 19997,
+          "name": "Casric Stars",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/19997.png"
+        },
+        "venue": {
+          "id": 19174,
+          "name": "Solomon Mahlangu Stadium",
+          "address": "Solomon Mahlangu Road",
+          "city": "KwaMhlanga",
+          "capacity": 5000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/19174.png"
+        }
+      },
+      {
+        "team": {
+          "id": 19998,
+          "name": "MM Platinum",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/19998.png"
+        },
+        "venue": {
+          "id": 20577,
+          "name": "Dobsonville Stadium",
+          "address": "Montlahla and Majova Street, Dobsonville, Soweto",
+          "city": "Johannesburg, GA",
+          "capacity": 24000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/20577.png"
+        }
+      },
+      {
+        "team": {
+          "id": 19999,
+          "name": "Magesi",
+          "code": null,
+          "country": "South-Africa",
+          "founded": 2011,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/19999.png"
+        },
+        "venue": {
+          "id": 12149,
+          "name": "Old Peter Mokaba Stadium",
+          "address": "Stadium Link 5 Street",
+          "city": "Pietersburg",
+          "capacity": 15000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/12149.png"
+        }
+      },
+      {
+        "team": {
+          "id": 20296,
+          "name": "Richards Bay U23",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/20296.png"
+        },
+        "venue": {
+          "id": 7256,
+          "name": "Mpumalanga Stadium",
+          "address": "159 Shezi Main Road, Mpumalanga B",
+          "city": "Mpumalanga",
+          "capacity": 3000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/7256.png"
+        }
+      },
+      {
+        "team": {
+          "id": 20833,
+          "name": "Dondol Stars",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/20833.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 20836,
+          "name": "IK Zenith",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/20836.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 20841,
+          "name": "Clarewood JPM",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/20841.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 20842,
+          "name": "Mkhambathi",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/20842.png"
+        },
+        "venue": {
+          "id": 19453,
+          "name": "Rasenplat Kästorf A - Platz",
+          "address": "Am Sandberge 4",
+          "city": "Gifhorn",
+          "capacity": 1000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/19453.png"
+        }
+      },
+      {
+        "team": {
+          "id": 21102,
+          "name": "Liver Brothers",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/21102.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 21300,
+          "name": "South Africa U17",
+          "code": null,
+          "country": "South-Africa",
+          "founded": 1991,
+          "national": true,
+          "logo": "https://media.api-sports.io/football/teams/21300.png"
+        },
+        "venue": {
+          "id": 2253,
+          "name": "Stade Père-Jégo",
+          "address": "Boulevard Omar Al Khiam / Al Abtal",
+          "city": "Casablanca",
+          "capacity": 10000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/2253.png"
+        }
+      },
+      {
+        "team": {
+          "id": 22234,
+          "name": "Milford FC",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/22234.png"
+        },
+        "venue": {
+          "id": 7259,
+          "name": "Princess Magogo Stadium",
+          "address": "Nyala Road, KwaMashu",
+          "city": "Durban",
+          "capacity": 12000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/7259.png"
+        }
+      },
+      {
+        "team": {
+          "id": 22235,
+          "name": "Upington City",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/22235.png"
+        },
+        "venue": {
+          "id": 21588,
+          "name": "Suzuki Stadium",
+          "address": "20 Jacobus Smit Avenue, New Park",
+          "city": "Kimberley",
+          "capacity": 18000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/21588.png"
+        }
+      },
+      {
+        "team": {
+          "id": 22377,
+          "name": "Cape Town Spurs U23",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/22377.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 22378,
+          "name": "Polokwane City U23",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/22378.png"
+        },
+        "venue": {
+          "id": 22528,
+          "name": "Old Peter Mokaba Stadium",
+          "address": "Stadium Link 5 Street",
+          "city": "Polokwane (Pietersburg)",
+          "capacity": 15000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/22528.png"
+        }
+      },
+      {
+        "team": {
+          "id": 22914,
+          "name": "Classic",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/22914.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 23047,
+          "name": "D’General",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/23047.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 23048,
+          "name": "Madridtas",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/23048.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 23049,
+          "name": "Paarl United",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/23049.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 23050,
+          "name": "Ravens",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/23050.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 23064,
+          "name": "Spain FC",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/23064.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 23072,
+          "name": "Crystal Lake",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/23072.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 24757,
+          "name": "Durban City",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/24757.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 24758,
+          "name": "Highbury",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/24758.png"
+        },
+        "venue": {
+          "id": 22326,
+          "name": "Gelvandale Stadium",
+          "address": "Liebenberg Road, Gelvandale",
+          "city": "Port Elizabeth",
+          "capacity": 3000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/22326.png"
+        }
+      },
+      {
+        "team": {
+          "id": 24759,
+          "name": "Kruger United",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/24759.png"
+        },
+        "venue": {
+          "id": 12715,
+          "name": "Mbombela Stadium",
+          "address": null,
+          "city": "Nelspruit",
+          "capacity": 43589,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/12715.png"
+        }
+      },
+      {
+        "team": {
+          "id": 24760,
+          "name": "Leruma United",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/24760.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 24881,
+          "name": "Magesi U23",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/24881.png"
+        },
+        "venue": {
+          "id": 22529,
+          "name": "Seshego Stadium",
+          "address": "Seshego Township",
+          "city": "Polokwane (Pietersburg)",
+          "capacity": 15000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/22529.png"
+        }
+      },
+      {
+        "team": {
+          "id": 25376,
+          "name": "Mamelodi Sundowns W",
+          "code": null,
+          "country": "South-Africa",
+          "founded": 2009,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/25376.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 25378,
+          "name": "UWC W",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/25378.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 25525,
+          "name": "Free Agents",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/25525.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 25526,
+          "name": "Lerumo Lions",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/25526.png"
+        },
+        "venue": {
+          "id": 21590,
+          "name": "Olympia Park",
+          "address": "Hedeira Road",
+          "city": "Rustenburg, NW",
+          "capacity": 32000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/21590.png"
+        }
+      },
+      {
+        "team": {
+          "id": 25527,
+          "name": "Mighty Eagles",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/25527.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 25528,
+          "name": "Sibanye",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/25528.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 25529,
+          "name": "The Bees",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/25529.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 25530,
+          "name": "Mpheni",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/25530.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 26098,
+          "name": "Vasco da Gama",
+          "code": null,
+          "country": "South-Africa",
+          "founded": 1980,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/26098.png"
+        },
+        "venue": {
+          "id": 3706,
+          "name": "Coetzenburg Stadium",
+          "address": "Suidwal Road, Coetzenburg",
+          "city": "Stellenbosch, WC",
+          "capacity": 8000,
+          "surface": "grass",
+          "image": "https://media.api-sports.io/football/venues/3706.png"
+        }
+      },
+      {
+        "team": {
+          "id": 26299,
+          "name": "Siwelele",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/26299.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 26396,
+          "name": "Gomora United FC",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/26396.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 26397,
+          "name": "Midlands Wanderers",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/26397.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 26434,
+          "name": "Leicesterfield",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/26434.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 26501,
+          "name": "Orbit College U23",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/26501.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 26576,
+          "name": "Siwelele U23",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/26576.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 27220,
+          "name": "South Africa U17 W",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/27220.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 27433,
+          "name": "Army Rocket",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/27433.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 27434,
+          "name": "Cardinals",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/27434.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 27435,
+          "name": "Jacksa Spears",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/27435.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 27436,
+          "name": "Luthuli Brigades",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/27436.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 27437,
+          "name": "SSU M-17",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/27437.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 28235,
+          "name": "Hope FC",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/28235.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 28236,
+          "name": "NWU FC",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/28236.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 28350,
+          "name": "City Lads W",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/28350.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 28351,
+          "name": "Copperbelt Ladies W",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/28351.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 28352,
+          "name": "Diepkloof W",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/28352.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 28353,
+          "name": "Ezemvelo W",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/28353.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 28354,
+          "name": "First Touch W",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/28354.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 28355,
+          "name": "JVW FC W",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/28355.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 28356,
+          "name": "Pretoria U. W",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/28356.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 28357,
+          "name": "Ramatlaohle W",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/28357.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 28358,
+          "name": "Richmond United W",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/28358.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 28359,
+          "name": "Stellenbosch W",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/28359.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 28360,
+          "name": "TS Galaxy W",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/28360.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 28361,
+          "name": "Tshwane University W",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/28361.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 28362,
+          "name": "University of Fort Hare W",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/28362.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 28363,
+          "name": "University of Johannesburg W",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/28363.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 28443,
+          "name": "Kruger United U23",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/28443.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      },
+      {
+        "team": {
+          "id": 28444,
+          "name": "Milford FC U23",
+          "code": null,
+          "country": "South-Africa",
+          "founded": null,
+          "national": false,
+          "logo": "https://media.api-sports.io/football/teams/28444.png"
+        },
+        "venue": {
+          "id": null,
+          "name": null,
+          "address": null,
+          "city": null,
+          "capacity": null,
+          "surface": null,
+          "image": null
+        }
+      }
+    ]
+  }
+}

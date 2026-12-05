@@ -1,0 +1,83 @@
+{
+  "fecha_utc": "2026-12-05T18:07:11.040033+00:00",
+  "recurso": "players/profiles",
+  "parametros": {
+    "search": "ndez",
+    "page": 1
+  },
+  "datos": {
+    "get": "players/profiles",
+    "parameters": {
+      "search": "ndez",
+      "page": 1
+    },
+    "errors": [],
+    "results": 3,
+    "paging": {
+      "current": 1,
+      "total": 1
+    },
+    "response": [
+      {
+        "player": {
+          "id": 195730,
+          "name": "B. Nsimba Ndezi",
+          "firstname": "Brandon",
+          "lastname": "Nsimba Ndezi",
+          "age": 26,
+          "birth": {
+            "date": "2000-01-09",
+            "place": null,
+            "country": "France"
+          },
+          "nationality": "France",
+          "height": "183",
+          "weight": null,
+          "number": 18,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/195730.png"
+        }
+      },
+      {
+        "player": {
+          "id": 525518,
+          "name": "E. HernÃ¡ndez",
+          "firstname": "José Eduardo",
+          "lastname": "Hernández Ramírez",
+          "age": 22,
+          "birth": {
+            "date": "2004-01-13",
+            "place": "San Miguel",
+            "country": "El Salvador"
+          },
+          "nationality": "El Salvador",
+          "height": null,
+          "weight": null,
+          "number": null,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/525518.png"
+        }
+      },
+      {
+        "player": {
+          "id": 535348,
+          "name": "B. Ndezi",
+          "firstname": null,
+          "lastname": null,
+          "age": 25,
+          "birth": {
+            "date": null,
+            "place": null,
+            "country": null
+          },
+          "nationality": null,
+          "height": null,
+          "weight": null,
+          "number": 18,
+          "position": "Midfielder",
+          "photo": "https://media.api-sports.io/football/players/535348.png"
+        }
+      }
+    ]
+  }
+}
