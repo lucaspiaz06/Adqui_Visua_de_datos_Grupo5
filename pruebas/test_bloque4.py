@@ -10,7 +10,7 @@ from unittest.mock import Mock, patch
 
 import pandas as pd
 
-RUTA = Path(__file__).resolve().parents[1] / "bloque4/bloque4.py"
+RUTA = Path(__file__).resolve().parents[1] / "bloque4/bloque4_grupo5.py"
 spec = importlib.util.spec_from_file_location("bloque4", RUTA)
 b4 = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(b4)
@@ -39,8 +39,23 @@ class PruebasBloque4(unittest.TestCase):
         ejemplo = pd.DataFrame({"liga": [b4.LIGAS[140], b4.OTRAS, b4.SIN_CLASIFICAR]})
         resumen = b4.comparacion_historica(ejemplo)
         self.assertEqual(resumen.iloc[-1].cinco_ligas, 1)
-        self.assertEqual(resumen.iloc[-1].sin_clasificar, 1)
-        self.assertAlmostEqual(resumen.iloc[-1].porcentaje, 100 / 3)
+        self.assertEqual(resumen.iloc[-1].pendientes_sin_pais, 1)
+        self.assertAlmostEqual(resumen.iloc[-1].porcentaje_minimo, 100 / 3)
+        self.assertAlmostEqual(resumen.iloc[-1].porcentaje_max_absoluto, 200 / 3)
+
+    def test_rangos_por_liga_usan_el_pais_del_club(self):
+        ejemplo = pd.DataFrame({"liga": [b4.LIGAS[135], b4.SIN_CLASIFICAR, b4.SIN_CLASIFICAR, b4.SIN_CLASIFICAR],
+                                "pais_club_api": ["Italy", "Italy", "Brazil", ""]})
+        rangos, sin_pais = b4.rangos_ligas(ejemplo)
+        italia = rangos.set_index("liga").loc[b4.LIGAS[135]]
+        self.assertEqual((italia.confirmados, italia.pendientes_mismo_pais, italia.maximo), (1, 1, 2))
+        self.assertEqual(sin_pais, 2)
+
+    def test_contraste_chi2(self):
+        # Valores de referencia calculados con scipy.stats.chisquare
+        _, p, _ = b4.contraste_chi2([39, 35, 30, 25], [90.25, 91, 92, 92])
+        self.assertAlmostEqual(p, 0.28782, places=4)
+        self.assertAlmostEqual(b4.chi2_sf(3.841459, 1), 0.05, places=5)
 
     def test_meses_sin_imputar_y_con_ceros(self):
         ejemplo = pd.DataFrame({"fecha_nacimiento": ["2000-01-03", "2000-12-04", None]})
@@ -153,10 +168,11 @@ class PruebasBloque4(unittest.TestCase):
         self.assertEqual(cobertura.loc["A", "cobertura_fechas"], 50)
         self.assertEqual(cobertura.loc["B", "cobertura_fechas"], 0)
         figura = b4.grafico_historico(ejemplo)
-        self.assertAlmostEqual(figura.data[-1].y[0], 100/3)
-        self.assertAlmostEqual(figura.data[-1].y[1], 200/3)
-        self.assertEqual(len(figura.data[-1].y), 2)
-        self.assertIn("dirección del cambio queda indeterminada", b4.conclusion_historica(ejemplo))
+        tramos = [list(t.y) for t in figura.data if t.x is not None and list(t.x) == [2026, 2026]]
+        self.assertEqual(len(tramos), 2)
+        self.assertAlmostEqual(max(max(t) for t in tramos), 200/3)
+        self.assertAlmostEqual(min(min(t) for t in tramos), 100/3)
+        self.assertIn("harían falta", b4.conclusion_historica(ejemplo))
 
     def test_un_catalogo_rechazado_no_cancela_otros(self):
         api = Mock(consultas=0, paginacion=[])

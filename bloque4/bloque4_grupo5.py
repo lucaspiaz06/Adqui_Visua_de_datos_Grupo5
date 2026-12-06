@@ -1,9 +1,10 @@
 """Adquisición y Visualización de Datos. Bloque 4. Grupo 5.
 Carlos Montero y Lucas Piñon.
 
-Dashboard: python -m streamlit run bloque4.py
-Extracción geográfica: python bloque4.py --estadios datos/partidosWC26.xlsx
-Extracción de fútbol: python bloque4.py --futbol
+Dashboard:             python -m streamlit run bloque4_grupo5.py
+Extracción geográfica: python bloque4_grupo5.py --estadios datos/partidosWC26.xlsx
+Extracción de fútbol:  python bloque4_grupo5.py --futbol
+Tablas y conclusiones: python bloque4_grupo5.py --exportar
 
 Las consultas se guardan en JSON para no repetirlas. La clave API_FOOTBALL_KEY
 se obtiene del entorno o del archivo .env, que nunca debe subirse a Git.
@@ -14,6 +15,7 @@ import argparse
 import hashlib
 import getpass
 import json
+import math
 import os
 import re
 import time
@@ -28,6 +30,7 @@ import plotly.graph_objects as go
 import requests
 
 BASE = Path(__file__).resolve().parent
+SCRIPT = Path(__file__).name
 LIGAS = {140: "España · LaLiga", 39: "Inglaterra · Premier League",
          78: "Alemania · Bundesliga", 135: "Italia · Serie A", 61: "Francia · Ligue 1"}
 MESES = ["Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio", "Julio",
@@ -188,7 +191,7 @@ class ClienteFootball:
         if ruta.exists():
             return leer_json(ruta, {})["datos"]
         if not self.clave:
-            raise ValueError("Falta API_FOOTBALL_KEY en el entorno o en bloque4/.env.")
+            raise ValueError(f"Falta API_FOOTBALL_KEY en el entorno o en el archivo .env junto a {SCRIPT}.")
         if self.consultas >= self.max_consultas:
             raise LimiteConsultas("Límite de esta ejecución alcanzado. Se conserva la caché; continúa cuando se renueve la cuota.")
         # El plan gratuito limita también las peticiones por minuto.
@@ -532,22 +535,315 @@ def grafico_mapa(tabla, limite_partidos, limite_goles):
 
 
 # 3. ANÁLISIS Y VISUALIZACIONES
+# Días medios de cada mes (febrero incluye los bisiestos): si el mes de nacimiento
+# no influyera, cada mes recibiría jugadores en proporción a sus días.
+DIAS_MES = [31, 28.25, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
+TRIMESTRES = ["Ene-Mar", "Abr-Jun", "Jul-Sep", "Oct-Dic"]
+# Asociación del país del club en la API -> liga de las cinco a la que podría pertenecer.
+# Solo se usa para acotar los casos pendientes, nunca para clasificarlos.
+PAIS_LIGA = {"england": LIGAS[39], "wales": LIGAS[39], "spain": LIGAS[140], "andorra": LIGAS[140],
+             "germany": LIGAS[78], "italy": LIGAS[135], "san marino": LIGAS[135],
+             "france": LIGAS[61], "monaco": LIGAS[61]}
+HISTORICO = [("2018", 736, 385), ("2022", 831, 417)]  # Datos del enunciado
+
+
+def chi2_sf(estadistico, grados):
+    """P(X >= estadístico) en una chi-cuadrado. Serie de la gamma incompleta, sin SciPy."""
+    if estadistico <= 0:
+        return 1.0
+    a, z = grados / 2, estadistico / 2
+    termino = suma = 1 / a
+    for n in range(1, 2000):
+        termino *= z / (a + n)
+        suma += termino
+        if termino < suma * 1e-13:
+            break
+    inferior = math.exp(-z + a * math.log(z) - math.lgamma(a)) * suma
+    return min(1.0, max(0.0, 1 - inferior))
+
+
+def contraste_chi2(observados, pesos):
+    """Bondad de ajuste frente a un reparto proporcional a 'pesos'."""
+    n, total = sum(observados), sum(pesos)
+    esperados = [n * w / total for w in pesos]
+    estadistico = sum((o - e) ** 2 / e for o, e in zip(observados, esperados))
+    return estadistico, chi2_sf(estadistico, len(observados) - 1), esperados
+
+
+def intervalo_wilson(k, n, z=1.96):
+    """Intervalo de confianza del 95 % para una proporción (Wilson)."""
+    if not n:
+        return 0.0, 0.0
+    p = k / n
+    centro = (p + z**2 / (2 * n)) / (1 + z**2 / n)
+    margen = z * math.sqrt(p * (1 - p) / n + z**2 / (4 * n**2)) / (1 + z**2 / n)
+    return centro - margen, centro + margen
+
+
 def resumen_nacimientos(tabla):
     fechas = pd.to_datetime(tabla["fecha_nacimiento"], errors="coerce")
     conteos = fechas.dt.month.value_counts().reindex(range(1, 13), fill_value=0).sort_index()
+    n = int(fechas.notna().sum())
     resumen = pd.DataFrame({"mes": MESES, "jugadores": conteos.to_numpy()})
-    resumen["porcentaje"] = resumen["jugadores"] / max(1, fechas.notna().sum()) * 100
+    resumen["porcentaje"] = resumen["jugadores"] / max(1, n) * 100
+    resumen["esperado_uniforme"] = [n * d / sum(DIAS_MES) for d in DIAS_MES]
     return resumen
 
 
+def analisis_nacimientos(tabla):
+    """Contrastes y representatividad de la muestra de fechas identificadas."""
+    resumen = resumen_nacimientos(tabla)
+    obs = resumen["jugadores"].tolist()
+    n = sum(obs)
+    if not n:
+        return {"n": 0}
+    trimestres = [sum(obs[i:i + 3]) for i in range(0, 12, 3)]
+    dias_trim = [sum(DIAS_MES[i:i + 3]) for i in range(0, 12, 3)]
+    _, p_meses, _ = contraste_chi2(obs, DIAS_MES)
+    _, p_trim, esp_trim = contraste_chi2(trimestres, dias_trim)
+    semestres = [sum(obs[:6]), sum(obs[6:])]
+    _, p_sem, _ = contraste_chi2(semestres, [sum(DIAS_MES[:6]), sum(DIAS_MES[6:])])
+    con_fecha = tabla[tabla["fecha_nacimiento"].notna()]
+    por_seleccion = con_fecha["seleccion_nacional"].value_counts()
+    cinco = con_fecha["liga"].isin(LIGAS.values()).mean()
+    return {"n": n, "cobertura": n / len(tabla), "p_meses": p_meses, "trimestres": trimestres,
+            "esperado_trimestres": esp_trim, "p_trimestres": p_trim, "semestres": semestres, "p_semestres": p_sem,
+            "q1": trimestres[0] / n, "q1_esperado": dias_trim[0] / sum(DIAS_MES),
+            "q1_ic": intervalo_wilson(trimestres[0], n),
+            "selecciones_con_fecha": int(por_seleccion.size), "selecciones": tabla["seleccion_nacional"].nunique(),
+            "top5": por_seleccion.head(5), "top5_cuota": por_seleccion.head(5).sum() / n,
+            "cinco_ligas_muestra": cinco,
+            "cinco_ligas_poblacion": tabla["liga"].isin(LIGAS.values()).mean()}
+
+
+def grafico_nacimientos(tabla):
+    resumen = resumen_nacimientos(tabla)
+    fig = go.Figure(go.Bar(x=resumen["mes"], y=resumen["jugadores"], text=resumen["jugadores"],
+        textposition="inside", insidetextanchor="middle", marker_color=COLORES[0], name="Jugadores identificados",
+        hovertemplate="%{x}: %{y} jugadores<extra></extra>"))
+    fig.add_trace(go.Scatter(x=resumen["mes"], y=resumen["esperado_uniforme"], mode="lines+markers",
+        line={"color": COLORES[2], "dash": "dash", "width": 2}, marker={"size": 6},
+        name="Esperado si el mes no influyera", hovertemplate="%{x}: %{y:.1f} esperados<extra></extra>"))
+    fig.update_layout(xaxis_title="Mes de nacimiento", yaxis_title="Jugadores", height=430,
+                      legend={"orientation": "h", "y": 1.12, "x": 0}, margin={"t": 60})
+    fig.update_yaxes(rangemode="tozero")
+    return fig
+
+
+def grafico_trimestres(tabla):
+    a = analisis_nacimientos(tabla)
+    n = a["n"]
+    obs = [100 * v / n for v in a["trimestres"]]
+    esp = [100 * v / n for v in a["esperado_trimestres"]]
+    fig = go.Figure(go.Bar(x=TRIMESTRES, y=obs, marker_color=COLORES[1], name="Observado",
+        text=[f"{v:.1f}%" for v in obs], textposition="inside", insidetextanchor="middle",
+        hovertemplate="%{x}: %{y:.1f}%<extra></extra>"))
+    fig.add_trace(go.Scatter(x=TRIMESTRES, y=esp, mode="markers", name="Esperado (días del trimestre)",
+        marker={"symbol": "line-ew-open", "size": 34, "line": {"width": 3, "color": COLORES[2]}},
+        hovertemplate="%{x}: %{y:.1f}% esperado<extra></extra>"))
+    fig.update_layout(yaxis_title="% de los identificados", yaxis_ticksuffix="%", height=380,
+                      legend={"orientation": "h", "y": 1.14, "x": 0}, margin={"t": 60})
+    fig.update_yaxes(rangemode="tozero")
+    return fig
+
+
+def conclusion_nacimientos(tabla):
+    a = analisis_nacimientos(tabla)
+    n = a["n"]
+    if not n:
+        return "Pendiente de extracción: aún no hay fechas de nacimiento contrastadas con la API."
+    t, e = a["trimestres"], a["esperado_trimestres"]
+    bajo, alto = a["q1_ic"]
+    texto = (f"Se han identificado {n} fechas ({a['cobertura']:.1%} de los {len(tabla)} convocados). "
+             f"Por trimestres: {t[0]}, {t[1]}, {t[2]} y {t[3]} jugadores (esperados sin efecto: "
+             f"{', '.join(f'{v:.1f}' for v in e)}). El primer trimestre reúne el {a['q1']:.1%} "
+             f"(IC 95 %: {bajo:.1%}-{alto:.1%}) frente al {a['q1_esperado']:.1%} esperado. ")
+    descendente = t[0] > t[1] > t[2] > t[3]
+    if descendente:
+        texto += "El orden de los trimestres es descendente, la dirección que predice el efecto de la edad relativa. "
+    texto += (f"Sin embargo, la diferencia no es estadísticamente significativa: chi-cuadrado por trimestres "
+              f"p = {a['p_trimestres']:.2f}; primer semestre frente al segundo, {a['semestres'][0]} frente a "
+              f"{a['semestres'][1]}, p = {a['p_semestres']:.2f}. ")
+    if a["p_meses"] < 0.05:
+        texto += (f"El contraste mes a mes sí detecta irregularidades (p = {a['p_meses']:.2f}), pero se deben a meses "
+                  "sueltos y no siguen un patrón descendente; con unos 11 jugadores por mes son esperables picos aislados.")
+    return texto.strip()
+
+
+def conclusion_representatividad_fechas(tabla):
+    a = analisis_nacimientos(tabla)
+    if not a["n"]:
+        return ""
+    top = ", ".join(f"{s} ({v})" for s, v in a["top5"].items())
+    return (f"Representatividad: la muestra no es aleatoria. Procede de las primeras páginas del catálogo de perfiles, "
+            f"de búsquedas por apellido y de la primera página de las plantillas de Francia y Brasil, y solo cubre {a['selecciones_con_fecha']} de las "
+            f"{a['selecciones']} selecciones. Cinco selecciones concentran el {a['top5_cuota']:.0%} de los casos: {top}. "
+            f"Además, el {a['cinco_ligas_muestra']:.0%} de los identificados juega en las cinco ligas, frente a un mínimo del "
+            f"{a['cinco_ligas_poblacion']:.0%} en el conjunto de convocados: la muestra sobrerrepresenta a la élite europea. "
+            "Por tamaño (n pequeño, intervalos amplios) y por composición, no es suficientemente representativa para "
+            "concluir sobre todos los jugadores del Mundial. Lo que sí se puede afirmar es que, en los casos disponibles, "
+            "la dirección es compatible con el efecto de la edad relativa, sin evidencia estadística suficiente para confirmarlo.")
+
+
+def rangos_ligas(tabla):
+    """Mínimo (confirmado por la API) y máximo de cada liga con los pendientes de ese país.
+
+    Un pendiente cuyo club la API sitúa en Italia podría jugar en la Serie A o en
+    una división inferior; por eso solo amplía el máximo de la Serie A. Los
+    pendientes cuyo club no se ha localizado en la API se cuentan aparte.
+    """
+    pendientes = tabla[tabla["liga"].eq(SIN_CLASIFICAR)]
+    paises = pendientes["pais_club_api"] if "pais_club_api" in pendientes else pd.Series("", index=pendientes.index)
+    posible = paises.fillna("").map(lambda p: PAIS_LIGA.get(normalizar(p)))
+    filas = []
+    for liga in LIGAS.values():
+        confirmados = int(tabla["liga"].eq(liga).sum())
+        mismo_pais = int(posible.eq(liga).sum())
+        filas.append({"liga": liga, "confirmados": confirmados, "pendientes_mismo_pais": mismo_pais,
+                      "maximo": confirmados + mismo_pais})
+    rangos = pd.DataFrame(filas).sort_values("confirmados", ascending=False, ignore_index=True)
+    return rangos, int(posible.isna().sum())
+
+
+def grafico_rangos_ligas(tabla):
+    rangos, sin_pais = rangos_ligas(tabla)
+    orden = rangos["liga"].tolist()[::-1]
+    color = dict(zip(LIGAS.values(), COLORES))
+    fig = go.Figure(go.Bar(y=rangos["liga"], x=rangos["confirmados"], orientation="h", name="Confirmados por la API",
+        marker_color=[color[l] for l in rangos["liga"]], text=rangos["confirmados"], textposition="inside",
+        hovertemplate="%{y}: %{x} confirmados<extra></extra>"))
+    fig.add_trace(go.Bar(y=rangos["liga"], x=rangos["pendientes_mismo_pais"], orientation="h",
+        name="Pendientes con club de ese país (máximo posible)",
+        marker={"color": [color[l] for l in rangos["liga"]], "opacity": 0.35, "pattern": {"shape": "/"}},
+        text=[f"máx. {m}" for m in rangos["maximo"]], textposition="outside", cliponaxis=False,
+        hovertemplate="%{y}: hasta %{x} más<extra></extra>"))
+    fig.update_layout(barmode="stack", height=360, xaxis_title="Jugadores del Mundial 2026",
+                      legend={"orientation": "h", "y": 1.18, "x": 0, "traceorder": "normal"}, margin={"t": 70, "r": 70})
+    fig.update_yaxes(categoryorder="array", categoryarray=orden)
+    return fig
+
+
 def comparacion_historica(tabla):
-    conocidas = tabla["liga"].isin(list(LIGAS.values()))
-    pendientes = tabla["liga"].eq(SIN_CLASIFICAR)
+    rangos, sin_pais = rangos_ligas(tabla)
     total = len(tabla)
-    return pd.DataFrame({"Mundial": ["2018", "2022", "2026"],
-        "total": [736, 831, total], "cinco_ligas": [385, 417, int(conocidas.sum())],
-        "sin_clasificar": [0, 0, int(pendientes.sum())]}).assign(
-            porcentaje=lambda x: 100 * x["cinco_ligas"] / x["total"])
+    confirmados, mismo_pais = int(rangos["confirmados"].sum()), int(rangos["pendientes_mismo_pais"].sum())
+    hist = pd.DataFrame([{"Mundial": m, "total": t, "cinco_ligas": c, "pendientes_pais_cinco": 0, "pendientes_sin_pais": 0}
+                         for m, t, c in HISTORICO]
+                        + [{"Mundial": "2026", "total": total, "cinco_ligas": confirmados,
+                            "pendientes_pais_cinco": mismo_pais, "pendientes_sin_pais": sin_pais}])
+    hist["porcentaje_minimo"] = 100 * hist["cinco_ligas"] / hist["total"]
+    hist["porcentaje_max_clubes_localizados"] = 100 * (hist["cinco_ligas"] + hist["pendientes_pais_cinco"]) / hist["total"]
+    hist["porcentaje_max_absoluto"] = 100 * (hist["cinco_ligas"] + hist["pendientes_pais_cinco"]
+                                             + hist["pendientes_sin_pais"]) / hist["total"]
+    return hist
+
+
+def grafico_historico(tabla):
+    """Se representan límites de cobertura, sin inventar una estimación central."""
+    hist = comparacion_historica(tabla)
+    anios = hist["Mundial"].astype(int)  # eje numérico con marcas en cada Mundial
+    previos, actual = hist.iloc[:2], hist.iloc[-1]
+    fig = go.Figure(go.Scatter(x=anios[:2], y=previos["porcentaje_minimo"], mode="markers+text",
+        text=[f"{v:.1f}%" for v in previos["porcentaje_minimo"]], textposition="top center",
+        marker={"size": 13, "color": COLORES[0]}, name="2018 y 2022 (enunciado)",
+        hovertemplate="%{x}: %{y:.1f}%<extra></extra>"))
+    minimo, medio, maximo = (actual["porcentaje_minimo"], actual["porcentaje_max_clubes_localizados"],
+                             actual["porcentaje_max_absoluto"])
+    if maximo > minimo:
+        fig.add_trace(go.Scatter(x=[2026, 2026], y=[medio, maximo], mode="lines",
+            line={"width": 3, "color": COLORES[5], "dash": "dot"},
+            name="2026 · si los clubes no localizados fueran de las cinco", hovertemplate="Hasta %{y:.1f}%<extra></extra>"))
+        fig.add_trace(go.Scatter(x=[2026, 2026], y=[minimo, medio], mode="lines+markers",
+            line={"width": 8, "color": COLORES[2]}, marker={"size": 12, "color": COLORES[2]},
+            name="2026 · rango con los clubes localizados en la API", hovertemplate="%{y:.1f}%<extra></extra>"))
+        for valor, etiqueta in [(minimo, "Mínimo confirmado"), (medio, "Máx. con clubes localizados"), (maximo, "Máx. absoluto")]:
+            fig.add_annotation(x=2026, y=valor, text=f"{etiqueta}: {valor:.1f}%", showarrow=False,
+                               xanchor="right", xshift=-16, font={"size": 12})
+    else:
+        fig.add_trace(go.Scatter(x=[2026], y=[minimo], mode="markers+text", text=[f"{minimo:.1f}%"],
+            textposition="top center", marker={"size": 13, "color": COLORES[0]}, name="2026",
+            hovertemplate="2026: %{y:.1f}%<extra></extra>"))
+    nivel_2022 = previos["porcentaje_minimo"].iloc[-1]
+    fig.add_shape(type="line", x0=2016.5, x1=2027.5, y0=nivel_2022, y1=nivel_2022,
+                  line={"dash": "dash", "color": COLORES[5], "width": 1})
+    fig.add_annotation(x=2016.6, y=nivel_2022, text="Nivel de 2022", showarrow=False, xanchor="left", yshift=10,
+                       font={"size": 11, "color": "#555"})
+    fig.update_layout(title="Convocados que juegan en las cinco grandes ligas (%)", height=460,
+        xaxis_title="Mundial", yaxis_title="% de los convocados", yaxis_range=[0, 100],
+        legend={"orientation": "h", "y": -0.22, "x": 0})
+    fig.update_xaxes(tickvals=[2018, 2022, 2026], range=[2016.5, 2027.5])
+    return fig
+
+
+def orden_selecciones(tabla):
+    """Selecciones de menor a mayor peso confirmado en las cinco ligas (para barras horizontales)."""
+    peso = tabla.assign(cinco=tabla["liga"].isin(LIGAS.values())).groupby("seleccion_nacional")["cinco"].mean()
+    return peso.sort_values(kind="stable").index.tolist()
+
+
+def conclusion_ligas(tabla, completa=True):
+    n = len(tabla)
+    resueltos = int(tabla["liga"].ne(SIN_CLASIFICAR).sum())
+    if not resueltos:
+        return "Pendiente de extracción: aún no hay ligas contrastadas con la API."
+    cinco = tabla.loc[tabla["liga"].isin(LIGAS.values()), "liga"].value_counts()
+    cantidad = int(cinco.sum())
+    texto = (f"Se han clasificado {resueltos} de {n} convocados ({resueltos/n:.1%}): {cantidad} confirmados en las cinco "
+             f"ligas y {resueltos-cantidad} en otras ligas. ")
+    if not completa:
+        if cantidad:
+            texto += f"La liga con más jugadores confirmados es {cinco.idxmax()} ({int(cinco.max())})."
+        return texto
+    rangos, sin_pais = rangos_ligas(tabla)
+    lider = rangos.iloc[0]
+    resto = rangos.iloc[1:]
+    if lider["confirmados"] > resto["maximo"].max():
+        texto += (f"{lider['liga']} es la liga más representada: sus {lider['confirmados']} confirmados superan el máximo "
+                  f"posible de cualquier otra ({resto['maximo'].max()}), aunque todos los pendientes con club en Alemania, "
+                  "España, Francia o Italia jugaran en la máxima categoría. ")
+    # Dos ligas tienen un orden fijo solo si el mínimo de una supera el máximo de la otra.
+    solapadas = sorted({x["liga"] for _, x in resto.iterrows() for _, y in resto.iterrows()
+                        if x["liga"] != y["liga"] and x["confirmados"] <= y["maximo"] and y["confirmados"] <= x["maximo"]})
+    if solapadas:
+        texto += ("El orden entre " + ", ".join(solapadas) + " no se puede fijar: sus rangos se solapan porque "
+                  "parte de sus clubes está pendiente de verificar. ")
+    texto += f"Quedan {sin_pais} convocados cuyo club no se ha localizado en la API; no se asignan a ninguna liga. "
+    peso = tabla.assign(cinco=tabla["liga"].isin(LIGAS.values())).groupby("seleccion_nacional")["cinco"].mean()
+    mayoria, ninguno = peso[peso >= 0.5], peso[peso == 0]
+    texto += (f"Por selección, {len(mayoria)} de {len(peso)} tienen al menos la mitad de sus convocados confirmados en las "
+              f"cinco ligas ({', '.join(mayoria.sort_values(ascending=False).index[:6])}...), mientras que "
+              f"{len(ninguno)} no tienen ninguno confirmado ({', '.join(sorted(ninguno.index)[:6])}...). "
+              "La élite de clubes europeos se concentra en pocas selecciones.")
+    return texto
+
+
+def conclusion_historica(tabla):
+    hist = comparacion_historica(tabla)
+    actual = hist.iloc[-1]
+    ref = hist.iloc[1]
+    texto = (f"En 2018 las cinco ligas reunían el {hist.iloc[0]['porcentaje_minimo']:.1f}% de los convocados y en 2022 "
+             f"el {ref['porcentaje_minimo']:.1f}%. ")
+    minimo, medio, maximo = (actual["porcentaje_minimo"], actual["porcentaje_max_clubes_localizados"],
+                             actual["porcentaje_max_absoluto"])
+    if maximo == minimo:
+        return texto + f"En 2026 representan el {minimo:.1f}% ({minimo-ref['porcentaje_minimo']:+.1f} puntos)."
+    texto += (f"En 2026 el valor está entre un {minimo:.1f}% (confirmados) y un {medio:.1f}% si todos los pendientes con "
+              f"club en Inglaterra, España, Alemania, Italia o Francia jugaran en la máxima categoría. ")
+    necesarios = math.ceil(ref["porcentaje_minimo"] / 100 * actual["total"]) - int(actual["cinco_ligas"] + actual["pendientes_pais_cinco"])
+    if medio < ref["porcentaje_minimo"] and necesarios <= actual["pendientes_sin_pais"]:
+        texto += (f"Para igualar el nivel de 2022 harían falta además {necesarios} de los {int(actual['pendientes_sin_pais'])} "
+                  f"convocados cuyo club no se ha localizado ({necesarios/actual['pendientes_sin_pais']:.0%}). "
+                  "Salvo en ese caso, el peso relativo de las cinco ligas habría bajado respecto a 2022: los datos apuntan a un "
+                  "descenso, aunque la cobertura no permite cuantificarlo con precisión. Es coherente con la ampliación: "
+                  "las cinco ligas tienen un número fijo de clubes y plazas, de modo que pasar de 32 a 48 selecciones añade "
+                  "sobre todo jugadores de otras competiciones. ")
+    elif minimo > ref["porcentaje_minimo"]:
+        texto += "Los casos confirmados ya superan la representación de 2022. "
+    else:
+        texto += "Con los datos disponibles la dirección del cambio queda indeterminada. "
+    return texto + ("En números absolutos, los confirmados en 2026 "
+                    f"({int(actual['cinco_ligas'])}) pueden ser más o menos que en 2022 (417); la proporción es la medida "
+                    "comparable. Una diferencia entre torneos no aísla por sí sola el efecto de la ampliación.")
 
 
 def cobertura_selecciones(tabla):
@@ -560,86 +856,6 @@ def cobertura_selecciones(tabla):
             cobertura_ligas=lambda x: 100 * x["ligas"] / x["convocados"])
 
 
-def grafico_historico(tabla):
-    """Se representan límites de cobertura, sin inventar una estimación central."""
-    hist = comparacion_historica(tabla)
-    anteriores = hist.iloc[:2]
-    actual = hist.iloc[-1]
-    minimo = float(actual["porcentaje"])
-    maximo = 100 * (actual["cinco_ligas"] + actual["sin_clasificar"]) / actual["total"]
-    fig = go.Figure(go.Scatter(x=anteriores["Mundial"], y=anteriores["porcentaje"], mode="markers+text",
-        text=[f"{v:.1f}%" for v in anteriores["porcentaje"]], textposition="top center",
-        marker={"size": 12, "color": COLORES[0]}, name="Datos del enunciado",
-        hovertemplate="%{x}: %{y:.1f}%<extra></extra>"))
-    if actual["sin_clasificar"]:
-        fig.add_trace(go.Scatter(x=["2026", "2026"], y=[minimo, maximo], mode="lines+markers+text",
-            text=[f"Mín. {minimo:.1f}%", f"Máx. {maximo:.1f}%"], textposition=["top left", "bottom right"],
-            marker={"size": 11, "symbol": "circle-open", "color": COLORES[2]},
-            line={"width": 4, "color": COLORES[2]}, name="2026 · intervalo posible",
-            hovertemplate="Límite 2026: %{y:.1f}%<extra>No es una estimación puntual</extra>"))
-    else:
-        fig.add_trace(go.Scatter(x=["2026"], y=[minimo], mode="markers+text",
-            text=[f"{minimo:.1f}%"], textposition="top center", marker={"size": 12, "color": COLORES[0]},
-            name="2026 · clasificación completa", hovertemplate="2026: %{y:.1f}%<extra></extra>"))
-    fig.update_layout(title="Representación en las cinco ligas: porcentajes sobre todos los convocados",
-        xaxis_title="Mundial", yaxis_title="Convocados en las cinco ligas (%)", yaxis_range=[0, 100])
-    fig.update_xaxes(type="category", categoryorder="array", categoryarray=["2018", "2022", "2026"])
-    return fig
-
-
-def conclusion_nacimientos(tabla):
-    resumen = resumen_nacimientos(tabla)
-    n = int(resumen["jugadores"].sum())
-    if not n:
-        return "Pendiente de extracción: aún no hay fechas de nacimiento contrastadas con la API."
-    primero = int(resumen.iloc[:3]["jugadores"].sum())
-    ultimo = int(resumen.iloc[9:]["jugadores"].sum())
-    maximo = int(resumen["jugadores"].max())
-    meses = ", ".join(resumen.loc[resumen["jugadores"].eq(maximo), "mes"])
-    return (f"En los {n} casos identificados ({n/len(tabla):.1%} de los convocados), la frecuencia máxima "
-            f"se observa en {meses}: {maximo} jugadores por mes. Primer trimestre: {primero} ({primero/n:.1%}); "
-            f"último trimestre: {ultimo} ({ultimo/n:.1%}). Diferencia: {(primero-ultimo)/n*100:+.1f} puntos porcentuales. "
-            "Estos valores describen los casos identificados y no demuestran una relación causal con el éxito deportivo.")
-
-
-def conclusion_ligas(tabla):
-    n = len(tabla)
-    resueltos = int(tabla["liga"].ne(SIN_CLASIFICAR).sum())
-    if not resueltos:
-        return "Pendiente de extracción: aún no hay ligas contrastadas con la API."
-    cinco = tabla.loc[tabla["liga"].isin(LIGAS.values()), "liga"].value_counts()
-    cantidad = int(cinco.sum())
-    texto = (f"Se han clasificado {resueltos} de {n} convocados ({resueltos/n:.1%}). "
-             f"De ellos, {cantidad} pertenecen a las cinco ligas y {resueltos-cantidad} a otras ligas.")
-    if cantidad:
-        maximo = int(cinco.max())
-        lideres = ", ".join(sorted(cinco[cinco.eq(maximo)].index))
-        texto += (f" Entre los casos contrastados, la mayor representación corresponde a {lideres}, "
-                  f"con {maximo} jugadores por liga ({maximo/resueltos:.1%} de todos los clasificados).")
-    return texto
-
-
-def conclusion_historica(tabla):
-    hist = comparacion_historica(tabla)
-    actual = hist.iloc[-1]
-    minimo = actual["porcentaje"]
-    maximo = 100 * (actual["cinco_ligas"] + actual["sin_clasificar"]) / actual["total"]
-    referencia = hist.iloc[1]["porcentaje"]
-    texto = (f"En 2018, las cinco ligas reunían el {hist.iloc[0]['porcentaje']:.1f}% de los convocados; "
-             f"en 2022, el {referencia:.1f}%. ")
-    if not actual["sin_clasificar"]:
-        texto += f"En 2026 representan el {minimo:.1f}%, un cambio de {minimo-referencia:+.1f} puntos respecto a 2022."
-    else:
-        texto += f"En 2026, la cobertura deja un intervalo entre {minimo:.1f}% y {maximo:.1f}%. "
-        if maximo < referencia:
-            texto += "Incluso asignando todos los pendientes a las cinco ligas, su representación sería menor que en 2022."
-        elif minimo > referencia:
-            texto += "Los casos confirmados ya superan la representación de 2022."
-        else:
-            texto += "Los datos disponibles permiten tanto un aumento como una disminución respecto a 2022; la dirección del cambio queda indeterminada."
-    return texto + " Una diferencia entre torneos no aísla el efecto de ampliar a 48 selecciones frente a otros cambios del fútbol."
-
-
 def exportar_resultados():
     """Guarda tablas comprobables sin hacer nuevas peticiones a la API."""
     jugadores, partidos = datos_mundial(BASE / "datos")
@@ -649,10 +865,15 @@ def exportar_resultados():
     salida.mkdir(exist_ok=True)
     tabla.to_csv(salida / "jugadores_enriquecidos.csv", index=False)
     cobertura_selecciones(tabla).to_csv(salida / "cobertura_selecciones.csv", index=False)
-    comparacion_historica(tabla).rename(columns={"porcentaje": "porcentaje_minimo_confirmado"}).to_csv(
-        salida / "comparacion_historica.csv", index=False)
+    comparacion_historica(tabla).to_csv(salida / "comparacion_historica.csv", index=False)
+    rangos_ligas(tabla)[0].to_csv(salida / "rangos_por_liga.csv", index=False)
     if tabla["fecha_nacimiento"].notna().any():
         resumen_nacimientos(tabla).to_csv(salida / "nacimientos_por_mes.csv", index=False)
+        a = analisis_nacimientos(tabla)
+        pd.DataFrame({"trimestre": TRIMESTRES, "observados": a["trimestres"],
+                      "esperados_sin_efecto": a["esperado_trimestres"]}).assign(
+            p_valor_chi2_trimestres=a["p_trimestres"], p_valor_chi2_meses=a["p_meses"],
+            p_valor_chi2_semestres=a["p_semestres"]).to_csv(salida / "contraste_nacimientos.csv", index=False)
     pd.crosstab(tabla["seleccion_nacional"], tabla["liga"]).to_csv(salida / "ligas_por_seleccion.csv")
     # Una fila por respuesta permite comprobar la procedencia y la paginación.
     auditoria = []
@@ -668,11 +889,14 @@ def exportar_resultados():
             "pagina": datos.get("paging", {}).get("current", 1),
             "paginas_totales_consulta": datos.get("paging", {}).get("total", 1)})
     pd.DataFrame(auditoria).to_csv(salida / "auditoria_api.csv", index=False)
-    (salida / "conclusiones.md").write_text("# Bloque 4 · Grupo 5\n\n" + "\n\n".join([
-        conclusion_nacimientos(tabla), conclusion_ligas(tabla), conclusion_historica(tabla),
-        "Fuente de población y clubes: Excel oficiales de Moodle. Fechas y ligas: respuestas API guardadas. "
-        "La cobertura se detalla por selección en cobertura_selecciones.csv; las primeras páginas de la API no son una muestra aleatoria. "
-        "La categoría Otras ligas incluye deducciones por país del club API, documentadas en metodo_liga."
+    (salida / "conclusiones.md").write_text("\n\n".join([
+        "# Bloque 4 · Grupo 5 · Conclusiones",
+        "## 1. Fecha de nacimiento", conclusion_nacimientos(tabla), conclusion_representatividad_fechas(tabla),
+        "## 2. Cinco grandes ligas", conclusion_ligas(tabla),
+        "## 3. Impacto de la ampliación a 48 selecciones", conclusion_historica(tabla),
+        "## Fuentes", "Población y clubes: Excel oficiales de Moodle. Fechas y ligas: respuestas de API-Football guardadas "
+        "en cache/futbol. Coordenadas: Nominatim (OpenStreetMap). La cobertura por selección está en "
+        "cobertura_selecciones.csv y el método de cada fila en jugadores_enriquecidos.csv."
     ]) + "\n", encoding="utf-8")
     print(f"Resultados guardados. Fechas: {tabla.fecha_nacimiento.notna().sum()}/{len(tabla)}; "
           f"ligas: {tabla.liga.ne(SIN_CLASIFICAR).sum()}/{len(tabla)}.")
@@ -703,84 +927,109 @@ def dashboard():
     st.set_page_config(page_title="Mundial 2026 · Grupo 5", layout="wide")
     st.title("Mundial 2026 · Datos de jugadores y estadios")
     st.caption("Carlos Montero y Lucas Piñon · Grupo 5 · Bloque 4")
-    try:
+
+    # Leer los Excel y las ~100 respuestas JSON cuesta unos segundos; se hace
+    # una sola vez por sesión y los filtros reutilizan el resultado.
+    @st.cache_data(show_spinner="Cargando datos y respuestas de la API…")
+    def cargar():
         jugadores, partidos = datos_mundial(BASE / "datos")
+        # Años del Mundial y de la temporada europea previa (2025/26).
+        personas, clubes = catalogo_api(BASE / "cache/futbol", 2026, 2025)
+        return jugadores, partidos, enriquecer(jugadores, personas, clubes, BASE / "datos")
+
+    try:
+        jugadores, partidos, enriquecidos = cargar()
     except (ValueError, FileNotFoundError) as error:
         st.error(str(error)); st.stop()
-    # Estos años corresponden al Mundial y a la temporada europea previa.
-    personas, clubes = catalogo_api(BASE / "cache/futbol", 2026, 2025)
-    enriquecidos = enriquecer(jugadores, personas, clubes, BASE / "datos")
     tab_fechas, tab_ligas, tab_mapa = st.tabs(["1. Fechas de nacimiento", "2. Cinco grandes ligas", "3. Mapa de estadios"])
+
     with tab_fechas:
-        st.header("Distribución de nacimientos identificados")
+        st.header("¿Influye el mes de nacimiento?")
         n = int(enriquecidos["fecha_nacimiento"].notna().sum())
-        st.metric("Fechas contrastadas con la API", f"{n} / {len(jugadores)}")
+        col1, col2, col3 = st.columns(3)
+        col1.metric("Fechas contrastadas con la API", f"{n} / {len(jugadores)}")
         if not n:
-            st.info("Aún no hay fechas extraídas de la API. Configura la clave y ejecuta python bloque4.py --futbol. No se imputan fechas.")
+            st.info(f"Aún no hay fechas extraídas de la API. Configura la clave y ejecuta python {SCRIPT} --futbol. No se imputan fechas.")
         else:
-            resumen = resumen_nacimientos(enriquecidos)
-            fig = px.bar(resumen, x="mes", y="jugadores", text="jugadores", color_discrete_sequence=[COLORES[0]],
-                         labels={"mes": "Mes de nacimiento", "jugadores": "Jugadores"})
-            fig.update_yaxes(rangemode="tozero")
-            fig.update_traces(textposition="outside", cliponaxis=False)
-            st.plotly_chart(fig, width="stretch")
+            a = analisis_nacimientos(enriquecidos)
+            col2.metric("Nacidos en enero-marzo", f"{a['q1']:.1%}", f"{100*(a['q1']-a['q1_esperado']):+.1f} p.p. sobre lo esperado")
+            col3.metric("p-valor por trimestres (chi-cuadrado)", f"{a['p_trimestres']:.2f}",
+                        "no significativo" if a["p_trimestres"] >= 0.05 else "significativo", delta_color="off")
+            izquierda, derecha = st.columns([3, 2])
+            with izquierda:
+                st.subheader("Por mes")
+                st.plotly_chart(grafico_nacimientos(enriquecidos), width="stretch")
+            with derecha:
+                st.subheader("Por trimestre")
+                st.plotly_chart(grafico_trimestres(enriquecidos), width="stretch")
             st.write(conclusion_nacimientos(enriquecidos))
-            if n < len(jugadores):
-                st.warning(f"Faltan {len(jugadores)-n} fechas. Los porcentajes describen solo los casos identificados, no toda la plantilla del Mundial.")
-                st.write("La muestra disponible no es aleatoria. La cobertura por selección permite comprobar "
-                         "qué equipos están infrarrepresentados; el tamaño de la muestra por sí solo no garantiza representatividad.")
-            st.caption("Se incluyen todos los convocados, aunque no hayan jugado. La distribución por meses describe representación; "
-                       "para demostrar un efecto sobre el éxito haría falta una población de comparación y controlar otros factores.")
+            st.warning(conclusion_representatividad_fechas(enriquecidos))
+            st.caption("La línea discontinua es el reparto esperado si el mes no influyera (proporcional a los días de cada mes). "
+                       "Se incluyen todos los convocados, aunque no hayan jugado. Una distribución por meses describe "
+                       "representación; demostrar un efecto sobre el éxito exigiría una población de comparación.")
         with st.expander("Cobertura de fechas y ligas por selección"):
             st.dataframe(cobertura_selecciones(enriquecidos).rename(columns={
                 "seleccion_nacional": "Selección", "convocados": "Convocados", "fechas": "Fechas identificadas",
                 "ligas": "Ligas clasificadas", "cobertura_fechas": "Fechas conocidas (%)",
                 "cobertura_ligas": "Ligas clasificadas (%)"}).round(1), hide_index=True)
+
     with tab_ligas:
         st.header("Procedencia de los jugadores por liga")
+        categorias = list(LIGAS.values()) + [OTRAS, SIN_CLASIFICAR]
+        colores = dict(zip(categorias, COLORES))
         st.metric("Ligas clasificadas en el Mundial", f"{enriquecidos.liga.ne(SIN_CLASIFICAR).sum()} / {len(jugadores)}")
+        st.subheader("¿Qué ligas están más representadas?")
+        st.plotly_chart(grafico_rangos_ligas(enriquecidos), width="stretch")
+        st.write(conclusion_ligas(enriquecidos))
+        st.caption("Barra sólida: participación en la liga en 2025/26 confirmada por la API para el club del Excel. "
+                   "Parte rayada: convocados pendientes cuyo club la API sitúa en ese país; podrían jugar en esa liga o en una "
+                   "división inferior, por eso marcan el máximo posible. 'Sin clasificar' no significa 'Otras ligas'.")
+
+        st.subheader("Distribución de cada selección")
         seleccion = st.selectbox("Selección", ["Todas"] + sorted(jugadores["seleccion_nacional"].unique()))
         vista = enriquecidos if seleccion == "Todas" else enriquecidos[enriquecidos["seleccion_nacional"] == seleccion]
-        categorias = list(LIGAS.values()) + [OTRAS, SIN_CLASIFICAR]
         recuento = vista["liga"].value_counts().reindex(categorias, fill_value=0).rename_axis("liga").reset_index(name="jugadores")
         fig = px.bar(recuento, x="liga", y="jugadores", color="liga", text="jugadores",
-                     category_orders={"liga": categorias}, color_discrete_map=dict(zip(categorias, COLORES)),
-                     labels={"liga": "Liga", "jugadores": "Jugadores"})
+                     category_orders={"liga": categorias}, color_discrete_map=colores,
+                     labels={"liga": "Liga", "jugadores": "Jugadores"}, title=f"Convocados por liga · {seleccion}")
         fig.update_yaxes(rangemode="tozero"); fig.update_layout(showlegend=False)
+        fig.update_traces(textposition="outside", cliponaxis=False)
         st.plotly_chart(fig, width="stretch")
-        st.write(conclusion_ligas(vista))
-        st.caption("Los recuentos son casos contrastados. 'Sin clasificar' no significa 'Otras ligas'. "
-                   "Se utiliza el club del Excel y la participación API en 2025/26. 'Otras ligas' también incluye una deducción "
-                   "por el país API del club cuando queda fuera de las cinco asociaciones y de los casos transfronterizos excluidos. "
-                   "El método y la fuente de cada fila están en la tabla de resultados.")
-        st.subheader("Distribución de las 48 selecciones")
+        if seleccion != "Todas":
+            st.write(conclusion_ligas(vista, completa=False))
         distribucion = pd.crosstab(enriquecidos["seleccion_nacional"], enriquecidos["liga"]).reindex(columns=categorias, fill_value=0)
         porcentajes = distribucion.div(distribucion.sum(axis=1), axis=0).mul(100)
         larga = porcentajes.rename_axis("Selección").reset_index().melt(id_vars="Selección", var_name="Liga", value_name="Porcentaje")
         figura = px.bar(larga, y="Selección", x="Porcentaje", color="Liga", orientation="h",
-                        color_discrete_map=dict(zip(categorias, COLORES)), height=1150,
-                        category_orders={"Liga": categorias})
+                        color_discrete_map=colores, height=1150, category_orders={"Liga": categorias},
+                        title="Las 48 selecciones, ordenadas por peso confirmado en las cinco ligas")
         figura.update_xaxes(range=[0, 100], ticksuffix="%")
+        figura.update_yaxes(categoryorder="array", categoryarray=orden_selecciones(enriquecidos))
+        figura.update_traces(hovertemplate="%{y} · %{fullData.name}: %{x:.1f}%<extra></extra>")
         st.plotly_chart(figura, width="stretch")
+
+        st.subheader("¿Ha cambiado algo al pasar a 48 selecciones?")
         hist = comparacion_historica(enriquecidos)
-        st.subheader("Comparación con 2018 y 2022")
-        st.dataframe(hist.rename(columns={"porcentaje": "porcentaje_minimo_confirmado"}), hide_index=True)
         st.plotly_chart(grafico_historico(enriquecidos), width="stretch")
-        if hist.iloc[-1]["sin_clasificar"]:
-            st.warning(f"Hay {int(hist.iloc[-1]['sin_clasificar'])} jugadores sin clasificar. "
-                       "El segmento de 2026 representa límites de cobertura; no una estimación del porcentaje.")
         st.write(conclusion_historica(enriquecidos))
-        st.caption("2018: 385/736; 2022: 417/831, según el enunciado. Se comparan proporciones de convocados, no solo cantidades. "
-                   "Una diferencia entre torneos no demuestra por sí sola un efecto causal de ampliar las selecciones.")
+        st.dataframe(hist.rename(columns={
+            "total": "Convocados", "cinco_ligas": "Cinco ligas (confirmados)",
+            "pendientes_pais_cinco": "Pendientes con club en esos países", "pendientes_sin_pais": "Pendientes sin club localizado",
+            "porcentaje_minimo": "% mínimo", "porcentaje_max_clubes_localizados": "% máximo (clubes localizados)",
+            "porcentaje_max_absoluto": "% máximo absoluto"}).round(1), hide_index=True)
+        st.caption("2018: 385/736 y 2022: 417/831, según el enunciado. Se comparan proporciones de convocados. "
+                   "El tramo de 2026 es un rango de cobertura, no una estimación puntual.")
+
     with tab_mapa:
         st.header("Estadios, partidos y goles")
         ruta = BASE / "resultados/estadios_coordenadas.csv"
         if not ruta.exists():
-            st.info("Ejecuta python bloque4.py --estadios datos/partidosWC26.xlsx para obtener las coordenadas.")
+            st.info(f"Ejecuta python {SCRIPT} --estadios datos/partidosWC26.xlsx para obtener las coordenadas.")
         else:
             coordenadas = pd.read_csv(ruta)
             rondas = partidos["ronda"].dropna().unique().tolist()
             elegidas = st.multiselect("Rondas", rondas, default=rondas)
+            escala_fija = st.toggle("Mantener la escala del torneo completo (para comparar rondas)", value=False)
             if not elegidas:
                 st.info("Selecciona al menos una ronda.")
             else:
@@ -791,10 +1040,13 @@ def dashboard():
                     st.warning("No se pueden ubicar: " + ", ".join(sin_coordenadas["estadio"]))
                 ubicados = resumen.dropna(subset=["latitud", "longitud"])
                 if not ubicados.empty:
-                    st.plotly_chart(grafico_mapa(resumen, completo["partidos"].max(), completo["goles"].max()), width="stretch")
-                st.caption("Área de burbuja = partidos. Color más oscuro = más goles. Las escalas se mantienen al filtrar. "
+                    referencia = completo if escala_fija else resumen
+                    st.plotly_chart(grafico_mapa(resumen, referencia["partidos"].max(), referencia["goles"].max()), width="stretch")
+                st.caption("Área de burbuja = partidos. Color más oscuro = más goles. Por defecto la escala se ajusta a las rondas "
+                           "elegidas; el interruptor la fija al torneo completo para comparar tamaños entre rondas. "
                            "Goles según marcadores del Excel, sin sumar tandas de penaltis. Datos geográficos © OpenStreetMap contributors (ODbL).")
-                st.dataframe(resumen[["estadio", "partidos", "goles", "latitud", "longitud"]], hide_index=True)
+                st.dataframe(resumen[["estadio", "partidos", "goles", "latitud", "longitud"]]
+                             .sort_values("partidos", ascending=False), hide_index=True)
                 if not resumen.empty:
                     maximos = resumen[resumen["partidos"] == resumen["partidos"].max()]
                     st.write(f"Filtros actuales: {int(resumen['partidos'].sum())} partidos y {int(resumen['goles'].sum())} goles. "

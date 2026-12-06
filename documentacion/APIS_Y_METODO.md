@@ -4,8 +4,8 @@ Grupo 5 · Carlos Montero y Lucas Piñon. Extracción: 5 de diciembre de 2026.
 
 ## Enunciado y población
 
-Se sigue la V5 de Moodle, páginas 4 y 11–15, y el aviso de Jorge que admite
-`.py` o `.ipynb` y datos parciales con una valoración de su representatividad.
+Se sigue la V5 de Moodle (páginas 4 y 11–15) y el aviso del profesor del 26/11/2026,
+que admite `.py` o `.ipynb` y datos parciales con una valoración de su representatividad.
 Se utilizan los Excel oficiales: 1.248 convocados, 48 selecciones y 104 partidos.
 Los archivos originales se conservan sin cambios. No se eliminan convocados con
 cero minutos ni los siete nombres recortados como `Mc`, que son filas distintas.
@@ -61,6 +61,12 @@ correspondencias se han dejado pendientes. Si un mismo ID queda asignado a dos
 filas, se anula la fecha de ambas hasta revisar la ambigüedad. No hay fechas
 imputadas ni identificación por apellido solo.
 
+Se probó un emparejamiento más flexible, por apellido e inicial dentro de la misma
+selección. Daba 31 parejas únicas, pero 30 eran personas distintas (por ejemplo,
+Arda Güler con Altan Güler, o Jordan Pickford con un Jordan Williams), así que se
+descartó. Lo mismo ocurrió con un emparejamiento tolerante de nombres de club, que
+confundía Club Nacional (Uruguay) con Nacional (Portugal).
+
 Una fecha de nacimiento de una persona confirmada puede tomarse de un perfil o
 de estadísticas antiguas: no cambia con la temporada. Su club antiguo **no** se
 reutiliza como club del Mundial 2026.
@@ -99,21 +105,47 @@ liga de una selección nacional como si fuera la liga profesional de sus jugador
 ### Interpretación estadística
 
 Los recuentos se refieren a convocados, coherentes con los totales históricos del
-enunciado. Los meses se representan en orden natural. Los porcentajes de meses
-usan 129 fechas conocidas como denominador; la cobertura usa 1.248 convocados.
-La selección de perfiles y la disponibilidad de nombres sesgan la muestra: no
-permite estimar la distribución de todo el Mundial ni demostrar éxito causado
-por nacer en determinados meses. Falta una población de comparación.
+enunciado. Los porcentajes de meses usan las fechas conocidas como denominador;
+la cobertura usa los 1.248 convocados.
 
-La distribución por selección incluye las siete categorías: cinco ligas,
-otras y pendientes. El porcentaje de cada barra se calcula sobre todos sus
-convocados, conservando el tramo sin clasificar.
+**Nacimientos.** Si el mes no influyera, cada mes recibiría jugadores en proporción
+a sus días (febrero con 28,25 por los bisiestos). La distribución observada se
+compara con ese reparto mediante una prueba chi-cuadrado de bondad de ajuste por
+meses, por trimestres y por semestres. El p-valor se calcula con la función gamma
+incompleta, sin dependencias adicionales, y se ha comprobado con SciPy. Para la
+proporción del primer trimestre se da un intervalo de Wilson al 95 %. La prueba por
+trimestres es la que corresponde a la hipótesis del enunciado. La mensual detecta
+cualquier irregularidad, también picos aleatorios.
 
-Los valores históricos del enunciado son 385/736 (2018) y 417/831 (2022). Para
-2026 se muestran cotas, no una estimación central: mínimo 346/1.248 y máximo
-(346+437)/1.248. El valor de 2022 está dentro de ese intervalo; no se conoce la
-dirección del cambio. La ampliación a 48 selecciones tampoco queda aislada de
-otras diferencias entre torneos.
+**Representatividad.** La selección de perfiles y la disponibilidad de nombres
+sesgan la muestra. Se cuantifica por tres vías:
+
+- la cobertura por selección;
+- la concentración en pocas selecciones;
+- la proporción de jugadores de las cinco ligas en la muestra frente a la del total.
+
+**Ligas.** Los pendientes no se asignan a ninguna categoría. Si la API sitúa su club
+en Inglaterra (o Gales), España (o Andorra), Alemania, Italia (o San Marino) o
+Francia (o Mónaco), amplían el máximo posible de esa liga, pero no su mínimo: el
+club podría jugar en una división inferior. Así se obtiene un rango por liga.
+Una liga solo se ordena por delante de otra cuando su mínimo supera el máximo de
+la otra.
+
+**Comparación histórica.** Se usan los valores del enunciado: 385/736 (2018) y
+417/831 (2022). Para 2026 se dan tres cotas:
+
+- mínimo confirmado: 346/1.248;
+- máximo con los clubes localizados en la API: 539/1.248;
+- máximo absoluto, que incluye los 244 convocados cuyo club no se ha localizado:
+  783/1.248.
+
+Además se calcula cuántos de esos 244 tendrían que jugar en las cinco ligas para
+igualar 2022. Son cotas de cobertura, no intervalos de confianza. La ampliación a
+48 selecciones no queda aislada de otras diferencias entre torneos.
+
+La distribución por selección incluye las siete categorías: las cinco ligas,
+otras y pendientes. Las selecciones se ordenan por el peso confirmado de las cinco
+ligas. El porcentaje de cada barra se calcula sobre todos sus convocados.
 
 Documentación oficial consultada:
 
@@ -148,7 +180,7 @@ El mapa cuenta partidos por `index_partido` y suma ambos marcadores. El archivo
 de eventos oficial recoge 306 eventos de gol, frente a los 308 de los marcadores;
 por eso los goles del mapa se calculan desde el Excel de partidos. Las tandas no
 se añaden. El área de la burbuja representa partidos y el color representa goles,
-con escalas constantes al cambiar rondas, extraídas con `.unique()`.
+Las rondas se extraen con `.unique()`. Por defecto la escala se ajusta a las rondas elegidas y un interruptor permite fijarla al torneo completo para comparar.
 
 Documentación, política y atribución:
 
@@ -165,6 +197,6 @@ Datos geográficos © OpenStreetMap contributors (ODbL).
 - Selectores extraídos de los datos; selección nacional única en su análisis.
 - Títulos, leyendas y unidades comprensibles sin conocer las tablas.
 - Etiquetas numéricas en barras; cantidades y porcentajes con denominador explícito.
-- Colores consistentes para las ligas y escalas fijas al filtrar el mapa.
+- Colores consistentes para las ligas; escala del mapa ajustable o fija al filtrar.
 - Nulos separados de ceros y de la categoría «Otras ligas».
-- Conclusiones numéricas sobre los datos representados, seguidas de límites concretos.
+- Conclusiones numéricas sobre los datos representados, con contraste estadístico y valoración de representatividad.
