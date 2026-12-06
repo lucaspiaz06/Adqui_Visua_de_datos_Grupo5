@@ -4,3 +4,4 @@ requests>=2.32,<3
 plotly>=6,<8
 streamlit>=1.50,<2
 scikit-learn>=1.5,<2
+numpy>=2,<3
